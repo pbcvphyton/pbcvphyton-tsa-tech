@@ -1,54 +1,53 @@
 TSA TECH
-Sábado, 28 de novembro de 2026 · 05:54 BRT
+Domingo, 29 de novembro de 2026 · 14:42 BRT
 
 MANCHETE
 --------
-Setores empresariais e confederações acionam o STF e pedem adiamento da
-reforma tributária
-CNC, CNA e CNT alertam sobre risco de retenção mensal de R$ 42,7
-bilhões, enquanto indústria, infraestrutura e mercado imobiliário
-apontam falta de regras e de tempo para adaptação.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-28.html#s-setores-empresariais-e-confederacoes-acionam-o-s
+Receita descarta adiamento da reforma tributária e promete tolerância
+com erros de boa-fé
+Governo tem pouco mais de 30 dias para resolver pendências da transição
+do consumo e afasta postergação.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29.html#s-receita-descarta-adiamento-da-reforma-tributaria
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Fachin libera R$ 316,4 milhões retidos da liquidação do Banco Master
-  para o BRB
-  Decisão do STF na PET 16.286 autoriza repasse de créditos
-  incontroversos à instituição distrital e mantém sob bloqueio cessões
-  em duplicidade.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-28.html#s-fachin-libera-r-316-4-milhoes-retidos-da-liquida
+• STF pauta julgamento sobre regras da Lei de Liberdade Econômica e
+  preservação ambiental
+  Ministros analisam na quarta-feira ação que questiona a conformidade
+  de dispositivos da norma federal com as regras constitucionais de
+  proteção ao meio ambiente.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29.html#s-stf-pauta-julgamento-sobre-regras-da-lei-de-libe
 
-• Governo central tem superávit de R$ 52,3 bi em outubro com déficit
-  previdenciário de R$ 21,4 bi
-  Resultado geral puxado pelo Tesouro Nacional é o melhor para o mês
-  desde 2016, enquanto Previdência Social acumula rombo de R$ 324,6
-  bilhões no ano.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-28.html#s-governo-central-tem-superavit-de-r-52-3-bi-em-ou
+• Nova portaria do INSS restringe reanálise documental e reduz limite de
+  pedidos no Atestmed
+  Norma determina que recorrer antes de pedir reanálise elimina direito
+  ao procedimento e corta para duas as tentativas sucessivas antes de
+  perícia presencial.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29.html#s-nova-portaria-do-inss-restringe-reanalise-docume
 
-• Condomínios com receitas de terceiros acima de 20% passarão a pagar
-  IBS e CBS em janeiro
-  Regras da reforma tributária mantêm isenção para taxas condominiais
-  ordinárias, mas tributam locações e serviços extras com direito a
-  crédito proporcional nas despesas.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-28.html#s-condominios-com-receitas-de-terceiros-acima-de-2
+• STF restringe responsabilidade em terceirização e trava execução de
+  grupos no TST
+  Levantamento mostra que temas de repercussão geral protegem a
+  Administração Pública e impedem inclusão direta de empresas do mesmo
+  grupo na execução.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29.html#s-stf-restringe-responsabilidade-em-terceirizacao
 
-• Gilmar Mendes elogia fim da escala 6x1 mas alerta para transição no
-  encerramento do ano
-  Decano do STF ressalta consenso político para extinguir jornada mas
-  aponta desafios operacionais para empresas no fechamento do calendário
-  econômico.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-28.html#s-gilmar-mendes-elogia-fim-da-escala-6x1-mas-alert
+• STJ cria observatório para monitorar impactos da reforma tributária no
+  Judiciário
+  Comissão consultiva vai acompanhar contencioso de IBS, CBS e Imposto
+  Seletivo e conflitos federativos.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29.html#s-stj-cria-observatorio-para-monitorar-impactos-da
 
-• STJ define em repetitivo que dívidas de condomínio não entram em
-  recuperação judicial
-  Segunda Seção aprova o Tema 1.391 e fixa que taxas condominiais mantêm
-  cobrança autônoma fora do plano de soerguimento.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-28.html#s-stj-define-em-repetitivo-que-dividas-de-condomin
+• STJ pauta julgamento de disputa de R$ 1 bilhão entre General Shopping
+  e credores
+  Corte decide na terça-feira (1º) cobrança de US$ 190 milhões em juros
+  movida por investidores estrangeiros contra a administradora de
+  shopping centers.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29.html#s-stj-pauta-julgamento-de-disputa-de-r-1-bilhao-en
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 443 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-28-todas.html
+Todas as 270 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
+Gerado automaticamente em 14:42 (BRT) · Edição gerada por IA
 (gemini-flash-latest + gemini-flash-lite-latest)
