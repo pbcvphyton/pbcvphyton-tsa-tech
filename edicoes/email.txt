@@ -1,53 +1,47 @@
 TSA TECH
-Domingo, 29 de novembro de 2026 · 14:42 BRT
+Segunda-feira, 30 de novembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Receita descarta adiamento da reforma tributária e promete tolerância
-com erros de boa-fé
-Governo tem pouco mais de 30 dias para resolver pendências da transição
-do consumo e afasta postergação.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29.html#s-receita-descarta-adiamento-da-reforma-tributaria
+STJ cria observatório para monitorar impactos da reforma tributária no
+Judiciário
+A iniciativa foi formalizada pela Instrução Normativa STJ/GP 59 para
+acompanhar os efeitos do novo sistema sobre a economia e o contencioso.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30.html#s-stj-cria-observatorio-para-monitorar-impactos-da
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• STF pauta julgamento sobre regras da Lei de Liberdade Econômica e
-  preservação ambiental
-  Ministros analisam na quarta-feira ação que questiona a conformidade
-  de dispositivos da norma federal com as regras constitucionais de
-  proteção ao meio ambiente.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29.html#s-stf-pauta-julgamento-sobre-regras-da-lei-de-libe
+• TST fixa tese sobre cobrança compulsória de custeio para benefício
+  assistencial
+  O Pleno do Tribunal Superior do Trabalho estabeleceu tese vinculante
+  (Tema 112) com as condições para a cobrança.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30.html#s-tst-fixa-tese-sobre-cobranca-compulsoria-de-cust
 
-• Nova portaria do INSS restringe reanálise documental e reduz limite de
-  pedidos no Atestmed
-  Norma determina que recorrer antes de pedir reanálise elimina direito
-  ao procedimento e corta para duas as tentativas sucessivas antes de
-  perícia presencial.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29.html#s-nova-portaria-do-inss-restringe-reanalise-docume
+• Exame aponta novas regras de transição da aposentadoria do INSS a
+  partir de 2027
+  Segurados que já contribuíam antes da Reforma da Previdência
+  enfrentarão exigências adicionais nas regras de transição.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30.html#s-exame-aponta-novas-regras-de-transicao-da-aposen
 
-• STF restringe responsabilidade em terceirização e trava execução de
-  grupos no TST
-  Levantamento mostra que temas de repercussão geral protegem a
-  Administração Pública e impedem inclusão direta de empresas do mesmo
-  grupo na execução.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29.html#s-stf-restringe-responsabilidade-em-terceirizacao
+• Inventário extrajudicial com menores exige quinhão ideal em cada bem
+  Resoluções do CNJ facilitam cartórios, mas mantêm exigência de quinhão
+  proporcional e manifestação do Ministério Público.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30.html#s-inventario-extrajudicial-com-menores-exige-quinh
 
-• STJ cria observatório para monitorar impactos da reforma tributária no
-  Judiciário
-  Comissão consultiva vai acompanhar contencioso de IBS, CBS e Imposto
-  Seletivo e conflitos federativos.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29.html#s-stj-cria-observatorio-para-monitorar-impactos-da
+• STF e STJ articulam desenho de sistema para julgamentos de IBS e CBS
+  Falta de definição gera risco de duplicidade de pedidos e decisões
+  divergentes entre as esferas federal e estadual.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30.html#s-stf-e-stj-articulam-desenho-de-sistema-para-julg
 
-• STJ pauta julgamento de disputa de R$ 1 bilhão entre General Shopping
-  e credores
-  Corte decide na terça-feira (1º) cobrança de US$ 190 milhões em juros
-  movida por investidores estrangeiros contra a administradora de
-  shopping centers.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29.html#s-stj-pauta-julgamento-de-disputa-de-r-1-bilhao-en
+• PGFN prevê abrir novos editais de transação de teses e gerar R$ 7
+  bilhões
+  A Procuradoria-Geral da Fazenda Nacional espera lançar editais para
+  encerramento de disputas ainda este ano.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30.html#s-pgfn-preve-abrir-novos-editais-de-transacao-de-t
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 270 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-29-todas.html
+Todas as 279 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 14:42 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest)
+Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
+(gemini-flash-lite-latest)
