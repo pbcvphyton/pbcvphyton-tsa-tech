@@ -1,47 +1,47 @@
 TSA TECH
-Segunda-feira, 30 de novembro de 2026 · 05:54 BRT
+Terça-feira, 1 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-STJ cria observatório para monitorar impactos da reforma tributária no
-Judiciário
-A iniciativa foi formalizada pela Instrução Normativa STJ/GP 59 para
-acompanhar os efeitos do novo sistema sobre a economia e o contencioso.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30.html#s-stj-cria-observatorio-para-monitorar-impactos-da
+Comissão de Finanças debate regulamentação da reforma tributária com a
+Receita Federal
+Audiência pública na Câmara discute alíquota de referência da CBS,
+Imposto Seletivo e os desafios operacionais do novo sistema.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-01.html#s-comissao-de-financas-debate-regulamentacao-da-re
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• TST fixa tese sobre cobrança compulsória de custeio para benefício
-  assistencial
-  O Pleno do Tribunal Superior do Trabalho estabeleceu tese vinculante
-  (Tema 112) com as condições para a cobrança.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30.html#s-tst-fixa-tese-sobre-cobranca-compulsoria-de-cust
+• Empresas informam adaptação à redução de jornada e varejo busca
+  máquinas
+  O eSocial libera novos códigos para adequação ao fim da escala 6x1 e
+  governo promete novas portarias específicas nesta semana.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-01.html#s-empresas-informam-adaptacao-a-reducao-de-jornada
 
-• Exame aponta novas regras de transição da aposentadoria do INSS a
-  partir de 2027
-  Segurados que já contribuíam antes da Reforma da Previdência
-  enfrentarão exigências adicionais nas regras de transição.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30.html#s-exame-aponta-novas-regras-de-transicao-da-aposen
+• Administrador judicial pede falência da Fictor e suspensão de
+  assembleia
+  A Laspro Consultores apontou indícios de fraude e pediu a conversão da
+  recuperação judicial em falência após operação policial.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-01.html#s-administrador-judicial-pede-falencia-da-fictor-e
 
-• Inventário extrajudicial com menores exige quinhão ideal em cada bem
-  Resoluções do CNJ facilitam cartórios, mas mantêm exigência de quinhão
-  proporcional e manifestação do Ministério Público.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30.html#s-inventario-extrajudicial-com-menores-exige-quinh
+• Justiça de São Paulo rejeita pedido de cancelamento da recuperação
+  extrajudicial da Oncoclínicas
+  A 3ª Vara de Falências e Recuperações Judiciais determinou o
+  prosseguimento do processo com base no plano já apresentado.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-01.html#s-justica-de-sao-paulo-rejeita-pedido-de-cancelame
 
-• STF e STJ articulam desenho de sistema para julgamentos de IBS e CBS
-  Falta de definição gera risco de duplicidade de pedidos e decisões
-  divergentes entre as esferas federal e estadual.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30.html#s-stf-e-stj-articulam-desenho-de-sistema-para-julg
+• Brasil registra abertura líquida de 3,2 mil vagas formais em outubro
+  Resultado do Caged é o pior para o mês na série histórica iniciada em
+  2020; ministro culpa juros elevados.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-01.html#s-brasil-registra-abertura-liquida-de-3-2-mil-vaga
 
-• PGFN prevê abrir novos editais de transação de teses e gerar R$ 7
-  bilhões
-  A Procuradoria-Geral da Fazenda Nacional espera lançar editais para
-  encerramento de disputas ainda este ano.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30.html#s-pgfn-preve-abrir-novos-editais-de-transacao-de-t
+• 1ª Turma do STF mantém passaportes de Flávio Bolsonaro cancelados
+  Colegiado seguiu voto de Alexandre de Moraes e confirmou por
+  unanimidade a proibição de o senador deixar o país.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-01.html#s-1a-turma-do-stf-mantem-passaportes-de-flavio-bol
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 279 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-11-30-todas.html
+Todas as 486 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-01-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
 (gemini-flash-lite-latest)
