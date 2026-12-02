@@ -1,49 +1,50 @@
 TSA TECH
-Quarta-feira, 2 de dezembro de 2026 · 03:48 BRT
+Quarta-feira, 2 de dezembro de 2026 · 05:12 BRT
 
 MANCHETE
 --------
-Holdings imobiliárias têm até 31 de dezembro para definir regra de
-transição da reforma
-Decisão estratégica até o fim de 2026 pode reduzir base de cálculo do
-IBS e da CBS na futura venda de imóveis.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-holdings-imobiliarias-tem-ate-31-de-dezembro-par
+Aneel aprova regras para adequar contratos e mitigar impacto da reforma
+tributária no setor elétrico
+Agência reguladora define diretrizes para os segmentos de geração,
+transmissão, distribuição e comercialização a partir de 2027.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-aneel-aprova-regras-para-adequar-contratos-e-mit
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Gonet pede que PF complemente relatórios sobre menções a ministros do
-  STF
-  PGR defende a ampliação de investigações no caso Master e aponta
-  lacunas metodológicas em apurações preliminares da Polícia Federal.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-gonet-pede-que-pf-complemente-relatorios-sobre-m
-
-• Trabuco defende responsabilidade fiscal e estabilização da dívida
-  pública
-  Em seu primeiro discurso como futuro ministro da Fazenda, Luiz Carlos
-  Trabuco destacou a contenção de gastos e parcerias.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-trabuco-defende-responsabilidade-fiscal-e-estabi
-
-• Emenda Constitucional nº 141 exige novo divisor salarial e ajuste no
-  eSocial até janeiro
-  Novas regras de repouso semanal entram em vigor em 16 de dezembro de
-  2026, exigindo adaptações nas empresas e no eSocial.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-emenda-constitucional-no-141-exige-novo-divisor
-
 • Gafisa reestrutura R$ 161 milhões em dívidas com transferência de
-  imóveis e recebíveis
-  A construtora fechou acordo para reestruturar obrigações financeiras e
-  CRIs com fundos geridos pela Valora.
+  ativos
+  A construtora firmou acordo para reestruturar obrigações vinculadas a
+  CRIs e fundos geridos pela Valora, segundo fatos divulgados.
   https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-gafisa-reestrutura-r-161-milhoes-em-dividas-com
 
-• Aneel aprova regras para adequar contratos de energia à reforma
-  tributária
-  Resoluções normativas buscam preservar o equilíbrio
-  econômico-financeiro nos segmentos de energia a partir de 2027.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-aneel-aprova-regras-para-adequar-contratos-de-en
+• Fim da escala 6x1 impõe novo cálculo de divisor e atualização no
+  eSocial até janeiro
+  A partir de 16 de dezembro, a Emenda Constitucional nº 141/2026 exige
+  dois repousos semanais, alterando o valor-hora e obrigações
+  cadastrais.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-fim-da-escala-6x1-impoe-novo-calculo-de-divisor
+
+• MPF cobra ANTT para evitar aumentos injustificados de pedágios
+  decorrentes da reforma tributária
+  Órgão ministerial envia lista de pontos a serem avaliados pela agência
+  reguladora para coibir abusos nas rodovias federais.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-mpf-cobra-antt-para-evitar-aumentos-injustificad
+
+• Produtor rural terá aumento da contribuição previdenciária a partir de
+  março de 2027
+  Lei Complementar nº 239/2026 eleva de 10% para 20% a alíquota
+  aplicável, alterando o recolhimento do setor.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-produtor-rural-tera-aumento-da-contribuicao-prev
+
+• Projeto eleva limite de valor para transferência de imóvel sem
+  escritura
+  Proposta em tramitação na Câmara eleva de 30 para 60 salários mínimos
+  o teto para contratos particulares de compra e venda.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-projeto-eleva-limite-de-valor-para-transferencia
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 486 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02-todas.html
+Todas as 500 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 03:48 (BRT) · Edição gerada por IA
+Gerado automaticamente em 05:12 (BRT) · Edição gerada por IA
 (gemini-flash-lite-latest)
