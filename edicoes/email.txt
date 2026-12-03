@@ -1,50 +1,53 @@
 TSA TECH
-Quarta-feira, 2 de dezembro de 2026 · 05:12 BRT
+Quinta-feira, 3 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Aneel aprova regras para adequar contratos e mitigar impacto da reforma
-tributária no setor elétrico
-Agência reguladora define diretrizes para os segmentos de geração,
-transmissão, distribuição e comercialização a partir de 2027.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-aneel-aprova-regras-para-adequar-contratos-e-mit
+Receita e CGIBS criam programa que afasta multas na transição da reforma
+Ato conjunto publicado pela Receita Federal institui o PNCT para
+garantir que contribuintes de boa-fé não sejam punidos por dúvidas no
+IBS e na CBS em 2027.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03.html#s-receita-e-cgibs-criam-programa-que-afasta-multas
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Gafisa reestrutura R$ 161 milhões em dívidas com transferência de
-  ativos
-  A construtora firmou acordo para reestruturar obrigações vinculadas a
-  CRIs e fundos geridos pela Valora, segundo fatos divulgados.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-gafisa-reestrutura-r-161-milhoes-em-dividas-com
+• Congresso instala comissão mista e avalia votar MP do Imposto Seletivo
+  até 31 de dezembro
+  O novo tributo criado pela reforma tributária entrará em vigor em 2027
+  e o governo projeta arrecadar R$ 41,9 bilhões.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03.html#s-congresso-instala-comissao-mista-e-avalia-votar
 
-• Fim da escala 6x1 impõe novo cálculo de divisor e atualização no
-  eSocial até janeiro
-  A partir de 16 de dezembro, a Emenda Constitucional nº 141/2026 exige
-  dois repousos semanais, alterando o valor-hora e obrigações
-  cadastrais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-fim-da-escala-6x1-impoe-novo-calculo-de-divisor
+• STF valida dispensa de licenças ambientais para atividades de baixo
+  risco
+  Supremo Tribunal Federal decide por 7 votos a 3 pela
+  constitucionalidade da dispensa de alvarás e licenças na Lei de
+  Liberdade Econômica.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03.html#s-stf-valida-dispensa-de-licencas-ambientais-para
 
-• MPF cobra ANTT para evitar aumentos injustificados de pedágios
-  decorrentes da reforma tributária
-  Órgão ministerial envia lista de pontos a serem avaliados pela agência
-  reguladora para coibir abusos nas rodovias federais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-mpf-cobra-antt-para-evitar-aumentos-injustificad
+• Grupo Dolly pede recuperação extrajudicial para renegociar R$ 88
+  milhões
+  Conglomerado volta à Justiça de São Paulo sete meses após a extinção
+  de sua recuperação judicial para tentar reestruturar passivos
+  trabalhistas e com pequenas empresas.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03.html#s-grupo-dolly-pede-recuperacao-extrajudicial-para
 
-• Produtor rural terá aumento da contribuição previdenciária a partir de
-  março de 2027
-  Lei Complementar nº 239/2026 eleva de 10% para 20% a alíquota
-  aplicável, alterando o recolhimento do setor.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-produtor-rural-tera-aumento-da-contribuicao-prev
+• Comissão da Câmara aprova fim de adicional da CSLL ligado a regras
+  globais
+  Projeto de lei que revoga a Lei 15.079/24 busca proteger a
+  competitividade de multinacionais no Brasil frente ao padrão mínimo de
+  tributação.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03.html#s-comissao-da-camara-aprova-fim-de-adicional-da-cs
 
-• Projeto eleva limite de valor para transferência de imóvel sem
-  escritura
-  Proposta em tramitação na Câmara eleva de 30 para 60 salários mínimos
-  o teto para contratos particulares de compra e venda.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02.html#s-projeto-eleva-limite-de-valor-para-transferencia
+• CNTC aciona STF para suspender portaria do MTE sobre horistas na
+  escala 5x2
+  Confederação Nacional dos Trabalhadores no Comércio questiona no
+  Supremo trechos da portaria 2041/2026 que regulamentam a remuneração
+  de trabalhadores horistas.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03.html#s-cntc-aciona-stf-para-suspender-portaria-do-mte-s
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 500 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-02-todas.html
+Todas as 541 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 05:12 (BRT) · Edição gerada por IA
+Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
 (gemini-flash-lite-latest)
