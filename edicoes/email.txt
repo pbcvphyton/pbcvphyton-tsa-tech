@@ -1,53 +1,52 @@
 TSA TECH
-Quinta-feira, 3 de dezembro de 2026 · 05:54 BRT
+Sexta-feira, 4 de dezembro de 2026 · 14:53 BRT
 
 MANCHETE
 --------
-Receita e CGIBS criam programa que afasta multas na transição da reforma
-Ato conjunto publicado pela Receita Federal institui o PNCT para
-garantir que contribuintes de boa-fé não sejam punidos por dúvidas no
-IBS e na CBS em 2027.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03.html#s-receita-e-cgibs-criam-programa-que-afasta-multas
+Portaria do MTE regulamenta fim da escala 6x1 para 12 categorias e
+regimes especiais
+Norma nº 2.141 detalha compensação de folgas, ciclos de trabalho e
+cronograma de redução da jornada a partir de 16 de dezembro.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04.html#s-portaria-do-mte-regulamenta-fim-da-escala-6x1-pa
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Congresso instala comissão mista e avalia votar MP do Imposto Seletivo
-  até 31 de dezembro
-  O novo tributo criado pela reforma tributária entrará em vigor em 2027
-  e o governo projeta arrecadar R$ 41,9 bilhões.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03.html#s-congresso-instala-comissao-mista-e-avalia-votar
+• Toffoli dá cinco dias para governo e Congresso responderem sobre
+  adiamento da reforma tributária
+  Entidades empresariais como CNA, CNC, CNT e CNI pedem prorrogação da
+  vigência da CBS e nova etapa de transição, alegando pendências
+  regulatórias.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04.html#s-toffoli-da-cinco-dias-para-governo-e-congresso-r
 
-• STF valida dispensa de licenças ambientais para atividades de baixo
-  risco
-  Supremo Tribunal Federal decide por 7 votos a 3 pela
-  constitucionalidade da dispensa de alvarás e licenças na Lei de
-  Liberdade Econômica.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03.html#s-stf-valida-dispensa-de-licencas-ambientais-para
+• Governo publica MP com R$ 3 bilhões em crédito e alíquota de 3% de
+  IRRF sobre leasing para setor aéreo
+  Medida provisória prevê apoio financeiro para capital de giro em 2027
+  e mantém desoneração do imposto de renda retido na fonte em contratos
+  de arrendamento de aeronaves.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04.html#s-governo-publica-mp-com-r-3-bilhoes-em-credito-e
 
-• Grupo Dolly pede recuperação extrajudicial para renegociar R$ 88
-  milhões
-  Conglomerado volta à Justiça de São Paulo sete meses após a extinção
-  de sua recuperação judicial para tentar reestruturar passivos
-  trabalhistas e com pequenas empresas.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03.html#s-grupo-dolly-pede-recuperacao-extrajudicial-para
+• Governo descarta alterar regras da Previdência e do BPC no novo pacote
+  fiscal
+  Executivo blinda benefícios de cortes em nova fase de ajuste fiscal
+  estimada entre R$ 70 bilhões e R$ 100 bilhões.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04.html#s-governo-descarta-alterar-regras-da-previdencia-e
 
-• Comissão da Câmara aprova fim de adicional da CSLL ligado a regras
-  globais
-  Projeto de lei que revoga a Lei 15.079/24 busca proteger a
-  competitividade de multinacionais no Brasil frente ao padrão mínimo de
-  tributação.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03.html#s-comissao-da-camara-aprova-fim-de-adicional-da-cs
+• STJ julga em 9 de dezembro validade de restrições a aluguel por
+  temporada em condomínios
+  Julgamento sob o rito dos recursos repetitivos no Tema 1.443 fixará
+  tese vinculante sobre locações intermediadas por plataformas em
+  edifícios residenciais.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04.html#s-stj-julga-em-9-de-dezembro-validade-de-restricoe
 
-• CNTC aciona STF para suspender portaria do MTE sobre horistas na
-  escala 5x2
-  Confederação Nacional dos Trabalhadores no Comércio questiona no
-  Supremo trechos da portaria 2041/2026 que regulamentam a remuneração
-  de trabalhadores horistas.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03.html#s-cntc-aciona-stf-para-suspender-portaria-do-mte-s
+• Governo edita MPs com R$ 3 bi em crédito para aéreas e mantém tributo
+  reduzido sobre aluguel de aviões
+  Medidas provisórias buscam conter custos das empresas aéreas diante da
+  alta do querosene e da carga fiscal.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04.html#s-governo-edita-mps-com-r-3-bi-em-credito-para-aer
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 541 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-03-todas.html
+Todas as 556 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
-(gemini-flash-lite-latest)
+Gerado automaticamente em 14:53 (BRT) · Edição gerada por IA
+(gemini-flash-latest + gemini-flash-lite-latest)
