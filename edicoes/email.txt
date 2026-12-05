@@ -1,52 +1,48 @@
 TSA TECH
-Sexta-feira, 4 de dezembro de 2026 · 14:53 BRT
+Sábado, 5 de dezembro de 2026 · 14:54 BRT
 
 MANCHETE
 --------
-Portaria do MTE regulamenta fim da escala 6x1 para 12 categorias e
-regimes especiais
-Norma nº 2.141 detalha compensação de folgas, ciclos de trabalho e
-cronograma de redução da jornada a partir de 16 de dezembro.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04.html#s-portaria-do-mte-regulamenta-fim-da-escala-6x1-pa
+Governo publica segunda versão do regulamento da CBS e pressiona
+planejamento de empresas
+Edição extra do Diário Oficial detalhou regras da Contribuição sobre
+Bens e Serviços, exigindo revisão rápida de margens e rentabilidade.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05.html#s-governo-publica-segunda-versao-do-regulamento-da
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Toffoli dá cinco dias para governo e Congresso responderem sobre
-  adiamento da reforma tributária
-  Entidades empresariais como CNA, CNC, CNT e CNI pedem prorrogação da
-  vigência da CBS e nova etapa de transição, alegando pendências
-  regulatórias.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04.html#s-toffoli-da-cinco-dias-para-governo-e-congresso-r
+• Portaria do MTE regulamenta regimes especiais e fim da escala 6x1
+  Norma disciplina carga horária para 12 categorias, estende transição
+  do telemarketing até 2028 e reforça negociações coletivas.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05.html#s-portaria-do-mte-regulamenta-regimes-especiais-e
 
-• Governo publica MP com R$ 3 bilhões em crédito e alíquota de 3% de
-  IRRF sobre leasing para setor aéreo
-  Medida provisória prevê apoio financeiro para capital de giro em 2027
-  e mantém desoneração do imposto de renda retido na fonte em contratos
-  de arrendamento de aeronaves.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04.html#s-governo-publica-mp-com-r-3-bilhoes-em-credito-e
+• PGR denuncia ex-presidente do INSS e ex-ministro por fraudes em
+  descontos de aposentados
+  Primeira acusação da Operação Sem Desconto apura desvios que somam
+  mais de R$ 735 milhões entre 2019 e 2025.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05.html#s-pgr-denuncia-ex-presidente-do-inss-e-ex-ministro
 
-• Governo descarta alterar regras da Previdência e do BPC no novo pacote
-  fiscal
-  Executivo blinda benefícios de cortes em nova fase de ajuste fiscal
-  estimada entre R$ 70 bilhões e R$ 100 bilhões.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04.html#s-governo-descarta-alterar-regras-da-previdencia-e
+• STJ adia para 2027 julgamento sobre aluguel de curta temporada via
+  Airbnb
+  Corte definirá se convenções de condomínios residenciais podem proibir
+  locações temporárias feitas por plataformas digitais.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05.html#s-stj-adia-para-2027-julgamento-sobre-aluguel-de-c
 
-• STJ julga em 9 de dezembro validade de restrições a aluguel por
-  temporada em condomínios
-  Julgamento sob o rito dos recursos repetitivos no Tema 1.443 fixará
-  tese vinculante sobre locações intermediadas por plataformas em
-  edifícios residenciais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04.html#s-stj-julga-em-9-de-dezembro-validade-de-restricoe
+• STF considera inconstitucional cobrança de adicional de ICMS fixada
+  por decreto em Sergipe
+  Corte barrou a prerrogativa do Executivo estadual de definir produtos
+  e serviços sujeitos à alíquota de 1% destinada ao fundo contra a
+  pobreza.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05.html#s-stf-considera-inconstitucional-cobranca-de-adici
 
-• Governo edita MPs com R$ 3 bi em crédito para aéreas e mantém tributo
-  reduzido sobre aluguel de aviões
-  Medidas provisórias buscam conter custos das empresas aéreas diante da
-  alta do querosene e da carga fiscal.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04.html#s-governo-edita-mps-com-r-3-bi-em-credito-para-aer
+• Governo descarta mexer na Previdência e no BPC em novo pacote fiscal
+  Medidas em fase final no Executivo buscam economizar R$ 80 bilhões com
+  foco em precatórios e gatilhos para isenções tributárias.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05.html#s-governo-descarta-mexer-na-previdencia-e-no-bpc-e
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 556 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-04-todas.html
+Todas as 372 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 14:53 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest)
+Gerado automaticamente em 14:54 (BRT) · Edição gerada por IA
+(gemini-flash-latest)
