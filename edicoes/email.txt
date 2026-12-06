@@ -1,48 +1,54 @@
 TSA TECH
-Sábado, 5 de dezembro de 2026 · 14:54 BRT
+Domingo, 6 de dezembro de 2026 · 14:48 BRT
 
 MANCHETE
 --------
-Governo publica segunda versão do regulamento da CBS e pressiona
-planejamento de empresas
-Edição extra do Diário Oficial detalhou regras da Contribuição sobre
-Bens e Serviços, exigindo revisão rápida de margens e rentabilidade.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05.html#s-governo-publica-segunda-versao-do-regulamento-da
+STJ define presunção menor de IRPJ e CSLL para obras de concessionárias
+de energia
+Primeira Seção decide em repetitivo que receitas de infraestrutura de
+transmissão devem ser tributadas com alíquotas de 8% e 12%, afastando o
+patamar de 32%.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06.html#s-stj-define-presuncao-menor-de-irpj-e-csll-para-o
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Portaria do MTE regulamenta regimes especiais e fim da escala 6x1
-  Norma disciplina carga horária para 12 categorias, estende transição
-  do telemarketing até 2028 e reforça negociações coletivas.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05.html#s-portaria-do-mte-regulamenta-regimes-especiais-e
+• STF analisa pejotização de alta renda com impacto fiscal e trabalhista
+  de até R$ 200 bilhões
+  Estudo indica que eventual autorização para contratação de pessoas
+  jurídicas de maior renda afetará arrecadação, FGTS e Previdência.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06.html#s-stf-analisa-pejotizacao-de-alta-renda-com-impact
 
-• PGR denuncia ex-presidente do INSS e ex-ministro por fraudes em
-  descontos de aposentados
-  Primeira acusação da Operação Sem Desconto apura desvios que somam
-  mais de R$ 735 milhões entre 2019 e 2025.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05.html#s-pgr-denuncia-ex-presidente-do-inss-e-ex-ministro
+• STJ debate exigência de dolo específico para atos de improbidade
+  contra princípios públicos
+  Primeira Seção analisa sob o Tema 1.397 o alcance das alterações da
+  Lei 14.230/2021 sobre a necessidade de demonstrar fim especial de agir
+  na conduta do agente.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06.html#s-stj-debate-exigencia-de-dolo-especifico-para-ato
 
-• STJ adia para 2027 julgamento sobre aluguel de curta temporada via
-  Airbnb
-  Corte definirá se convenções de condomínios residenciais podem proibir
-  locações temporárias feitas por plataformas digitais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05.html#s-stj-adia-para-2027-julgamento-sobre-aluguel-de-c
+• Fim da escala 6x1 impulsiona negociação coletiva e antecipação de
+  jornadas no setor de serviços
+  Enquanto portaria transfere regras de regimes especiais para acordos
+  coletivos, estabelecimentos em São Paulo já implementam modelos 5x2 e
+  4x3.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06.html#s-fim-da-escala-6x1-impulsiona-negociacao-coletiva
 
-• STF considera inconstitucional cobrança de adicional de ICMS fixada
-  por decreto em Sergipe
-  Corte barrou a prerrogativa do Executivo estadual de definir produtos
-  e serviços sujeitos à alíquota de 1% destinada ao fundo contra a
-  pobreza.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05.html#s-stf-considera-inconstitucional-cobranca-de-adici
+• LC 214 substitui tributação da margem por crédito presumido na revenda
+  de veículos
+  Nova sistemática de IBS e CBS entra em vigor em 2027 e altera apuração
+  de tributos na aquisição de automóveis usados de pessoas físicas e
+  MEI.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06.html#s-lc-214-substitui-tributacao-da-margem-por-credit
 
-• Governo descarta mexer na Previdência e no BPC em novo pacote fiscal
-  Medidas em fase final no Executivo buscam economizar R$ 80 bilhões com
-  foco em precatórios e gatilhos para isenções tributárias.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05.html#s-governo-descarta-mexer-na-previdencia-e-no-bpc-e
+• Antiga sede da Semp Toshiba em São Paulo é descontaminada e deve
+  receber Minha Casa, Minha Vida
+  Terreno de 26 mil metros quadrados em Santo Amaro estava desocupado
+  desde 2015 e foi liberado para projeto habitacional após remediação
+  ambiental.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06.html#s-antiga-sede-da-semp-toshiba-em-sao-paulo-e-desco
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 372 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-05-todas.html
+Todas as 266 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 14:54 (BRT) · Edição gerada por IA
+Gerado automaticamente em 14:48 (BRT) · Edição gerada por IA
 (gemini-flash-latest)
