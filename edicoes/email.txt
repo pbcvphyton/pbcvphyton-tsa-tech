@@ -1,54 +1,51 @@
 TSA TECH
-Domingo, 6 de dezembro de 2026 · 14:48 BRT
+Segunda-feira, 7 de dezembro de 2026 · 19:45 BRT
 
 MANCHETE
 --------
-STJ define presunção menor de IRPJ e CSLL para obras de concessionárias
-de energia
-Primeira Seção decide em repetitivo que receitas de infraestrutura de
-transmissão devem ser tributadas com alíquotas de 8% e 12%, afastando o
-patamar de 32%.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06.html#s-stj-define-presuncao-menor-de-irpj-e-csll-para-o
+Governo decide cobrar IOF sobre LCI, LCA e debêntures incentivadas com
+efeito de 5% de IR
+Decreto presidencial atingirá novos investimentos para arrecadar R$ 4
+bilhões em 2027, mantendo isenção sobre o estoque já emitido.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07.html#s-governo-decide-cobrar-iof-sobre-lci-lca-e-debent
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• STF analisa pejotização de alta renda com impacto fiscal e trabalhista
-  de até R$ 200 bilhões
-  Estudo indica que eventual autorização para contratação de pessoas
-  jurídicas de maior renda afetará arrecadação, FGTS e Previdência.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06.html#s-stf-analisa-pejotizacao-de-alta-renda-com-impact
+• Pacote fiscal propõe elevar CSLL de bancos para 25% e tributar big
+  techs e agronegócio
+  Projeto de lei aumenta carga sobre o lucro bancário, taxa
+  multinacionais de tecnologia e atinge renda rural da pessoa física.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07.html#s-pacote-fiscal-propoe-elevar-csll-de-bancos-para
 
-• STJ debate exigência de dolo específico para atos de improbidade
-  contra princípios públicos
-  Primeira Seção analisa sob o Tema 1.397 o alcance das alterações da
-  Lei 14.230/2021 sobre a necessidade de demonstrar fim especial de agir
-  na conduta do agente.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06.html#s-stj-debate-exigencia-de-dolo-especifico-para-ato
+• Empresas antecipam fim da escala 6x1 e governo regulamenta jornadas
+  especiais
+  Enquanto varejistas adotam dois dias de folga antes do prazo legal e o
+  MTE publica portaria, setor de ensino pede suspensão da medida ao STF.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07.html#s-empresas-antecipam-fim-da-escala-6x1-e-governo-r
 
-• Fim da escala 6x1 impulsiona negociação coletiva e antecipação de
-  jornadas no setor de serviços
-  Enquanto portaria transfere regras de regimes especiais para acordos
-  coletivos, estabelecimentos em São Paulo já implementam modelos 5x2 e
-  4x3.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06.html#s-fim-da-escala-6x1-impulsiona-negociacao-coletiva
+• Comissão do Senado pauta alíquota da CBS após proposta de 11,3%
+  calculada pelo TCU
+  Estimativa do tribunal gera reação de setores produtivos e estudo
+  aponta arrecadação adicional de até R$ 65 bilhões ao ano.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07.html#s-comissao-do-senado-pauta-aliquota-da-cbs-apos-pr
 
-• LC 214 substitui tributação da margem por crédito presumido na revenda
-  de veículos
-  Nova sistemática de IBS e CBS entra em vigor em 2027 e altera apuração
-  de tributos na aquisição de automóveis usados de pessoas físicas e
-  MEI.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06.html#s-lc-214-substitui-tributacao-da-margem-por-credit
+• Grupo do Habib’s pede prorrogação de blindagem contra credores por
+  mais 180 dias
+  Controlador das marcas Habib’s e Ragazzo solicita extensão do stay
+  period à Justiça de SP para evitar execuções individuais antes da
+  assembleia de credores.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07.html#s-grupo-do-habib-s-pede-prorrogacao-de-blindagem-c
 
-• Antiga sede da Semp Toshiba em São Paulo é descontaminada e deve
-  receber Minha Casa, Minha Vida
-  Terreno de 26 mil metros quadrados em Santo Amaro estava desocupado
-  desde 2015 e foi liberado para projeto habitacional após remediação
-  ambiental.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06.html#s-antiga-sede-da-semp-toshiba-em-sao-paulo-e-desco
+• STJ limita responsabilidade de empregador por reserva de previdência
+  complementar
+  Segunda Seção definiu que patrocinadora não responde pela recomposição
+  integral da reserva matemática após reconhecimento de verbas salariais
+  na Justiça do Trabalho.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07.html#s-stj-limita-responsabilidade-de-empregador-por-re
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 266 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-06-todas.html
+Todas as 515 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 14:48 (BRT) · Edição gerada por IA
-(gemini-flash-latest)
+Gerado automaticamente em 19:45 (BRT) · Edição gerada por IA
+(gemini-flash-latest + gemini-flash-lite-latest)
