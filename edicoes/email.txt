@@ -1,51 +1,49 @@
 TSA TECH
-Segunda-feira, 7 de dezembro de 2026 · 19:45 BRT
+Terça-feira, 8 de dezembro de 2026 · 18:17 BRT
 
 MANCHETE
 --------
-Governo decide cobrar IOF sobre LCI, LCA e debêntures incentivadas com
-efeito de 5% de IR
-Decreto presidencial atingirá novos investimentos para arrecadar R$ 4
-bilhões em 2027, mantendo isenção sobre o estoque já emitido.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07.html#s-governo-decide-cobrar-iof-sobre-lci-lca-e-debent
+Governo anuncia decreto para tributar títulos incentivados com IOF
+equivalente a 5% de IR
+Cobrança incidirá apenas sobre novas emissões de papéis como LCI, LCA,
+CRI e CRA para arrecadar R$ 4 bilhões em 2027.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-08.html#s-governo-anuncia-decreto-para-tributar-titulos-in
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Pacote fiscal propõe elevar CSLL de bancos para 25% e tributar big
-  techs e agronegócio
-  Projeto de lei aumenta carga sobre o lucro bancário, taxa
-  multinacionais de tecnologia e atinge renda rural da pessoa física.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07.html#s-pacote-fiscal-propoe-elevar-csll-de-bancos-para
+• Governo propõe elevar CSLL de bancos para 25% e autoriza quitação com
+  créditos tributários
+  Setor financeiro critica aumento de alíquota enquanto projeto de lei
+  6.155 disciplina o uso de ativos fiscais diferidos.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-08.html#s-governo-propoe-elevar-csll-de-bancos-para-25-e-a
 
-• Empresas antecipam fim da escala 6x1 e governo regulamenta jornadas
-  especiais
-  Enquanto varejistas adotam dois dias de folga antes do prazo legal e o
-  MTE publica portaria, setor de ensino pede suspensão da medida ao STF.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07.html#s-empresas-antecipam-fim-da-escala-6x1-e-governo-r
+• Senado adia votação da alíquota da CBS e negocia índice menor que os
+  11,3% sugeridos pelo TCU
+  Comissão de Assuntos Econômicos posterga relatório a pedido de Eduardo
+  Braga, que busca calibrar o tributo próximo de 10%.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-08.html#s-senado-adia-votacao-da-aliquota-da-cbs-e-negocia
 
-• Comissão do Senado pauta alíquota da CBS após proposta de 11,3%
-  calculada pelo TCU
-  Estimativa do tribunal gera reação de setores produtivos e estudo
-  aponta arrecadação adicional de até R$ 65 bilhões ao ano.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07.html#s-comissao-do-senado-pauta-aliquota-da-cbs-apos-pr
+• Lula sanciona lei de renegociação de dívida rural com veto a títulos
+  comuns
+  A Lei nº 15.577/2026 prevê juros entre 5% e 12% ao ano para produtores
+  e cooperativas, mas veta inclusão de Cédulas de Crédito Bancário.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-08.html#s-lula-sanciona-lei-de-renegociacao-de-divida-rura
 
-• Grupo do Habib’s pede prorrogação de blindagem contra credores por
-  mais 180 dias
-  Controlador das marcas Habib’s e Ragazzo solicita extensão do stay
-  period à Justiça de SP para evitar execuções individuais antes da
-  assembleia de credores.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07.html#s-grupo-do-habib-s-pede-prorrogacao-de-blindagem-c
+• STJ ajusta critérios de valor da indenização por desapropriação no
+  Tema 1.432
+  Primeira Seção refinou limites temporais da avaliação de imóveis
+  desapropriados e manteve a modulação de efeitos fixada em repetitivo.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-08.html#s-stj-ajusta-criterios-de-valor-da-indenizacao-por
 
-• STJ limita responsabilidade de empregador por reserva de previdência
-  complementar
-  Segunda Seção definiu que patrocinadora não responde pela recomposição
-  integral da reserva matemática após reconhecimento de verbas salariais
-  na Justiça do Trabalho.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07.html#s-stj-limita-responsabilidade-de-empregador-por-re
+• Confenen ingressa com ADI no STF para suspender aplicabilidade do fim
+  da escala 6x1
+  Entidade do setor educacional pede que a alteração da jornada só
+  vigore após a criação de instrumento normativo regulamentador.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-08.html#s-confenen-ingressa-com-adi-no-stf-para-suspender
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 515 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-07-todas.html
+Todas as 609 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-08-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 19:45 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest)
+Gerado automaticamente em 18:17 (BRT) · Edição gerada por IA
+(gemini-flash-latest)
