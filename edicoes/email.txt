@@ -1,51 +1,48 @@
 TSA TECH
-Quarta-feira, 9 de dezembro de 2026 · 20:59 BRT
+Quinta-feira, 10 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Senado aprova alíquota de referência de 10,5% para a CBS em 2027
-Resolução relatada por Eduardo Braga reduz taxa de 11,3% calculada pelo
-TCU após acordo com Ministério da Fazenda e vai à promulgação.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-09.html#s-senado-aprova-aliquota-de-referencia-de-10-5-par
+Senado aprova alíquota de referência da CBS em 10,5% para 2027
+A Comissão de Assuntos Econômicos e o plenário do Senado fixaram em
+10,5% o percentual da Contribuição sobre Bens e Serviços, abaixo da
+proposta inicial do TCU.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10.html#s-senado-aprova-aliquota-de-referencia-da-cbs-em-1
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Relator na Câmara inclui IR de 5% sobre LCI e LCA, taxa big techs e
-  poupa agro
-  Parecer do deputado Claudio Cajado sobre pacote fiscal atinge títulos
-  incentivados e cria a Cide Digital, mas retira produtor rural de
-  imposto mínimo.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-09.html#s-relator-na-camara-inclui-ir-de-5-sobre-lci-e-lca
+• Relator do pacote fiscal retira taxação do agro e cria IR de 5% sobre
+  LCI, LCA, CRI e CRA
+  Deputado Cláudio Cajado apresentou substitutivo que exclui imposto
+  mínimo de alta renda para produtores rurais, mas mantém tributação de
+  5% em títulos isentos.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10.html#s-relator-do-pacote-fiscal-retira-taxacao-do-agro
 
-• AGU processa dez influenciadores e cobra R$ 29,5 milhões por
-  divulgação ilegal de apostas
-  Ação civil pública na Justiça Federal fundamenta-se no Código de
-  Defesa do Consumidor e na Medida Provisória 1.394/2026, que proibiu
-  propaganda de bets.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-09.html#s-agu-processa-dez-influenciadores-e-cobra-r-29-5
+• STJ decide que milhas aéreas integram herança e anula regra da Smiles
+  A 3ª Turma do STJ determinou que pontos acumulados em programas de
+  fidelidade possuem valor econômico e podem ser transmitidos aos
+  herdeiros.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10.html#s-stj-decide-que-milhas-aereas-integram-heranca-e
 
-• Governo projeta salário mínimo de R$ 1.741 em 2027, mas definição
-  aguarda INPC
-  Piso nacional deve ter reajuste de 7,4% a partir de 1º de janeiro, mas
-  confirmação formal depende do índice de inflação de novembro.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-09.html#s-governo-projeta-salario-minimo-de-r-1-741-em-202
+• AGU cobra R$ 29,5 milhões de influenciadores por propaganda de bets
+  Ação civil pública na Justiça Federal aponta infração à Medida
+  Provisória 1.394/2026 e ao Código de Defesa do Consumidor.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10.html#s-agu-cobra-r-29-5-milhoes-de-influenciadores-por
 
-• Receita estima perda de R$ 65,5 bi se reforma tributária for adiada em
-  um ano
-  Cálculo foi enviado ao ministro Dias Toffoli, do STF, relator de ação
-  ajuizada por entidades empresariais contra início em 2027.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-09.html#s-receita-estima-perda-de-r-65-5-bi-se-reforma-tri
+• Abono salarial PIS/Pasep de 2027 começa em 15 de fevereiro e traz
+  novas regras de renda
+  Pagamentos do abono salarial em 2027 seguem calendário divulgado pelo
+  MTE, com transição para limite de 1,5 salário mínimo.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10.html#s-abono-salarial-pis-pasep-de-2027-comeca-em-15-de
 
-• Governo inclui prorrogação do IPI e alíquotas do Imposto Seletivo no
-  pacote do ajuste fiscal
-  Estratégia do Executivo insere prorrogação de tributo industrial na
-  PEC e transfere conteúdo de medida provisória para projeto de lei em
-  tramitação na Câmara.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-09.html#s-governo-inclui-prorrogacao-do-ipi-e-aliquotas-do
+• Casas Bahia confirma ações de despejo de três centros de distribuição
+  Fundo imobiliário cobra R$ 58,5 milhões em débitos de locação e IPTU e
+  aponta perda de garantias de contratos da varejista.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10.html#s-casas-bahia-confirma-acoes-de-despejo-de-tres-ce
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 702 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-09-todas.html
+Todas as 708 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 20:59 (BRT) · Edição gerada por IA
-(gemini-flash-latest)
+Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
+(gemini-flash-lite-latest)
