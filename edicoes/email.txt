@@ -1,48 +1,51 @@
 TSA TECH
-Quinta-feira, 10 de dezembro de 2026 · 05:54 BRT
+Sexta-feira, 11 de dezembro de 2026 · 00:46 BRT
 
 MANCHETE
 --------
-Senado aprova alíquota de referência da CBS em 10,5% para 2027
-A Comissão de Assuntos Econômicos e o plenário do Senado fixaram em
-10,5% o percentual da Contribuição sobre Bens e Serviços, abaixo da
-proposta inicial do TCU.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10.html#s-senado-aprova-aliquota-de-referencia-da-cbs-em-1
+Senado publica resolução que fixa alíquota de referência da CBS em 10,5%
+a partir de 2027
+Norma promulgada pelo presidente Davi Alcolumbre substitui PIS e Cofins;
+percentual ficou abaixo dos 11,3% calculados pelo TCU.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-senado-publica-resolucao-que-fixa-aliquota-de-re
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Relator do pacote fiscal retira taxação do agro e cria IR de 5% sobre
-  LCI, LCA, CRI e CRA
-  Deputado Cláudio Cajado apresentou substitutivo que exclui imposto
-  mínimo de alta renda para produtores rurais, mas mantém tributação de
-  5% em títulos isentos.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10.html#s-relator-do-pacote-fiscal-retira-taxacao-do-agro
+• Raízen soma R$ 32,3 bilhões em aumento preliminar de capital em
+  recuperação extrajudicial
+  Operação prevê emissão de mais de 129 bilhões de novas ações a partir
+  da conversão de dívidas e reduz participação da Cosan a 3,2% do
+  capital social da companhia.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-raizen-soma-r-32-3-bilhoes-em-aumento-preliminar
 
-• STJ decide que milhas aéreas integram herança e anula regra da Smiles
-  A 3ª Turma do STJ determinou que pontos acumulados em programas de
-  fidelidade possuem valor econômico e podem ser transmitidos aos
-  herdeiros.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10.html#s-stj-decide-que-milhas-aereas-integram-heranca-e
+• Congresso aprova PL do ajuste fiscal com Cide-Digital e tributação de
+  5% sobre LCI e LCA
+  Texto taxa plataformas de tecnologia, cria IR sobre títulos bancários
+  e do agro emitidos a partir de 2027 e poupa produtores rurais.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-congresso-aprova-pl-do-ajuste-fiscal-com-cide-di
 
-• AGU cobra R$ 29,5 milhões de influenciadores por propaganda de bets
-  Ação civil pública na Justiça Federal aponta infração à Medida
-  Provisória 1.394/2026 e ao Código de Defesa do Consumidor.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10.html#s-agu-cobra-r-29-5-milhoes-de-influenciadores-por
+• Governo prorroga desoneração de combustíveis até fim do ano e Senado
+  flexibiliza LRF
+  Decreto zera PIS/Cofins e Cide sobre gasolina e etanol até 31 de
+  dezembro; PEC do ajuste autoriza compensação com petróleo.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-governo-prorroga-desoneracao-de-combustiveis-ate
 
-• Abono salarial PIS/Pasep de 2027 começa em 15 de fevereiro e traz
-  novas regras de renda
-  Pagamentos do abono salarial em 2027 seguem calendário divulgado pelo
-  MTE, com transição para limite de 1,5 salário mínimo.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10.html#s-abono-salarial-pis-pasep-de-2027-comeca-em-15-de
+• Salário mínimo de 2027 deve subir para R$ 1.744 a partir de janeiro
+  Projeção incorpora ganho real de 2,5% do PIB de 2025 e inflação
+  calculada nos termos da Lei nº 14.663/2023; valor definitivo será
+  fixado por decreto.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-salario-minimo-de-2027-deve-subir-para-r-1-744-a
 
-• Casas Bahia confirma ações de despejo de três centros de distribuição
-  Fundo imobiliário cobra R$ 58,5 milhões em débitos de locação e IPTU e
-  aponta perda de garantias de contratos da varejista.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10.html#s-casas-bahia-confirma-acoes-de-despejo-de-tres-ce
+• STJ fixa que endereço de agência bancária em contrato define foro para
+  ação de consumidor
+  Segunda Seção estabelece que foro pode ser transferido se consumidor
+  ajuizar demanda em comarca sem vínculo com as partes ou com o negócio,
+  aplicando o artigo 63 do CPC.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-stj-fixa-que-endereco-de-agencia-bancaria-em-con
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 708 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-10-todas.html
+Todas as 733 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
-(gemini-flash-lite-latest)
+Gerado automaticamente em 00:46 (BRT) · Edição gerada por IA
+(gemini-flash-latest + gemini-flash-lite-latest)
