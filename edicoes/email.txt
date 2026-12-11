@@ -1,55 +1,52 @@
 TSA TECH
-Sexta-feira, 11 de dezembro de 2026 · 02:46 BRT
+Sexta-feira, 11 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Senado fixa em 10,5% a alíquota de referência da CBS para vigorar a
-partir de 2027
-Resolução formalizada pelo Senado define a alíquota padrão do novo
-tributo federal do consumo, que substituirá gradualmente o PIS e a
-Cofins.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-senado-fixa-em-10-5-a-aliquota-de-referencia-da
+Câmara aprova PL do ajuste fiscal com Cide para big techs e regras de
+bancos
+Projeto de Lei 6155/2026 vai à sanção prevendo arrecadar até R$ 18
+bilhões com taxação de gigantes de tecnologia, títulos incentivados e
+ativos fiscais diferidos.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-camara-aprova-pl-do-ajuste-fiscal-com-cide-para
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Câmara e Senado aprovam pacote fiscal que institui IR de 5% sobre LCI,
-  LCA e Cide-Digital
-  Proposta de ajuste fiscal avança no Congresso com a criação de novos
-  tributos e taxação de investimentos até então isentos para pessoas
-  físicas.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-camara-e-senado-aprovam-pacote-fiscal-que-instit
+• STF decide que militar com HIV não pode sofrer reforma compulsória sem
+  invalidez
+  Corte fixou em repercussão geral no Tema 1310 que a transferência para
+  a inatividade depende de comprovação de incapacidade definitiva por
+  perícia médica.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-stf-decide-que-militar-com-hiv-nao-pode-sofrer-r
 
-• Casas Bahia propõe conversão de dívidas em ações para fornecedores e
-  bancos
-  A varejista apresentou aos credores proposta de conversão de parte dos
-  débitos sem garantia em participação societária como desdobramento do
-  plano de recuperação judicial.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-casas-bahia-propoe-conversao-de-dividas-em-acoes
+• STJ define que IRPJ e CSLL incidem na habilitação de créditos
+  tributários
+  Primeira Seção fixou a tese em recurso repetitivo, estabelecendo que a
+  tributação ocorre já no pedido administrativo à Receita Federal e
+  vinculando todas as instâncias do Judiciário.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-stj-define-que-irpj-e-csll-incidem-na-habilitaca
 
-• Salário mínimo de 2027 deve subir para R$ 1.744 com divulgação do
-  cálculo final pelo governo
-  Projeção considera alta real de 2,5% e inflação de 4,93% sob a Lei
-  14.663/2023; decreto presidencial com o valor definitivo deve ser
-  editado até o fim de dezembro.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-salario-minimo-de-2027-deve-subir-para-r-1-744-c
+• Salário mínimo deve subir para R$ 1.744 em 2027 com cálculo final
+  definido pelo INPC
+  Estimativa baseada na Lei nº 14.663/2023 considera inflação de 4,93% e
+  aumento real de 2,5%, com vigência prevista para janeiro de 2027.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-salario-minimo-deve-subir-para-r-1-744-em-2027-c
 
-• Projeto que altera regras de ativos fiscais diferidos (DTAs) volta
-  para a Câmara
-  Texto que modifica o prazo de aproveitamento de DTAs foi aprovado no
-  Senado com modificações e precisará passar por nova análise dos
-  deputados.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-projeto-que-altera-regras-de-ativos-fiscais-dife
+• Raízen conclui aumento preliminar de capital de R$ 32,3 bi em
+  recuperação
+  Operação com emissão de 129,5 bilhões de ações dilui a fatia da Cosan
+  para 3,2% e reduz peso da Shell.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-raizen-conclui-aumento-preliminar-de-capital-de
 
-• INSS autoriza perícia médica domiciliar e hospitalar para segurados
-  com dificuldade de locomoção
-  Norma conjunta do Ministério da Previdência permite atendimento
-  externo quando limitações funcionais ou falta de acessibilidade
-  impedirem o deslocamento à agência.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-inss-autoriza-pericia-medica-domiciliar-e-hospit
+• Senado publica resolução que fixa alíquota de 10,5% da CBS para 2027
+  Norma formalizada pela Presidência do Senado não depende de sanção do
+  Executivo e estabelece a taxa de referência da Contribuição sobre Bens
+  e Serviços em patamar abaixo do estimado pelo TCU.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11.html#s-senado-publica-resolucao-que-fixa-aliquota-de-10
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 706 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11-todas.html
+Todas as 701 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-11-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 02:46 (BRT) · Edição gerada por IA
+Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
 (gemini-flash-latest + gemini-flash-lite-latest)
