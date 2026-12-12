@@ -1,54 +1,50 @@
 TSA TECH
-Sábado, 12 de dezembro de 2026 · 00:39 BRT
+Sábado, 12 de dezembro de 2026 · 02:45 BRT
 
 MANCHETE
 --------
-Senado fixa alíquota de referência da CBS em 10,5% para vigorar a partir
-de 2027
-Resolução assinada por Davi Alcolumbre substitui PIS e Cofins e define
-redutor de 39,7% nas compras públicas, enquanto estudo do IBPT e
-PriceTax defende percentual menor.
+Senado fixa alíquota de referência da CBS em 10,5% para 2027
+Resolução publicada no Diário Oficial estabelece a nova Contribuição
+sobre Bens e Serviços, enquanto entidades apontam desafios operacionais
+e resistência da indústria.
 Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-senado-fixa-aliquota-de-referencia-da-cbs-em-10
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Portaria do MTE amplia regras de compensação de folga e detalha escala
-  5x2
-  Norma estende descanso acumulado a todos os trabalhadores alojados
-  fora do domicílio e abre prazo de 180 dias para negociação coletiva em
-  atividades com restrições técnicas.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-portaria-do-mte-amplia-regras-de-compensacao-de
+• Congresso promulga PEC do ajuste fiscal que reduz gastos e libera
+  doação de empresas
+  Aprovada em dois turnos na Câmara e no Senado, a Emenda Constitucional
+  143/2026 prevê economia de cerca de R$ 70 bilhões para o próximo ano.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-congresso-promulga-pec-do-ajuste-fiscal-que-redu
 
-• STF marca julgamento de mérito sobre escala 5x2 na véspera de vigência
-  da emenda
-  Sessão virtual extraordinária apreciará quatro ações diretas contra a
-  Emenda Constitucional 141 entre segunda e terça-feira.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-stf-marca-julgamento-de-merito-sobre-escala-5x2
+• MTE amplia regras de compensação de folgas para trabalhadores fora da
+  base
+  Portaria publicada pelo Ministério do Trabalho estende negociação de
+  folgas e flexibiliza transição para a escala 5x2.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-mte-amplia-regras-de-compensacao-de-folgas-para
 
-• Raízen detalha novas dívidas bilionárias e inicia venda de
-  distribuidora de combustíveis
-  Companhia estrutura operações de R$ 12,28 bilhões e US$ 4,71 bilhões
-  em recuperação extrajudicial enquanto negocia fatia em combustíveis
-  para reforçar caixa.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-raizen-detalha-novas-dividas-bilionarias-e-inici
+• Câmara aprova PL da Cide-Digital e elevação da tributação de bancos no
+  ajuste
+  Projeto que reúne medidas arrecadatórias do governo federal segue para
+  sanção presidencial com alíquota de 5% sobre grandes techs.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-camara-aprova-pl-da-cide-digital-e-elevacao-da-t
 
-• Corte Especial do STJ decidirá se impenhorabilidade de 40 salários
-  mínimos abrange pessoas jurídicas
-  Julgamento sob o regime da relevância vai definir se a proteção do
-  artigo 833 do CPC contra bloqueios bancários pode ser estendida a
-  empresas.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-corte-especial-do-stj-decidira-se-impenhorabilid
+• Banco Central altera para abril de 2027 prazo para entrada em produção
+  do boleto dinâmico
+  Prazo foi ampliado de 180 para 300 dias após a aprovação do primeiro
+  sistema de escrituração de ativo financeiro.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-banco-central-altera-para-abril-de-2027-prazo-pa
 
-• Congresso aprova tributação de 5% de Imposto de Renda sobre LCI, LCA e
+• Congresso aprova criação de alíquota de 5% de IR sobre LCI, LCA e
   outros títulos
-  Medida incluída no PL 6.155/2026 encerra isenção de pessoas físicas
-  para novas emissões a partir de 2027; aplicações feitas até o fim
-  deste ano mantêm o benefício.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-congresso-aprova-tributacao-de-5-de-imposto-de-r
+  Projeto de lei do ajuste fiscal encerrou votação no Congresso e
+  estabelece nova taxação de rendimentos para novas emissões a partir de
+  2027.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-congresso-aprova-criacao-de-aliquota-de-5-de-ir
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 591 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12-todas.html
+Todas as 552 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 00:39 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest)
+Gerado automaticamente em 02:45 (BRT) · Edição gerada por IA
+(gemini-flash-lite-latest)
