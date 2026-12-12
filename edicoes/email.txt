@@ -1,50 +1,52 @@
 TSA TECH
-Sábado, 12 de dezembro de 2026 · 02:45 BRT
+Sábado, 12 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Senado fixa alíquota de referência da CBS em 10,5% para 2027
-Resolução publicada no Diário Oficial estabelece a nova Contribuição
-sobre Bens e Serviços, enquanto entidades apontam desafios operacionais
-e resistência da indústria.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-senado-fixa-aliquota-de-referencia-da-cbs-em-10
+Senado fixa alíquota da CBS em 10,5% e estabelece redutor de 39,7% para
+compras públicas
+Resolução assinada por Davi Alcolumbre foi publicada no Diário Oficial
+da União; alíquota servirá de referência para a substituição de PIS e
+Cofins a partir de 2027.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-senado-fixa-aliquota-da-cbs-em-10-5-e-estabelece
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Congresso promulga PEC do ajuste fiscal que reduz gastos e libera
-  doação de empresas
-  Aprovada em dois turnos na Câmara e no Senado, a Emenda Constitucional
-  143/2026 prevê economia de cerca de R$ 70 bilhões para o próximo ano.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-congresso-promulga-pec-do-ajuste-fiscal-que-redu
+• Congresso aprova Cide-Digital de 5% sobre big techs e projeto segue
+  para sanção
+  Proposta do ajuste fiscal tributa plataformas globais de tecnologia,
+  eleva a CSLL dos bancos para 25% e altera a incidência sobre fundos
+  imobiliários.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-congresso-aprova-cide-digital-de-5-sobre-big-tec
 
-• MTE amplia regras de compensação de folgas para trabalhadores fora da
-  base
-  Portaria publicada pelo Ministério do Trabalho estende negociação de
-  folgas e flexibiliza transição para a escala 5x2.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-mte-amplia-regras-de-compensacao-de-folgas-para
+• Portaria do MTE amplia regras de compensação de folgas na transição
+  para a escala 5x2
+  Norma permite negociar transferência de descanso para trabalhadores
+  alojados fora do domicílio e abre prazo de 180 dias para outros
+  setores.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-portaria-do-mte-amplia-regras-de-compensacao-de
 
-• Câmara aprova PL da Cide-Digital e elevação da tributação de bancos no
-  ajuste
-  Projeto que reúne medidas arrecadatórias do governo federal segue para
-  sanção presidencial com alíquota de 5% sobre grandes techs.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-camara-aprova-pl-da-cide-digital-e-elevacao-da-t
+• STJ e CNJ firmam acordo para transferir ações previdenciárias à
+  Justiça Federal
+  Parceria institucional prevê a absorção gradual de novos processos que
+  antes tramitavam na Justiça estadual por competência delegada.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-stj-e-cnj-firmam-acordo-para-transferir-acoes-pr
 
-• Banco Central altera para abril de 2027 prazo para entrada em produção
-  do boleto dinâmico
-  Prazo foi ampliado de 180 para 300 dias após a aprovação do primeiro
-  sistema de escrituração de ativo financeiro.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-banco-central-altera-para-abril-de-2027-prazo-pa
+• STJ definirá se impenhorabilidade de 40 salários mínimos alcança
+  pessoas jurídicas
+  Corte Especial julgou admissível a controvérsia sob a sistemática da
+  relevância para fixar tese sobre o artigo 833 do CPC.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-stj-definira-se-impenhorabilidade-de-40-salarios
 
-• Congresso aprova criação de alíquota de 5% de IR sobre LCI, LCA e
-  outros títulos
-  Projeto de lei do ajuste fiscal encerrou votação no Congresso e
-  estabelece nova taxação de rendimentos para novas emissões a partir de
-  2027.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-congresso-aprova-criacao-de-aliquota-de-5-de-ir
+• Congresso aprova tributação de 5% de Imposto de Renda sobre LCI, LCA,
+  CRI e CRA
+  Projeto do ajuste fiscal encerra isenção para pessoas físicas a partir
+  de 2027; aplicações feitas até 31 de dezembro mantêm o benefício.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-congresso-aprova-tributacao-de-5-de-imposto-de-r
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 552 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12-todas.html
+Todas as 517 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 02:45 (BRT) · Edição gerada por IA
-(gemini-flash-lite-latest)
+Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
+(gemini-flash-latest)
