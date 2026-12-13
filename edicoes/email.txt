@@ -1,54 +1,50 @@
 TSA TECH
-Domingo, 13 de dezembro de 2026 · 01:17 BRT
+Domingo, 13 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Congresso promulga Emenda Constitucional 143 do ajuste fiscal e envia
-Cide-Digital à sanção
-Texto impõe gatilhos de despesa pública, altera quitação de precatórios
-e projeta economia de R$ 70 bilhões em 2027 após desidratação
-parlamentar.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-congresso-promulga-emenda-constitucional-143-do
+Congresso aprova Cide-Digital de 5% sobre big techs e eleva tributação
+de bancos
+PL nº 6.155/2026 taxa receita bruta de plataformas e pode encarecer
+delivery e corridas, mas deixa de fora nuvem e inteligência artificial.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-congresso-aprova-cide-digital-de-5-sobre-big-tec
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• AGU e Lula defendem início imediato da escala 5x2 no STF contra pedido
-  de adiamento da PGR
-  Governo rebate entidades patronais e requer manutenção da vigência das
-  novas regras trabalhistas em 16 de dezembro, enquanto Supremo prepara
-  julgamento.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-agu-e-lula-defendem-inicio-imediato-da-escala-5x
+• AGU defende no STF início imediato da escala 5x2 e rebate pedidos de
+  adiamento
+  Órgão sustenta validade dos atos regulamentadores e da vigência da
+  emenda constitucional marcada para 16 de dezembro.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-agu-defende-no-stf-inicio-imediato-da-escala-5x2
 
-• OAB vai ao STF contra ajuste fiscal por calote em precatórios e travas
-  a ações previdenciárias
-  Conselho Federal contesta exigência de prévio esgotamento
-  administrativo no INSS e falta de prazos para liquidação de títulos
-  públicos judiciais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-oab-vai-ao-stf-contra-ajuste-fiscal-por-calote-e
+• Fim da escala 6x1 entra em vigor no dia 16 com redução da jornada
+  máxima para 42 horas semanais
+  Emenda Constitucional 141/2026 estabelece segundo dia de descanso e
+  impulsiona busca de empresas por automação.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-fim-da-escala-6x1-entra-em-vigor-no-dia-16-com-r
 
-• STJ submete impenhorabilidade de 40 salários mínimos para empresas ao
-  regime da relevância
-  Corte Especial definirá se a proteção conferida pelo Código de
-  Processo Civil a contas bancárias pode beneficiar pessoas jurídicas.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-stj-submete-impenhorabilidade-de-40-salarios-min
+• Congresso promulga Emenda 143 com gatilhos fiscais e cortes de
+  incentivos tributários
+  Pacote inclui criação da Cide-Digital, reoneração do setor financeiro
+  e limites a gastos quando a dívida pública sobe.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-congresso-promulga-emenda-143-com-gatilhos-fisca
 
-• Reforma tributária exige revisão de mais de 218 mil contratos do
-  governo federal
-  Ajuste decorre da alíquota reduzida de 6,3% para compras públicas e
-  alcança acordos que somam R$ 538 bilhões em serviços como vigilância e
-  tecnologia.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-reforma-tributaria-exige-revisao-de-mais-de-218
+• OAB contesta no STF novas regras de precatórios e restrições a ações
+  previdenciárias
+  Entidade ingressa com ação direta contra emenda fiscal, alegando
+  coerção em acordos com deságio e barreiras de acesso à Justiça.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-oab-contesta-no-stf-novas-regras-de-precatorios
 
-• STJ e CNJ firmam acordo para transferir ações previdenciárias da
-  Justiça estadual para a Justiça Federal
-  Termo de cooperação prevê a absorção gradual dos novos processos do
-  setor que tramitavam sob competência delegada nos tribunais dos
-  estados.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-stj-e-cnj-firmam-acordo-para-transferir-acoes-pr
+• Novo cronograma adia votação da reforma do Código Civil no Senado para
+  2027
+  Pareceres temáticos devem ser entregues até 30 de janeiro e relatório
+  final em maio, abrindo prazo para debate sobre contratos e alocação de
+  riscos.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-novo-cronograma-adia-votacao-da-reforma-do-codig
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 350 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13-todas.html
+Todas as 320 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 01:17 (BRT) · Edição gerada por IA
+Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
 (gemini-flash-latest)
