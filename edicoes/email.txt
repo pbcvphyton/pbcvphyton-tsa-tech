@@ -1,52 +1,54 @@
 TSA TECH
-Sábado, 12 de dezembro de 2026 · 05:54 BRT
+Domingo, 13 de dezembro de 2026 · 01:17 BRT
 
 MANCHETE
 --------
-Senado fixa alíquota da CBS em 10,5% e estabelece redutor de 39,7% para
-compras públicas
-Resolução assinada por Davi Alcolumbre foi publicada no Diário Oficial
-da União; alíquota servirá de referência para a substituição de PIS e
-Cofins a partir de 2027.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-senado-fixa-aliquota-da-cbs-em-10-5-e-estabelece
+Congresso promulga Emenda Constitucional 143 do ajuste fiscal e envia
+Cide-Digital à sanção
+Texto impõe gatilhos de despesa pública, altera quitação de precatórios
+e projeta economia de R$ 70 bilhões em 2027 após desidratação
+parlamentar.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-congresso-promulga-emenda-constitucional-143-do
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Congresso aprova Cide-Digital de 5% sobre big techs e projeto segue
-  para sanção
-  Proposta do ajuste fiscal tributa plataformas globais de tecnologia,
-  eleva a CSLL dos bancos para 25% e altera a incidência sobre fundos
-  imobiliários.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-congresso-aprova-cide-digital-de-5-sobre-big-tec
+• AGU e Lula defendem início imediato da escala 5x2 no STF contra pedido
+  de adiamento da PGR
+  Governo rebate entidades patronais e requer manutenção da vigência das
+  novas regras trabalhistas em 16 de dezembro, enquanto Supremo prepara
+  julgamento.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-agu-e-lula-defendem-inicio-imediato-da-escala-5x
 
-• Portaria do MTE amplia regras de compensação de folgas na transição
-  para a escala 5x2
-  Norma permite negociar transferência de descanso para trabalhadores
-  alojados fora do domicílio e abre prazo de 180 dias para outros
-  setores.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-portaria-do-mte-amplia-regras-de-compensacao-de
+• OAB vai ao STF contra ajuste fiscal por calote em precatórios e travas
+  a ações previdenciárias
+  Conselho Federal contesta exigência de prévio esgotamento
+  administrativo no INSS e falta de prazos para liquidação de títulos
+  públicos judiciais.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-oab-vai-ao-stf-contra-ajuste-fiscal-por-calote-e
 
-• STJ e CNJ firmam acordo para transferir ações previdenciárias à
-  Justiça Federal
-  Parceria institucional prevê a absorção gradual de novos processos que
-  antes tramitavam na Justiça estadual por competência delegada.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-stj-e-cnj-firmam-acordo-para-transferir-acoes-pr
+• STJ submete impenhorabilidade de 40 salários mínimos para empresas ao
+  regime da relevância
+  Corte Especial definirá se a proteção conferida pelo Código de
+  Processo Civil a contas bancárias pode beneficiar pessoas jurídicas.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-stj-submete-impenhorabilidade-de-40-salarios-min
 
-• STJ definirá se impenhorabilidade de 40 salários mínimos alcança
-  pessoas jurídicas
-  Corte Especial julgou admissível a controvérsia sob a sistemática da
-  relevância para fixar tese sobre o artigo 833 do CPC.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-stj-definira-se-impenhorabilidade-de-40-salarios
+• Reforma tributária exige revisão de mais de 218 mil contratos do
+  governo federal
+  Ajuste decorre da alíquota reduzida de 6,3% para compras públicas e
+  alcança acordos que somam R$ 538 bilhões em serviços como vigilância e
+  tecnologia.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-reforma-tributaria-exige-revisao-de-mais-de-218
 
-• Congresso aprova tributação de 5% de Imposto de Renda sobre LCI, LCA,
-  CRI e CRA
-  Projeto do ajuste fiscal encerra isenção para pessoas físicas a partir
-  de 2027; aplicações feitas até 31 de dezembro mantêm o benefício.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12.html#s-congresso-aprova-tributacao-de-5-de-imposto-de-r
+• STJ e CNJ firmam acordo para transferir ações previdenciárias da
+  Justiça estadual para a Justiça Federal
+  Termo de cooperação prevê a absorção gradual dos novos processos do
+  setor que tramitavam sob competência delegada nos tribunais dos
+  estados.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-stj-e-cnj-firmam-acordo-para-transferir-acoes-pr
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 517 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-12-todas.html
+Todas as 350 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
+Gerado automaticamente em 01:17 (BRT) · Edição gerada por IA
 (gemini-flash-latest)
