@@ -1,50 +1,54 @@
 TSA TECH
-Domingo, 13 de dezembro de 2026 · 05:54 BRT
+Segunda-feira, 14 de dezembro de 2026 · 00:42 BRT
 
 MANCHETE
 --------
-Congresso aprova Cide-Digital de 5% sobre big techs e eleva tributação
-de bancos
-PL nº 6.155/2026 taxa receita bruta de plataformas e pode encarecer
-delivery e corridas, mas deixa de fora nuvem e inteligência artificial.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-congresso-aprova-cide-digital-de-5-sobre-big-tec
+Regulamentação da CBS avança com alíquota de 10,5% e gera alerta de
+custos para empresas
+Senado aprova percentual de referência para a contribuição federal que
+entra em vigor em 2027, enquanto normas recentes e estudos apontam
+impacto sobre preços e serviços.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-regulamentacao-da-cbs-avanca-com-aliquota-de-10
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• AGU defende no STF início imediato da escala 5x2 e rebate pedidos de
-  adiamento
-  Órgão sustenta validade dos atos regulamentadores e da vigência da
-  emenda constitucional marcada para 16 de dezembro.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-agu-defende-no-stf-inicio-imediato-da-escala-5x2
+• Dino vota por manter início da transição da escala 5x2 em 16 de
+  dezembro
+  Relator no STF fixa jornada semanal em 42 horas e admite divisão
+  diária de 8h24 pelas empresas sem necessidade de convenção coletiva
+  imediata.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-dino-vota-por-manter-inicio-da-transicao-da-esca
 
-• Fim da escala 6x1 entra em vigor no dia 16 com redução da jornada
-  máxima para 42 horas semanais
-  Emenda Constitucional 141/2026 estabelece segundo dia de descanso e
-  impulsiona busca de empresas por automação.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-fim-da-escala-6x1-entra-em-vigor-no-dia-16-com-r
+• PEC do ajuste fiscal prevê corte de 20% em incentivos e benefícios
+  tributários
+  Redução linear de desonerações é avaliada como a iniciativa de maior
+  impacto arrecadatória para o próximo mandato.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-pec-do-ajuste-fiscal-preve-corte-de-20-em-incent
 
-• Congresso promulga Emenda 143 com gatilhos fiscais e cortes de
-  incentivos tributários
-  Pacote inclui criação da Cide-Digital, reoneração do setor financeiro
-  e limites a gastos quando a dívida pública sobe.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-congresso-promulga-emenda-143-com-gatilhos-fisca
+• OAB questiona no STF regras para precatórios e direitos
+  previdenciários do ajuste fiscal
+  Entidade aciona a corte contra dispositivos da emenda constitucional
+  recém-promulgada que afetam a quitação de débitos judiciais e ações do
+  INSS.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-oab-questiona-no-stf-regras-para-precatorios-e-d
 
-• OAB contesta no STF novas regras de precatórios e restrições a ações
-  previdenciárias
-  Entidade ingressa com ação direta contra emenda fiscal, alegando
-  coerção em acordos com deságio e barreiras de acesso à Justiça.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-oab-contesta-no-stf-novas-regras-de-precatorios
+• Corte Especial do STJ vai julgar se impenhorabilidade de 40 salários
+  mínimos se estende a empresas
+  Tribunal analisará sob o regime da relevância o alcance a pessoas
+  jurídicas da proteção a depósitos bancários prevista no Código de
+  Processo Civil.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-corte-especial-do-stj-vai-julgar-se-impenhorabil
 
-• Novo cronograma adia votação da reforma do Código Civil no Senado para
-  2027
-  Pareceres temáticos devem ser entregues até 30 de janeiro e relatório
-  final em maio, abrindo prazo para debate sobre contratos e alocação de
-  riscos.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13.html#s-novo-cronograma-adia-votacao-da-reforma-do-codig
+• Primeira Seção do STJ veda crédito de PIS e Cofins na compra de
+  insumos com alíquota zero
+  Tribunal superior decide a favor da Fazenda Nacional e impede
+  aproveitamento de créditos quando a saída posterior do produto for
+  tributada.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-primeira-secao-do-stj-veda-credito-de-pis-e-cofi
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 320 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-13-todas.html
+Todas as 301 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
+Gerado automaticamente em 00:42 (BRT) · Edição gerada por IA
 (gemini-flash-latest)
