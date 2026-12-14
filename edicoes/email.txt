@@ -1,54 +1,50 @@
 TSA TECH
-Segunda-feira, 14 de dezembro de 2026 · 00:42 BRT
+Segunda-feira, 14 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Regulamentação da CBS avança com alíquota de 10,5% e gera alerta de
-custos para empresas
-Senado aprova percentual de referência para a contribuição federal que
-entra em vigor em 2027, enquanto normas recentes e estudos apontam
-impacto sobre preços e serviços.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-regulamentacao-da-cbs-avanca-com-aliquota-de-10
+Alíquota da CBS de 10,5% deflagra renegociação de contratos e disputa
+comercial
+Fixação da alíquota pelo Senado força empresas a recalcularem preços
+líquidos para evitar bitributação e perda de margem de lucro.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-aliquota-da-cbs-de-10-5-deflagra-renegociacao-de
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Dino vota por manter início da transição da escala 5x2 em 16 de
-  dezembro
-  Relator no STF fixa jornada semanal em 42 horas e admite divisão
-  diária de 8h24 pelas empresas sem necessidade de convenção coletiva
-  imediata.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-dino-vota-por-manter-inicio-da-transicao-da-esca
+• Dino vota contra adiamento e mantém início da transição para escala
+  5x2 em 16 de dezembro
+  Relator no STF autorizou divisão da jornada semanal em 8h24 diárias
+  sem necessidade de acordo coletivo.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-dino-vota-contra-adiamento-e-mantem-inicio-da-tr
 
-• PEC do ajuste fiscal prevê corte de 20% em incentivos e benefícios
-  tributários
-  Redução linear de desonerações é avaliada como a iniciativa de maior
-  impacto arrecadatória para o próximo mandato.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-pec-do-ajuste-fiscal-preve-corte-de-20-em-incent
+• Inadimplência de empresas e pedidos de recuperação judicial atingem
+  patamares recordes no país
+  Brasil encerrou setembro com 9,4 milhões de companhias negativadas e
+  mais de 8,4 mil em recuperação judicial, enquanto STJ debate transação
+  e segurança jurídica.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-inadimplencia-de-empresas-e-pedidos-de-recuperac
 
-• OAB questiona no STF regras para precatórios e direitos
-  previdenciários do ajuste fiscal
-  Entidade aciona a corte contra dispositivos da emenda constitucional
-  recém-promulgada que afetam a quitação de débitos judiciais e ações do
-  INSS.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-oab-questiona-no-stf-regras-para-precatorios-e-d
+• STJ afasta responsabilidade integral de empresa por reserva matemática
+  em previdência privada
+  Segunda Seção decide que patrocinador não deve cobrir sozinho déficit
+  atuarial provocado por verbas salariais reconhecidas na Justiça do
+  Trabalho.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-stj-afasta-responsabilidade-integral-de-empresa
 
-• Corte Especial do STJ vai julgar se impenhorabilidade de 40 salários
-  mínimos se estende a empresas
-  Tribunal analisará sob o regime da relevância o alcance a pessoas
-  jurídicas da proteção a depósitos bancários prevista no Código de
-  Processo Civil.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-corte-especial-do-stj-vai-julgar-se-impenhorabil
+• PGFN publica parecer que exclui IBS e CBS do cálculo do IPI
+  Entendimento vinculante da Fazenda impede a sobreposição dos novos
+  tributos e uniformiza a atuação do Fisco federal.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-pgfn-publica-parecer-que-exclui-ibs-e-cbs-do-cal
 
-• Primeira Seção do STJ veda crédito de PIS e Cofins na compra de
-  insumos com alíquota zero
-  Tribunal superior decide a favor da Fazenda Nacional e impede
-  aproveitamento de créditos quando a saída posterior do produto for
-  tributada.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-primeira-secao-do-stj-veda-credito-de-pis-e-cofi
+• STJ nega créditos de PIS e Cofins sobre insumos adquiridos com
+  alíquota zero
+  Primeira Seção define por maioria que a tributação do produto final
+  não gera direito ao creditamento das contribuições.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-stj-nega-creditos-de-pis-e-cofins-sobre-insumos
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 301 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14-todas.html
+Todas as 329 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 00:42 (BRT) · Edição gerada por IA
+Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
 (gemini-flash-latest)
