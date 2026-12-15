@@ -1,50 +1,51 @@
 TSA TECH
-Segunda-feira, 14 de dezembro de 2026 · 05:54 BRT
+Terça-feira, 15 de dezembro de 2026 · 03:30 BRT
 
 MANCHETE
 --------
-Alíquota da CBS de 10,5% deflagra renegociação de contratos e disputa
-comercial
-Fixação da alíquota pelo Senado força empresas a recalcularem preços
-líquidos para evitar bitributação e perda de margem de lucro.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-aliquota-da-cbs-de-10-5-deflagra-renegociacao-de
+PEC do ajuste fiscal introduz novas regras e restrições ao mercado de
+precatórios
+Mudanças no regime de precatórios permitem ao governo adiar pagamentos,
+negociar descontos e dão mais poder ao Judiciário, gerando alertas sobre
+riscos ao mercado.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-pec-do-ajuste-fiscal-introduz-novas-regras-e-res
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Dino vota contra adiamento e mantém início da transição para escala
-  5x2 em 16 de dezembro
-  Relator no STF autorizou divisão da jornada semanal em 8h24 diárias
-  sem necessidade de acordo coletivo.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-dino-vota-contra-adiamento-e-mantem-inicio-da-tr
+• Comissão de Orçamento aprova alta de R$ 15,1 bilhões na receita de
+  2027 após pacote fiscal
+  Parecer do PLOA incorpora medidas arrecadatórias como a Cide-Digital
+  de 5% sobre big techs, mas fica abaixo da estimativa da Fazenda.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-comissao-de-orcamento-aprova-alta-de-r-15-1-bilh
 
-• Inadimplência de empresas e pedidos de recuperação judicial atingem
-  patamares recordes no país
-  Brasil encerrou setembro com 9,4 milhões de companhias negativadas e
-  mais de 8,4 mil em recuperação judicial, enquanto STJ debate transação
-  e segurança jurídica.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-inadimplencia-de-empresas-e-pedidos-de-recuperac
+• STF forma 4 a 0 para manter início da transição para escala 5x2 nesta
+  quarta-feira
+  Ministros rejeitam adiamento pedido pela PGR e sustentam aplicação da
+  Emenda Constitucional nº 141, que reduz jornada máxima semanal para 42
+  horas.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-stf-forma-4-a-0-para-manter-inicio-da-transicao
 
-• STJ afasta responsabilidade integral de empresa por reserva matemática
-  em previdência privada
-  Segunda Seção decide que patrocinador não deve cobrir sozinho déficit
-  atuarial provocado por verbas salariais reconhecidas na Justiça do
-  Trabalho.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-stj-afasta-responsabilidade-integral-de-empresa
+• Segunda Seção do STJ vai definir se Súmula 308 alcança alienação
+  fiduciária de imóveis
+  Colegiado decidirá se a garantia dada pela incorporadora ao banco
+  atinge ou não o adquirente que quitou o imóvel.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-segunda-secao-do-stj-vai-definir-se-sumula-308-a
 
-• PGFN publica parecer que exclui IBS e CBS do cálculo do IPI
-  Entendimento vinculante da Fazenda impede a sobreposição dos novos
-  tributos e uniformiza a atuação do Fisco federal.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-pgfn-publica-parecer-que-exclui-ibs-e-cbs-do-cal
+• Receita Federal e Comitê Gestor unificam regras para 18 documentos
+  fiscais eletrônicos
+  Norma padroniza procedimentos da NF-e, NFC-e, NFS-e e CT-e para o IBS
+  e a CBS, com novos prazos de cancelamento a partir de 2028.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-receita-federal-e-comite-gestor-unificam-regras
 
-• STJ nega créditos de PIS e Cofins sobre insumos adquiridos com
-  alíquota zero
-  Primeira Seção define por maioria que a tributação do produto final
-  não gera direito ao creditamento das contribuições.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14.html#s-stj-nega-creditos-de-pis-e-cofins-sobre-insumos
+• STJ e CNJ firmam acordo para transferir ações previdenciárias à
+  Justiça Federal
+  Termo prevê a absorção progressiva das novas demandas de competência
+  delegada que tramitam atualmente na Justiça estadual.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-stj-e-cnj-firmam-acordo-para-transferir-acoes-pr
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 329 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-14-todas.html
+Todas as 533 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
-(gemini-flash-latest)
+Gerado automaticamente em 03:30 (BRT) · Edição gerada por IA
+(gemini-flash-latest + gemini-flash-lite-latest)
