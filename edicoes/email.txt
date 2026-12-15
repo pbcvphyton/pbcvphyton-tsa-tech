@@ -1,50 +1,51 @@
 TSA TECH
-Terça-feira, 15 de dezembro de 2026 · 04:54 BRT
+Terça-feira, 15 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-CMO eleva previsão de receita para 2027 em R$ 15,1 bi após pacote fiscal
-A Comissão Mista de Orçamento aprovou a atualização do PLOA de 2027
-incorporando R$ 15,1 bilhões em arrecadação do novo ajuste fiscal.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-cmo-eleva-previsao-de-receita-para-2027-em-r-15
+Câmara aprova cobrança de IR sobre LCIs, LCAs e outros títulos
+Novas emissões de LCIs, LCAs, CRIs, CRAs e LIGs passam a pagar 5% de
+Imposto de Renda a partir de janeiro de 2027.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-camara-aprova-cobranca-de-ir-sobre-lcis-lcas-e-o
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Empresa é proibida pela Justiça do Trabalho de manter 'lista da
-  vergonha'
-  Vara do Trabalho de Cravinhos determina liminar contra multinacional
-  agrícola por assédio moral e metas vexatórias.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-empresa-e-proibida-pela-justica-do-trabalho-de-m
+• STF forma maioria contra adiamento da escala 5x2 e nova jornada entra
+  em vigor nesta quarta
+  Regra que limita semana a 42 horas começa a valer no dia 16, enquanto
+  empresas aceleram acordos coletivos e setor industrial reage a
+  críticas do Palácio do Planalto.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-stf-forma-maioria-contra-adiamento-da-escala-5x2
 
-• Intimação por WhatsApp não autoriza prisão civil de devedor de pensão,
-  decide STJ
-  Quarta Turma do STJ reforça que a natureza excepcional da medida exige
-  cumprimento rigoroso das formalidades legais, como intimação pessoal
-  por oficial de justiça.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-intimacao-por-whatsapp-nao-autoriza-prisao-civil
+• STJ veta prisão civil por dívida de alimentos intimada exclusivamente
+  por WhatsApp
+  Quarta Turma decide por unanimidade que a excepcionalidade da
+  restrição de liberdade exige intimação pessoal realizada por oficial
+  de justiça.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-stj-veta-prisao-civil-por-divida-de-alimentos-in
 
-• Divergência entre turmas do STJ sobre Súmula 308 e alienação
-  fiduciária vai à 2ª Seção
-  Col colegiado avalia se a proteção contra credores em imóveis alcança
-  contratos com cláusula de alienação fiduciária, tema central para o
-  mercado imobiliário.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-divergencia-entre-turmas-do-stj-sobre-sumula-308
+• Raízen avança em plano de recuperação extrajudicial para renegociar R$
+  61,4 bilhões
+  Companhia divulga as condições dos novos títulos de dívida,
+  impulsionando alta de mais de 20% em suas ações no mercado financeiro.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-raizen-avanca-em-plano-de-recuperacao-extrajudic
+
+• OAB aciona o STF contra a EC 143/2026 por mudanças nas regras de
+  precatórios e benefícios
+  Entidade questiona medidas da PEC do ajuste fiscal que autorizam adiar
+  pagamentos judiciais, impor deságios a credores e restringir revisões
+  previdenciárias.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-oab-aciona-o-stf-contra-a-ec-143-2026-por-mudanc
 
 • Receita e CGIBS publicam norma que unifica regras de 18 documentos
   fiscais
-  Ato Conjunto nº 12 consolida procedimentos de emissão para NF-e,
-  NFC-e, NFS-e e CT-e visando a adaptação à Reforma Tributária.
+  Ato Conjunto RFB/CGIBS nº 12 consolida procedimentos de notas fiscais
+  eletrônicas e prepara empresas para a Reforma Tributária.
   https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-receita-e-cgibs-publicam-norma-que-unifica-regra
-
-• Receita divulga regras do cashback da CBS com desconto de até R$ 37 em
-  contas
-  Benefício voltado a famílias de baixa renda será aplicado diretamente
-  em faturas de serviços essenciais a partir de janeiro de 2027.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-receita-divulga-regras-do-cashback-da-cbs-com-de
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 537 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15-todas.html
+Todas as 539 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 04:54 (BRT) · Edição gerada por IA
-(gemini-flash-lite-latest)
+Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
+(gemini-flash-latest + gemini-flash-lite-latest)
