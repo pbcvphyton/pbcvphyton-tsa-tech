@@ -1,51 +1,50 @@
 TSA TECH
-Terça-feira, 15 de dezembro de 2026 · 03:30 BRT
+Terça-feira, 15 de dezembro de 2026 · 04:54 BRT
 
 MANCHETE
 --------
-PEC do ajuste fiscal introduz novas regras e restrições ao mercado de
-precatórios
-Mudanças no regime de precatórios permitem ao governo adiar pagamentos,
-negociar descontos e dão mais poder ao Judiciário, gerando alertas sobre
-riscos ao mercado.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-pec-do-ajuste-fiscal-introduz-novas-regras-e-res
+CMO eleva previsão de receita para 2027 em R$ 15,1 bi após pacote fiscal
+A Comissão Mista de Orçamento aprovou a atualização do PLOA de 2027
+incorporando R$ 15,1 bilhões em arrecadação do novo ajuste fiscal.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-cmo-eleva-previsao-de-receita-para-2027-em-r-15
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Comissão de Orçamento aprova alta de R$ 15,1 bilhões na receita de
-  2027 após pacote fiscal
-  Parecer do PLOA incorpora medidas arrecadatórias como a Cide-Digital
-  de 5% sobre big techs, mas fica abaixo da estimativa da Fazenda.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-comissao-de-orcamento-aprova-alta-de-r-15-1-bilh
+• Empresa é proibida pela Justiça do Trabalho de manter 'lista da
+  vergonha'
+  Vara do Trabalho de Cravinhos determina liminar contra multinacional
+  agrícola por assédio moral e metas vexatórias.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-empresa-e-proibida-pela-justica-do-trabalho-de-m
 
-• STF forma 4 a 0 para manter início da transição para escala 5x2 nesta
-  quarta-feira
-  Ministros rejeitam adiamento pedido pela PGR e sustentam aplicação da
-  Emenda Constitucional nº 141, que reduz jornada máxima semanal para 42
-  horas.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-stf-forma-4-a-0-para-manter-inicio-da-transicao
+• Intimação por WhatsApp não autoriza prisão civil de devedor de pensão,
+  decide STJ
+  Quarta Turma do STJ reforça que a natureza excepcional da medida exige
+  cumprimento rigoroso das formalidades legais, como intimação pessoal
+  por oficial de justiça.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-intimacao-por-whatsapp-nao-autoriza-prisao-civil
 
-• Segunda Seção do STJ vai definir se Súmula 308 alcança alienação
-  fiduciária de imóveis
-  Colegiado decidirá se a garantia dada pela incorporadora ao banco
-  atinge ou não o adquirente que quitou o imóvel.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-segunda-secao-do-stj-vai-definir-se-sumula-308-a
+• Divergência entre turmas do STJ sobre Súmula 308 e alienação
+  fiduciária vai à 2ª Seção
+  Col colegiado avalia se a proteção contra credores em imóveis alcança
+  contratos com cláusula de alienação fiduciária, tema central para o
+  mercado imobiliário.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-divergencia-entre-turmas-do-stj-sobre-sumula-308
 
-• Receita Federal e Comitê Gestor unificam regras para 18 documentos
-  fiscais eletrônicos
-  Norma padroniza procedimentos da NF-e, NFC-e, NFS-e e CT-e para o IBS
-  e a CBS, com novos prazos de cancelamento a partir de 2028.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-receita-federal-e-comite-gestor-unificam-regras
+• Receita e CGIBS publicam norma que unifica regras de 18 documentos
+  fiscais
+  Ato Conjunto nº 12 consolida procedimentos de emissão para NF-e,
+  NFC-e, NFS-e e CT-e visando a adaptação à Reforma Tributária.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-receita-e-cgibs-publicam-norma-que-unifica-regra
 
-• STJ e CNJ firmam acordo para transferir ações previdenciárias à
-  Justiça Federal
-  Termo prevê a absorção progressiva das novas demandas de competência
-  delegada que tramitam atualmente na Justiça estadual.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-stj-e-cnj-firmam-acordo-para-transferir-acoes-pr
+• Receita divulga regras do cashback da CBS com desconto de até R$ 37 em
+  contas
+  Benefício voltado a famílias de baixa renda será aplicado diretamente
+  em faturas de serviços essenciais a partir de janeiro de 2027.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-receita-divulga-regras-do-cashback-da-cbs-com-de
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 533 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15-todas.html
+Todas as 537 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 03:30 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest)
+Gerado automaticamente em 04:54 (BRT) · Edição gerada por IA
+(gemini-flash-lite-latest)
