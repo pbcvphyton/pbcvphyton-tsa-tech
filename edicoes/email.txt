@@ -1,51 +1,51 @@
 TSA TECH
-Quarta-feira, 16 de dezembro de 2026 · 01:16 BRT
+Quarta-feira, 16 de dezembro de 2026 · 01:51 BRT
 
 MANCHETE
 --------
-STF valida Emenda 141 e jornada de trabalho passa para 42 horas semanais
-nesta quarta-feira
-Por 7 a 3, plenário manteve início imediato da escala 5x2; regra prevê
-transição para 40 horas em dezembro de 2027.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-stf-valida-emenda-141-e-jornada-de-trabalho-pass
+Americanas fecha acordo com a Receita para reestruturar dívida de R$ 7,5
+bilhões
+Varejista desembolsará R$ 1,2 bilhão em dinheiro ao longo de 10 anos
+para quitar passivo fiscal e previdenciário.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-americanas-fecha-acordo-com-a-receita-para-reest
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Senado e Câmara aprovam incentivo fiscal permanente para a cadeia
-  produtiva da reciclagem
-  Projetos aprovados nesta terça-feira retiram limite de cinco anos do
-  benefício e ampliam alcance das regras tributárias.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-senado-e-camara-aprovam-incentivo-fiscal-permane
+• STF valida início imediato da escala 5x2 e fixa jornada diária de 8
+  horas e 24 minutos
+  Supremo rejeita adiamento da EC 141 e estabelece que carga de 42 horas
+  deve ser dividida em cinco dias na ausência de regras pactuadas em
+  convenção coletiva.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-stf-valida-inicio-imediato-da-escala-5x2-e-fixa
 
-• Gol detecta invasão a sistemas com vazamento de dados de passageiros e
-  notifica ANPD
-  Acesso não autorizado expôs nomes, CPFs, e-mails e trechos de voos;
-  aérea acionou investigação independente e afirma que senhas e dados
-  bancários não foram atingidos.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-gol-detecta-invasao-a-sistemas-com-vazamento-de
+• Câmara aprova marco da reciclagem com R$ 1,54 bilhão em incentivos
+  tributários
+  Substitutivo ao PLP 321/2026 incluiu renúncias fiscais para cultura,
+  saúde e aviação civil sem compensação.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-camara-aprova-marco-da-reciclagem-com-r-1-54-bil
 
-• Americanas fecha acordo com a Receita Federal para renegociar passivo
-  tributário de R$ 7,5 bilhões
-  Pacto prevê o pagamento em dinheiro de R$ 1,2 bilhão ao longo de dez
-  anos, reduzindo a pressão sobre o caixa.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-americanas-fecha-acordo-com-a-receita-federal-pa
+• BYD rescinde contrato com terceirizada na Bahia após denúncias de
+  trabalho degradante
+  Fabricante suspende obras em Camaçari e dá 48 horas para construtora
+  solucionar pendências após protestos de operários e inquérito
+  instaurado pelo MPT.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-byd-rescinde-contrato-com-terceirizada-na-bahia
 
-• Grupo Casas Bahia esclarece à CVM que plano de recuperação judicial
-  ainda não tem definição
-  Em resposta ao regulador de mercado, varejista afirma que desenho
-  final depende de negociações e que eventual acordo pode prever
-  conversão de dívida.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-grupo-casas-bahia-esclarece-a-cvm-que-plano-de-r
+• STJ julgará se impenhorabilidade de 40 salários-mínimos abrange
+  pessoas jurídicas
+  A Corte Especial do Superior Tribunal de Justiça definirá a aplicação
+  do limite de proteção a saldos em contas de empresas.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-stj-julgara-se-impenhorabilidade-de-40-salarios
 
-• PEC do ajuste fiscal cria regras e restrições para mercado de
-  precatórios
-  Novos mecanismos permitem ao governo adiar pagamentos de dívidas
-  judiciais, negociar descontos e ampliar o papel do Judiciário.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-pec-do-ajuste-fiscal-cria-regras-e-restricoes-pa
+• STJ julgará em 2027 validade de proibições a aluguéis por curta
+  temporada em condomínios
+  A Segunda Seção definirá se condomínios residenciais podem impedir
+  locações via plataformas como o Airbnb sem previsão expressa.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-stj-julgara-em-2027-validade-de-proibicoes-a-alu
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 620 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16-todas.html
+Todas as 628 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 01:16 (BRT) · Edição gerada por IA
+Gerado automaticamente em 01:51 (BRT) · Edição gerada por IA
 (gemini-flash-latest + gemini-flash-lite-latest)
