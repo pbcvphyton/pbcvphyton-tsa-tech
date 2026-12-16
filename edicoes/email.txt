@@ -1,52 +1,52 @@
 TSA TECH
-Quarta-feira, 16 de dezembro de 2026 · 02:52 BRT
+Quarta-feira, 16 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Escala 5x2 entra em vigor com redução de jornada e STF valida regras
-A partir desta quarta-feira (16), jornada semanal passa a ser de 42
-horas, exigindo adequação de acordos coletivos e impacto em horas
-extras.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-escala-5x2-entra-em-vigor-com-reducao-de-jornada
+Início da escala 5x2 e redução para 42 horas semanais exigem adequação
+imediata
+Emenda Constitucional nº 141/2026 entra em vigor com aval do STF,
+trazendo desafios de custos, cálculo de horas extras e necessidade de
+acordos coletivos.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-inicio-da-escala-5x2-e-reducao-para-42-horas-sem
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Gol identifica acesso não autorizado a sistemas e vazamento de dados
-  de passageiros
-  Companhia aérea relata exposição de CPFs, nomes e itinerários de voos,
-  alertando clientes sobre o risco de golpes com cobranças falsas.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-gol-identifica-acesso-nao-autorizado-a-sistemas
+• Câmara aprova MP do Desenrola 3.0 com inclusão de MEIs e deságio de
+  90%
+  Texto aprovado amplia renegociação de dívidas com teto de R$ 15
+  bilhões pela União e retira portabilidade automática do INSS.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-camara-aprova-mp-do-desenrola-3-0-com-inclusao-d
 
-• Americanas fecha acordo com a Receita e pagará R$ 1,2 bilhão de dívida
-  de R$ 7,5 bilhões
-  Termo de reestruturação fiscal prevê desembolsos ao longo de dez anos
-  e quita passivo tributário e previdenciário com cerca de 16% do valor
-  original.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-americanas-fecha-acordo-com-a-receita-e-pagara-r
+• Americanas fecha acordo de R$ 7,5 bilhões com a Receita Federal e
+  pagará R$ 1,2 bilhão
+  Termo de transação prevê quitação em 10 anos de passivo tributário e
+  previdenciário com desembolso consolidado de 16% do total.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-americanas-fecha-acordo-de-r-7-5-bilhoes-com-a-r
 
-• BYD rescinde contrato com terceirizada após denúncias trabalhistas na
-  Bahia
-  Construtora recebeu prazo de 48 horas para solucionar irregularidades
-  apontadas por trabalhadores em Camaçari.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-byd-rescinde-contrato-com-terceirizada-apos-denu
+• STF forma maioria para manter início da transição para escala 5x2
+  nesta quarta-feira
+  Decisão do tribunal confirma a vigência imediata das regras previstas
+  na Emenda Constitucional 141/2026 para a redução da jornada laboral.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-stf-forma-maioria-para-manter-inicio-da-transica
 
-• Senado aprova regulamentação de criptoativos e regras contra lavagem
-  de dinheiro
-  Texto originado da CPI das Pirâmides Financeiras determina a separação
-  do patrimônio de exchanges e clientes e segue para sanção
-  presidencial.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-senado-aprova-regulamentacao-de-criptoativos-e-r
+• Gol detecta acesso indevido a dados pessoais de passageiros e notifica
+  ANPD
+  Incidente atingiu nomes, CPFs e dados de voos de clientes com bilhetes
+  ativos, mas companhia informou que senhas e meios de pagamento não
+  foram comprometidos.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-gol-detecta-acesso-indevido-a-dados-pessoais-de
 
-• Grupo Casas Bahia afirma que plano de recuperação judicial ainda não
-  está definido
-  Em esclarecimento à CVM, companhia aponta que acordo com credores
-  poderá prever conversão de obrigações.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-grupo-casas-bahia-afirma-que-plano-de-recuperaca
+• STF forma maioria e confirma início imediato da jornada 5x2 e fim da
+  escala 6x1
+  Plenário virtual rejeita pedidos de adiamento e mantém vigência da
+  Emenda Constitucional nº 141 a partir desta quarta-feira, com redução
+  progressiva de horas.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-stf-forma-maioria-e-confirma-inicio-imediato-da
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 493 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16-todas.html
+Todas as 642 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 02:52 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest +
-sensenova-6.8-flash-lite)
+Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
+(gemini-flash-latest + gemini-flash-lite-latest)
