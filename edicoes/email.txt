@@ -1,51 +1,51 @@
 TSA TECH
-Terça-feira, 15 de dezembro de 2026 · 05:54 BRT
+Quarta-feira, 16 de dezembro de 2026 · 01:16 BRT
 
 MANCHETE
 --------
-Câmara aprova cobrança de IR sobre LCIs, LCAs e outros títulos
-Novas emissões de LCIs, LCAs, CRIs, CRAs e LIGs passam a pagar 5% de
-Imposto de Renda a partir de janeiro de 2027.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-camara-aprova-cobranca-de-ir-sobre-lcis-lcas-e-o
+STF valida Emenda 141 e jornada de trabalho passa para 42 horas semanais
+nesta quarta-feira
+Por 7 a 3, plenário manteve início imediato da escala 5x2; regra prevê
+transição para 40 horas em dezembro de 2027.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-stf-valida-emenda-141-e-jornada-de-trabalho-pass
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• STF forma maioria contra adiamento da escala 5x2 e nova jornada entra
-  em vigor nesta quarta
-  Regra que limita semana a 42 horas começa a valer no dia 16, enquanto
-  empresas aceleram acordos coletivos e setor industrial reage a
-  críticas do Palácio do Planalto.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-stf-forma-maioria-contra-adiamento-da-escala-5x2
+• Senado e Câmara aprovam incentivo fiscal permanente para a cadeia
+  produtiva da reciclagem
+  Projetos aprovados nesta terça-feira retiram limite de cinco anos do
+  benefício e ampliam alcance das regras tributárias.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-senado-e-camara-aprovam-incentivo-fiscal-permane
 
-• STJ veta prisão civil por dívida de alimentos intimada exclusivamente
-  por WhatsApp
-  Quarta Turma decide por unanimidade que a excepcionalidade da
-  restrição de liberdade exige intimação pessoal realizada por oficial
-  de justiça.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-stj-veta-prisao-civil-por-divida-de-alimentos-in
+• Gol detecta invasão a sistemas com vazamento de dados de passageiros e
+  notifica ANPD
+  Acesso não autorizado expôs nomes, CPFs, e-mails e trechos de voos;
+  aérea acionou investigação independente e afirma que senhas e dados
+  bancários não foram atingidos.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-gol-detecta-invasao-a-sistemas-com-vazamento-de
 
-• Raízen avança em plano de recuperação extrajudicial para renegociar R$
-  61,4 bilhões
-  Companhia divulga as condições dos novos títulos de dívida,
-  impulsionando alta de mais de 20% em suas ações no mercado financeiro.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-raizen-avanca-em-plano-de-recuperacao-extrajudic
+• Americanas fecha acordo com a Receita Federal para renegociar passivo
+  tributário de R$ 7,5 bilhões
+  Pacto prevê o pagamento em dinheiro de R$ 1,2 bilhão ao longo de dez
+  anos, reduzindo a pressão sobre o caixa.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-americanas-fecha-acordo-com-a-receita-federal-pa
 
-• OAB aciona o STF contra a EC 143/2026 por mudanças nas regras de
-  precatórios e benefícios
-  Entidade questiona medidas da PEC do ajuste fiscal que autorizam adiar
-  pagamentos judiciais, impor deságios a credores e restringir revisões
-  previdenciárias.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-oab-aciona-o-stf-contra-a-ec-143-2026-por-mudanc
+• Grupo Casas Bahia esclarece à CVM que plano de recuperação judicial
+  ainda não tem definição
+  Em resposta ao regulador de mercado, varejista afirma que desenho
+  final depende de negociações e que eventual acordo pode prever
+  conversão de dívida.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-grupo-casas-bahia-esclarece-a-cvm-que-plano-de-r
 
-• Receita e CGIBS publicam norma que unifica regras de 18 documentos
-  fiscais
-  Ato Conjunto RFB/CGIBS nº 12 consolida procedimentos de notas fiscais
-  eletrônicas e prepara empresas para a Reforma Tributária.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15.html#s-receita-e-cgibs-publicam-norma-que-unifica-regra
+• PEC do ajuste fiscal cria regras e restrições para mercado de
+  precatórios
+  Novos mecanismos permitem ao governo adiar pagamentos de dívidas
+  judiciais, negociar descontos e ampliar o papel do Judiciário.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-pec-do-ajuste-fiscal-cria-regras-e-restricoes-pa
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 539 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-15-todas.html
+Todas as 620 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
+Gerado automaticamente em 01:16 (BRT) · Edição gerada por IA
 (gemini-flash-latest + gemini-flash-lite-latest)
