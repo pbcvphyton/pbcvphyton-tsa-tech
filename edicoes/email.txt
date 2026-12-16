@@ -1,51 +1,52 @@
 TSA TECH
-Quarta-feira, 16 de dezembro de 2026 · 01:51 BRT
+Quarta-feira, 16 de dezembro de 2026 · 02:52 BRT
 
 MANCHETE
 --------
-Americanas fecha acordo com a Receita para reestruturar dívida de R$ 7,5
-bilhões
-Varejista desembolsará R$ 1,2 bilhão em dinheiro ao longo de 10 anos
-para quitar passivo fiscal e previdenciário.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-americanas-fecha-acordo-com-a-receita-para-reest
+Escala 5x2 entra em vigor com redução de jornada e STF valida regras
+A partir desta quarta-feira (16), jornada semanal passa a ser de 42
+horas, exigindo adequação de acordos coletivos e impacto em horas
+extras.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-escala-5x2-entra-em-vigor-com-reducao-de-jornada
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• STF valida início imediato da escala 5x2 e fixa jornada diária de 8
-  horas e 24 minutos
-  Supremo rejeita adiamento da EC 141 e estabelece que carga de 42 horas
-  deve ser dividida em cinco dias na ausência de regras pactuadas em
-  convenção coletiva.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-stf-valida-inicio-imediato-da-escala-5x2-e-fixa
+• Gol identifica acesso não autorizado a sistemas e vazamento de dados
+  de passageiros
+  Companhia aérea relata exposição de CPFs, nomes e itinerários de voos,
+  alertando clientes sobre o risco de golpes com cobranças falsas.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-gol-identifica-acesso-nao-autorizado-a-sistemas
 
-• Câmara aprova marco da reciclagem com R$ 1,54 bilhão em incentivos
-  tributários
-  Substitutivo ao PLP 321/2026 incluiu renúncias fiscais para cultura,
-  saúde e aviação civil sem compensação.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-camara-aprova-marco-da-reciclagem-com-r-1-54-bil
+• Americanas fecha acordo com a Receita e pagará R$ 1,2 bilhão de dívida
+  de R$ 7,5 bilhões
+  Termo de reestruturação fiscal prevê desembolsos ao longo de dez anos
+  e quita passivo tributário e previdenciário com cerca de 16% do valor
+  original.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-americanas-fecha-acordo-com-a-receita-e-pagara-r
 
-• BYD rescinde contrato com terceirizada na Bahia após denúncias de
-  trabalho degradante
-  Fabricante suspende obras em Camaçari e dá 48 horas para construtora
-  solucionar pendências após protestos de operários e inquérito
-  instaurado pelo MPT.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-byd-rescinde-contrato-com-terceirizada-na-bahia
+• BYD rescinde contrato com terceirizada após denúncias trabalhistas na
+  Bahia
+  Construtora recebeu prazo de 48 horas para solucionar irregularidades
+  apontadas por trabalhadores em Camaçari.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-byd-rescinde-contrato-com-terceirizada-apos-denu
 
-• STJ julgará se impenhorabilidade de 40 salários-mínimos abrange
-  pessoas jurídicas
-  A Corte Especial do Superior Tribunal de Justiça definirá a aplicação
-  do limite de proteção a saldos em contas de empresas.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-stj-julgara-se-impenhorabilidade-de-40-salarios
+• Senado aprova regulamentação de criptoativos e regras contra lavagem
+  de dinheiro
+  Texto originado da CPI das Pirâmides Financeiras determina a separação
+  do patrimônio de exchanges e clientes e segue para sanção
+  presidencial.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-senado-aprova-regulamentacao-de-criptoativos-e-r
 
-• STJ julgará em 2027 validade de proibições a aluguéis por curta
-  temporada em condomínios
-  A Segunda Seção definirá se condomínios residenciais podem impedir
-  locações via plataformas como o Airbnb sem previsão expressa.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-stj-julgara-em-2027-validade-de-proibicoes-a-alu
+• Grupo Casas Bahia afirma que plano de recuperação judicial ainda não
+  está definido
+  Em esclarecimento à CVM, companhia aponta que acordo com credores
+  poderá prever conversão de obrigações.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16.html#s-grupo-casas-bahia-afirma-que-plano-de-recuperaca
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 628 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16-todas.html
+Todas as 493 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-16-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
-Gerado automaticamente em 01:51 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest)
+Gerado automaticamente em 02:52 (BRT) · Edição gerada por IA
+(gemini-flash-latest + gemini-flash-lite-latest +
+sensenova-6.8-flash-lite)
