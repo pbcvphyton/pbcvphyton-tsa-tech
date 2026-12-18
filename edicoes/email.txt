@@ -1,50 +1,53 @@
 TSA TECH
-Quinta-feira, 17 de dezembro de 2026 · 05:54 BRT
+Sexta-feira, 18 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Emenda Constitucional 141 entra em vigor e reduz jornada semanal de
-trabalho para 42 horas
-Regra extingue o modelo 6x1 e concede dois descansos semanais
-remunerados; empresas enfrentam pressão de custos e entidades relatam
-insegurança.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-17.html#s-emenda-constitucional-141-entra-em-vigor-e-reduz
+STF forma maioria para manter início da cobrança da reforma tributária
+em janeiro de 2027
+Supremo rejeita pedidos liminares para adiar vigência da CBS e do IBS;
+sessão virtual extraordinária encerra nesta sexta-feira.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18.html#s-stf-forma-maioria-para-manter-inicio-da-cobranca
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Raízen homologa aumento de capital de R$ 32,2 bilhões e credores
-  assumem controle
-  A operação converte R$ 28,7 bilhões em dívidas e resulta na troca de
-  todo o comando executivo e conselho.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-17.html#s-raizen-homologa-aumento-de-capital-de-r-32-2-bil
+• Senado aprova diferimento de CBS e IBS no agro; Fazenda adverte para
+  aumento na alíquota
+  PLP 342/2026 adia recolhimento para produtos in natura, e pasta
+  econômica alerta para repasse de até 0,5 ponto percentual à alíquota
+  padrão.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18.html#s-senado-aprova-diferimento-de-cbs-e-ibs-no-agro-f
 
-• Governo sanciona pacote de ajuste fiscal com Cide-Digital e nova
-  tributação de bancos
-  A Lei nº 15.588 institui a tributação das grandes plataformas
-  digitais, amplia a contribuição do setor financeiro e altera regras de
-  IR sobre aplicações.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-17.html#s-governo-sanciona-pacote-de-ajuste-fiscal-com-cid
+• Fim de IOF sobre VGBL em 2027 abre espaço para retomada de aportes na
+  previdência privada
+  Cobrança de 5% sobre valores acima de R$ 600 mil anuais retraiu
+  mercado, mas reforma tributária extingue imposto sobre a modalidade a
+  partir de 2027.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18.html#s-fim-de-iof-sobre-vgbl-em-2027-abre-espaco-para-r
 
-• Câmara aprova regulamentação da negociação coletiva no setor público
-  Projeto enviado pelo Executivo estabelece obrigatoriedade de ao menos
-  uma rodada anual de diálogo entre governos e servidores.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-17.html#s-camara-aprova-regulamentacao-da-negociacao-colet
+• Sancionada lei que cria a Cide-Digital de 5% sobre big techs e onera
+  setor bancário
+  Lei 15.588 passa a incidir a partir de abril de 2027; setor de
+  tecnologia aponta risco de retração de investimentos no país.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18.html#s-sancionada-lei-que-cria-a-cide-digital-de-5-sobr
 
-• Senado aprova benefícios tributários à reciclagem com jabutis fiscais
-  Plenário aprovou projeto complementar que ajusta a tributação da
-  cadeia de reciclagem e concede R$ 1,54 bilhão em renúncias fiscais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-17.html#s-senado-aprova-beneficios-tributarios-a-reciclage
+• STF prorroga por mais 90 dias suspensão de multas da NR-1 sobre riscos
+  psicossociais
+  Decisão do ministro André Mendonça adia sanções punitivas contra
+  empresas e concede mais prazo de adaptação às regras de saúde mental
+  corporativa.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18.html#s-stf-prorroga-por-mais-90-dias-suspensao-de-multa
 
-• STF inicia julgamento sobre pedido de adiamento da nova fase da
-  reforma tributária
-  Plenário virtual extraordinário analisa solicitações de entidades
-  empresariais para postergar vigência de regras prevista para janeiro
-  de 2027.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-17.html#s-stf-inicia-julgamento-sobre-pedido-de-adiamento
+• Relator no STJ vota por exigir tentativa prévia extrajudicial antes de
+  ação de consumidor na Justiça
+  Em julgamento na Corte Especial, ministro Ricardo Villas Bôas Cueva
+  propôs condicionar ajuizamento à comprovação de busca de acordo com o
+  fornecedor.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18.html#s-relator-no-stj-vota-por-exigir-tentativa-previa
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 689 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-17-todas.html
+Todas as 654 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest)
+(gemini-flash-latest)
