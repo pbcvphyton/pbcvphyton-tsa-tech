@@ -1,53 +1,55 @@
 TSA TECH
-Sexta-feira, 18 de dezembro de 2026 · 05:54 BRT
+Sábado, 19 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-STF forma maioria para manter início da cobrança da reforma tributária
-em janeiro de 2027
-Supremo rejeita pedidos liminares para adiar vigência da CBS e do IBS;
-sessão virtual extraordinária encerra nesta sexta-feira.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18.html#s-stf-forma-maioria-para-manter-inicio-da-cobranca
+STF rejeita pedido de empresas e confirma início da reforma tributária
+em 1º de janeiro de 2027
+Por 7 a 3, plenário virtual do Supremo mantém cobrança da Contribuição
+sobre Bens e Serviços no prazo e nega pleito de confederações
+empresariais.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19.html#s-stf-rejeita-pedido-de-empresas-e-confirma-inicio
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Senado aprova diferimento de CBS e IBS no agro; Fazenda adverte para
-  aumento na alíquota
-  PLP 342/2026 adia recolhimento para produtos in natura, e pasta
-  econômica alerta para repasse de até 0,5 ponto percentual à alíquota
-  padrão.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18.html#s-senado-aprova-diferimento-de-cbs-e-ibs-no-agro-f
+• STF valida acordo entre União e DF para reestruturar passivos do BRB e
+  garantir depósitos judiciais
+  Termo homologado pelo ministro Luiz Fux envolve linha de R$ 3 bilhões
+  da Caixa, empresa pública para ativos estressados e adesão de
+  tribunais estaduais.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19.html#s-stf-valida-acordo-entre-uniao-e-df-para-reestrut
 
-• Fim de IOF sobre VGBL em 2027 abre espaço para retomada de aportes na
-  previdência privada
-  Cobrança de 5% sobre valores acima de R$ 600 mil anuais retraiu
-  mercado, mas reforma tributária extingue imposto sobre a modalidade a
+• Salário mínimo sobe para R$ 1.743 em 2027 com ganho real de 2,5% e
+  nova jornada
+  Aprovado no Orçamento de 2027, o novo piso nacional embute reajuste de
+  7,5% e projeta diária de R$ 58,10 após a redução da jornada máxima
+  para 42 horas semanais.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19.html#s-salario-minimo-sobe-para-r-1-743-em-2027-com-gan
+
+• Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e estreia
+  units na B3
+  Maior reestruturação da modalidade no país é finalizada em nove meses
+  após aumento de capital de R$ 32,3 bilhões e conversão expressiva de
+  créditos de instituições financeiras.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19.html#s-raizen-conclui-recuperacao-extrajudicial-de-r-61
+
+• Receita restringe uso de créditos judiciais e de outros tributos para
+  abatimento da CBS
+  Parecer Cosit nº 23 estabelece que regras gerais de compensação
+  federal não valem integralmente para o novo tributo que vigora a
   partir de 2027.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18.html#s-fim-de-iof-sobre-vgbl-em-2027-abre-espaco-para-r
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19.html#s-receita-restringe-uso-de-creditos-judiciais-e-de
 
-• Sancionada lei que cria a Cide-Digital de 5% sobre big techs e onera
-  setor bancário
-  Lei 15.588 passa a incidir a partir de abril de 2027; setor de
-  tecnologia aponta risco de retração de investimentos no país.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18.html#s-sancionada-lei-que-cria-a-cide-digital-de-5-sobr
-
-• STF prorroga por mais 90 dias suspensão de multas da NR-1 sobre riscos
-  psicossociais
-  Decisão do ministro André Mendonça adia sanções punitivas contra
-  empresas e concede mais prazo de adaptação às regras de saúde mental
-  corporativa.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18.html#s-stf-prorroga-por-mais-90-dias-suspensao-de-multa
-
-• Relator no STJ vota por exigir tentativa prévia extrajudicial antes de
-  ação de consumidor na Justiça
-  Em julgamento na Corte Especial, ministro Ricardo Villas Bôas Cueva
-  propôs condicionar ajuizamento à comprovação de busca de acordo com o
-  fornecedor.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18.html#s-relator-no-stj-vota-por-exigir-tentativa-previa
+• Câmara aprova texto-base de projeto que regulamenta registro digital
+  de direitos sobre imóveis
+  Proposta altera a Lei de Registros Públicos e estabelece parâmetros
+  legais para a representação eletrônica de direitos imobiliários no
+  país.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19.html#s-camara-aprova-texto-base-de-projeto-que-regulame
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 654 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-18-todas.html
+Todas as 511 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
 (gemini-flash-latest)
