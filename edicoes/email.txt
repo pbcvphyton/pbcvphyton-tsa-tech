@@ -1,55 +1,53 @@
 TSA TECH
-Sábado, 19 de dezembro de 2026 · 05:54 BRT
+Domingo, 20 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-STF rejeita pedido de empresas e confirma início da reforma tributária
-em 1º de janeiro de 2027
-Por 7 a 3, plenário virtual do Supremo mantém cobrança da Contribuição
-sobre Bens e Serviços no prazo e nega pleito de confederações
-empresariais.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19.html#s-stf-rejeita-pedido-de-empresas-e-confirma-inicio
+Fazenda e setor produtivo propõem ao STF adiar início da reforma
+tributária para março
+Acordo prevê manter testes de CBS e IBS e cobrar PIS e Cofins até o fim
+de fevereiro de 2027, mas depende de homologação judicial.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20.html#s-fazenda-e-setor-produtivo-propoem-ao-stf-adiar-i
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• STF valida acordo entre União e DF para reestruturar passivos do BRB e
-  garantir depósitos judiciais
-  Termo homologado pelo ministro Luiz Fux envolve linha de R$ 3 bilhões
-  da Caixa, empresa pública para ativos estressados e adesão de
-  tribunais estaduais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19.html#s-stf-valida-acordo-entre-uniao-e-df-para-reestrut
+• CNJ cria Câmara de Precatórios para apurar fraudes e autoriza
+  suspensão de pagamentos
+  Resolução assinada pelo ministro Edson Fachin regulamenta a Emenda
+  Constitucional 143/2026 e institui colegiado para apurar
+  irregularidades em requisições judiciais.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20.html#s-cnj-cria-camara-de-precatorios-para-apurar-fraud
 
-• Salário mínimo sobe para R$ 1.743 em 2027 com ganho real de 2,5% e
-  nova jornada
-  Aprovado no Orçamento de 2027, o novo piso nacional embute reajuste de
-  7,5% e projeta diária de R$ 58,10 após a redução da jornada máxima
-  para 42 horas semanais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19.html#s-salario-minimo-sobe-para-r-1-743-em-2027-com-gan
+• Sete estados e o DF defendem inclusão de IBS e CBS na base de cálculo
+  do ICMS
+  Manifestações formais revelam que administrações estaduais pretendem
+  cobrar imposto estadual sobre os novos tributos em 2027, gerando risco
+  de bitributação.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20.html#s-sete-estados-e-o-df-defendem-inclusao-de-ibs-e-c
 
-• Raízen conclui recuperação extrajudicial de R$ 61,4 bilhões e estreia
-  units na B3
-  Maior reestruturação da modalidade no país é finalizada em nove meses
-  após aumento de capital de R$ 32,3 bilhões e conversão expressiva de
-  créditos de instituições financeiras.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19.html#s-raizen-conclui-recuperacao-extrajudicial-de-r-61
+• STJ livra empregador de recompor integralmente reserva matemática em
+  previdência privada
+  Segunda Seção definiu que patrocinador de plano não deve arcar sozinho
+  com recomposição após verbas salariais serem reconhecidas na Justiça
+  do Trabalho.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20.html#s-stj-livra-empregador-de-recompor-integralmente-r
 
-• Receita restringe uso de créditos judiciais e de outros tributos para
-  abatimento da CBS
-  Parecer Cosit nº 23 estabelece que regras gerais de compensação
-  federal não valem integralmente para o novo tributo que vigora a
-  partir de 2027.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19.html#s-receita-restringe-uso-de-creditos-judiciais-e-de
+• Fim da escala 6x1 entra em vigor e empresas enfrentam riscos de
+  passivo na transição para jornada 5x2
+  Com a recusa do STF em adiar o início da nova regra, companhias que
+  adiaram ajustes de quadro e escala lidam com incertezas e passivos
+  imediatos.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20.html#s-fim-da-escala-6x1-entra-em-vigor-e-empresas-enfr
 
-• Câmara aprova texto-base de projeto que regulamenta registro digital
-  de direitos sobre imóveis
-  Proposta altera a Lei de Registros Públicos e estabelece parâmetros
-  legais para a representação eletrônica de direitos imobiliários no
-  país.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19.html#s-camara-aprova-texto-base-de-projeto-que-regulame
+• STJ autoriza execução direta de crédito de adiantamento de câmbio
+  contra empresa em recuperação
+  Quarta Turma dispensa pedido de restituição perante juízo
+  recuperacional para credor exigir adiantamento a contrato de câmbio.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20.html#s-stj-autoriza-execucao-direta-de-credito-de-adian
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 511 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-19-todas.html
+Todas as 295 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
-(gemini-flash-latest)
+(gemini-flash-latest + gemini-flash-lite-latest)
