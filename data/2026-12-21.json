@@ -1,0 +1,4438 @@
+{
+ "date": "2026-12-21",
+ "date_label": "Segunda-feira, 21 de dezembro de 2026",
+ "generated_at": "2026-12-21T08:54:43+00:00",
+ "mode": "ai",
+ "model": "gemini-flash-latest + gemini-flash-lite-latest",
+ "editorial": "",
+ "briefing": [
+  "Governo propõe ao STF adiar início da reforma tributária para março de 2027",
+  "Justiça proíbe supermercados de computar feriados como folga na escala 5x2",
+  "Substitutivo ao PL 2.338/2023 traz novo arranjo de governança para inteligência artificial",
+  "TSE abre ação contra Flávio Bolsonaro e prefeito de Salvador por frota de ônibus",
+  "Governo projeta impacto fiscal de até R$ 11,3 bilhões com adiamento da reforma tributária"
+ ],
+ "lead": "governo-propoe-ao-stf-adiar-inicio-da-reforma-tr",
+ "secondary": [
+  "justica-proibe-supermercados-de-computar-feriado",
+  "substitutivo-ao-pl-2-338-2023-traz-novo-arranjo",
+  "tse-abre-acao-contra-flavio-bolsonaro-e-prefeito"
+ ],
+ "highlights": [
+  "governo-projeta-impacto-fiscal-de-ate-r-11-3-bil",
+  "receita-federal-abre-concurso-publico-com-146-va",
+  "presidente-do-tst-afirma-que-escala-5x2-dispensa",
+  "trt-10-condena-caixa-economica-federal-a-indeniz",
+  "estado-de-santa-catarina-e-condenado-a-pagar-r-1"
+ ],
+ "sections": [
+  {
+   "id": "tributario",
+   "title": "Tributário",
+   "color": "#232A30",
+   "story_ids": [
+    "governo-projeta-impacto-fiscal-de-ate-r-11-3-bil",
+    "governo-propoe-ao-stf-adiar-inicio-da-reforma-tr",
+    "receita-federal-abre-concurso-publico-com-146-va"
+   ]
+  },
+  {
+   "id": "trabalhista",
+   "title": "Trabalhista",
+   "color": "#3E5C76",
+   "story_ids": [
+    "justica-proibe-supermercados-de-computar-feriado",
+    "presidente-do-tst-afirma-que-escala-5x2-dispensa"
+   ]
+  },
+  {
+   "id": "civel",
+   "title": "Cível",
+   "color": "#0F7C8C",
+   "story_ids": [
+    "substitutivo-ao-pl-2-338-2023-traz-novo-arranjo",
+    "trt-10-condena-caixa-economica-federal-a-indeniz",
+    "estado-de-santa-catarina-e-condenado-a-pagar-r-1"
+   ]
+  },
+  {
+   "id": "politica",
+   "title": "Política",
+   "color": "#6B3FA0",
+   "story_ids": [
+    "tse-abre-acao-contra-flavio-bolsonaro-e-prefeito"
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "governo-propoe-ao-stf-adiar-inicio-da-reforma-tr",
+   "section": "tributario",
+   "headline": "Governo propõe ao STF adiar início da reforma tributária para março de 2027",
+   "dek": "Acordo entre Ministério da Fazenda, AGU e setor produtivo prorroga em dois meses a entrada em vigor da CBS e do IBS.",
+   "body": [
+    "O Ministério da Fazenda, a Advocacia-Geral da União (AGU) e o Comitê Gestor do IBS assinaram nota conjunta neste sábado (19) para propor ao Supremo Tribunal Federal (STF) o adiamento, de 1º de janeiro para **1º de março de 2027**, do início da cobrança dos novos tributos da reforma tributária. O acordo atende a pleito de confederações empresariais e depende de homologação pela Corte.",
+    "Segundo estimativas da equipe econômica apuradas pelo Valor Econômico, o adiamento terá um impacto fiscal líquido em torno de **R$ 10 bilhões** para a União, valor que será absorvido pela folga de R$ 35,3 bilhões em relação ao centro da meta fiscal para 2027. Tributaristas ouvidos pelos veículos avaliam que a prorrogação evita pressões inflacionárias e problemas operacionais na emissão de notas fiscais, embora apontem riscos e fragilidades jurídicas na via escolhida.",
+    "Entidades representativas dos setores produtivo e contábil, como Fenacon e CFC, elogiaram a medida e destacaram que o prazo adicional é fundamental para a adaptação de empresas de todos os portes às novas exigências do sistema tributário."
+   ],
+   "sources": [
+    {
+     "name": "Valor Econômico",
+     "url": "https://valor.globo.com/legislacao/noticia/2026/12/20/o-que-ainda-falta-ser-definido-na-reforma-tributaria-entenda.ghtml"
+    },
+    {
+     "name": "Estadão",
+     "url": "https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/"
+    },
+    {
+     "name": "InfoMoney",
+     "url": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/"
+    },
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml"
+    },
+    {
+     "name": "Jornal Contábil",
+     "url": "https://jornalcontabil.com.br/noticia/adiamento-da-reforma-tributaria-marco-2027/"
+    },
+    {
+     "name": "Money Times",
+     "url": "https://www.moneytimes.com.br/adiamento-da-reforma-tributaria-esta-sujeito-a-questionamentos-dizem-tributaristas/"
+    },
+    {
+     "name": "Fenacon",
+     "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/"
+    },
+    {
+     "name": "Seu Dinheiro",
+     "url": "https://www.seudinheiro.com/2026/economia/quando-comeca-a-reforma-tributaria-fazenda-propoe-nova-data-ao-stf-sama/"
+    }
+   ],
+   "article_ids": [
+    "a97bb590620d",
+    "4e88244e4a5f",
+    "953045a79fdd",
+    "46eb9de6ece8",
+    "65fdeb2125de",
+    "74c661204fd4",
+    "b2e78f3e01fb",
+    "9fecd83f526c",
+    "944a6b451f39",
+    "ddde01f1903a",
+    "ad652e0b4a8a",
+    "c04f3b44e528",
+    "5e6bc818bf77",
+    "a7965a917c9e",
+    "3b25cc2585eb"
+   ],
+   "importance": 5,
+   "why_it_matters": "O adiamento concede prazo extra para corporações ajustarem sistemas de emissão de notas e precificação, reduzindo riscos de autuações e disfunções operacionais no início da transição.",
+   "image": "https://s2-valor.glbimg.com/091GoTQUddw-_e5RrwKTOZrpJno=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/J/i/E6MEqKR0a1ccq9x2ElNA/eduardo-lucas.png",
+   "published": "2026-12-20T13:00:00+00:00",
+   "lang": "pt",
+   "coverage": {
+    "topic": "Governo propõe ao STF adiar início da reforma tributária para março de 2027",
+    "conclusion": "A cobertura convergiu ao noticiar a proposta de adiamento para março de 2027, dividindo-se entre a ênfase no alívio operacional para as empresas e as análises sobre os custos fiscais e jurídicos.",
+    "outlets": [
+     {
+      "name": "Valor Econômico",
+      "stance": "neutro",
+      "framing": "Aborda de forma ampla os impactos fiscais de R$ 10 bilhões, a visão de especialistas e os desafios operacionais das empresas.",
+      "url": "https://valor.globo.com/legislacao/noticia/2026/12/20/o-que-ainda-falta-ser-definido-na-reforma-tributaria-entenda.ghtml"
+     },
+     {
+      "name": "Estadão",
+      "stance": "neutro",
+      "framing": "Registra o protocolo do termo de acordo no STF e a expectativa de apreciação pela Corte.",
+      "url": "https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/"
+     },
+     {
+      "name": "InfoMoney",
+      "stance": "neutro",
+      "framing": "Resume as implicações práticas da nova data proposta para o início da cobrança dos tributos sobre o consumo.",
+      "url": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/"
+     },
+     {
+      "name": "g1",
+      "stance": "a",
+      "framing": "Enfatiza o respaldo das principais entidades empresariais ao fôlego extra concedido às pequenas e médias empresas.",
+      "url": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml"
+     },
+     {
+      "name": "Jornal Contábil",
+      "stance": "neutro",
+      "framing": "Relata de forma objetiva a nota conjunta e a proposta de acordo protocolada no STF.",
+      "url": "https://jornalcontabil.com.br/noticia/adiamento-da-reforma-tributaria-marco-2027/"
+     },
+     {
+      "name": "Money Times",
+      "stance": "b",
+      "framing": "Destaca a aceitação do acordo pela Fazenda, mas ressalta as advertências de tributaristas sobre questionamentos jurídicos.",
+      "url": "https://www.moneytimes.com.br/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo-fets/"
+     },
+     {
+      "name": "Fenacon",
+      "stance": "a",
+      "framing": "Foca no apoio institucional das entidades empresariais e contábeis à extensão do prazo de preparação.",
+      "url": "https://fenacon.org.br/noticias/governo-propoe-adiar-inicio-da-cbs-e-do-ibs-para-marco-de-2027/"
+     },
+     {
+      "name": "Seu Dinheiro",
+      "stance": "b",
+      "framing": "Equilibra o anúncio do governo com os alertas de tributaristas acerca de eventuais riscos jurídicos da prorrogação.",
+      "url": "https://www.seudinheiro.com/2026/economia/quando-comeca-a-reforma-tributaria-fazenda-propoe-nova-data-ao-stf-sama/"
+     }
+    ],
+    "side_a": "Enfatiza alívio operacional e apoio do setor produtivo",
+    "side_b": "Aponta fragilidade jurídica e impacto fiscal da medida",
+    "section": "tributario",
+    "published": null,
+    "url": null,
+    "article_ids": [
+     "a97bb590620d",
+     "4e88244e4a5f",
+     "953045a79fdd",
+     "46eb9de6ece8",
+     "65fdeb2125de",
+     "74c661204fd4",
+     "b2e78f3e01fb",
+     "9fecd83f526c",
+     "944a6b451f39",
+     "ddde01f1903a",
+     "ad652e0b4a8a",
+     "c04f3b44e528",
+     "5e6bc818bf77",
+     "a7965a917c9e",
+     "3b25cc2585eb"
+    ]
+   },
+   "block": "Tributário"
+  },
+  {
+   "id": "governo-projeta-impacto-fiscal-de-ate-r-11-3-bil",
+   "section": "tributario",
+   "headline": "Governo projeta impacto fiscal de até R$ 11,3 bilhões com adiamento da reforma tributária",
+   "dek": "Acordo enviado ao STF para postergar o início da cobrança dos novos tributos por dois meses prevê redução de repasses a fundos de compensação.",
+   "body": [
+    "O adiamento por dois meses da cobrança dos novos tributos criados pela reforma tributária, de 1º de janeiro para 1º de março, pode custar até **R$ 11,3 bilhões aos cofres do governo federal em 2027**. As estimativas preliminares constam em acordo encaminhado pelo governo ao Supremo Tribunal Federal (STF). A decisão final caberá ao ministro Dias Toffoli, relator do tema na Corte, após o STF manter o calendário original na última sexta-feira por 7 votos a 3.",
+    "Segundo o documento protocolado no Supremo, a União pode deixar de arrecadar entre R$ 14,4 bilhões e R$ 16,9 bilhões com a manutenção dos tributos atuais em janeiro e fevereiro. Por outro lado, o governo prevê reduzir em R$ 10,2 bilhões os repasses a dois fundos de compensação criados pela reforma, sendo que apenas R$ 5,6 bilhões afetarão o resultado primário. Assim, o impacto fiscal líquido estimado situa-se entre **R$ 8,8 bilhões e R$ 11,3 bilhões**."
+   ],
+   "sources": [
+    {
+     "name": "Estadão",
+     "url": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bi-aos-cofres-do-governo-federal-em-2027/"
+    },
+    {
+     "name": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml"
+    }
+   ],
+   "article_ids": [
+    "b7ff97fa15ad",
+    "dc9c47a1228f"
+   ],
+   "importance": 5,
+   "why_it_matters": "O adiamento altera o planejamento financeiro de empresas e o recolhimento de tributos federais no início de 2027, exigindo atenção redobrada das companhias.",
+   "image": "https://www.estadao.com.br/resizer/v2/VJRIFWA3HFIBVPSGZULLCRZV7A.png?auth=f67b6a43778d283535712cae521c8433c8f58dd6e18473857e1872aab98c8f63&smart=true&width=1000",
+   "published": "2026-12-21T02:30:50+00:00",
+   "lang": "pt",
+   "coverage": {
+    "topic": "Governo projeta impacto fiscal de até R$ 11,3 bilhões com adiamento da reforma tributária",
+    "conclusion": "A cobertura convergiu ao detalhar os impactos fiscais e o acordo encaminhado ao STF sobre a postergação da reforma tributária.",
+    "outlets": [
+     {
+      "name": "Estadão",
+      "stance": "neutro",
+      "framing": "Detalha os números do acordo enviado ao STF, apontando a estimativa de perda de arrecadação e os impactos no resultado primário.",
+      "url": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bi-aos-cofres-do-governo-federal-em-2027/"
+     },
+     {
+      "name": "Folha de S.Paulo",
+      "stance": "neutro",
+      "framing": "Foca na projeção de impacto fiscal e na compensação decorrente do adiamento dos repasses aos fundos.",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml"
+     }
+    ],
+    "side_a": "",
+    "side_b": "",
+    "section": "tributario",
+    "published": null,
+    "url": null,
+    "article_ids": [
+     "b7ff97fa15ad",
+     "dc9c47a1228f"
+    ]
+   },
+   "block": "Política & Geopolítica (parte 1 de 5)"
+  },
+  {
+   "id": "receita-federal-abre-concurso-publico-com-146-va",
+   "section": "tributario",
+   "headline": "Receita Federal abre concurso público com 146 vagas e salários de até R$ 22,9 mil",
+   "dek": "Oportunidades são para auditor-fiscal e analista-tributário, com inscrições a partir desta segunda-feira (21).",
+   "body": [
+    "A Receita Federal publicou edital de concurso público com **146 vagas** para os cargos de auditor-fiscal e analista-tributário, com exigência de ensino superior em qualquer área de formação. As inscrições começam às 16h desta segunda-feira (21) e seguem até o dia 4 de fevereiro de 2027, por meio do site da Fundação Getulio Vargas (FGV).",
+    "São oferecidas 30 vagas para auditor-fiscal, com remuneração inicial de **R$ 22.921,71**, e 116 oportunidades para analista-tributário, com salário inicial de **R$ 12.735,99**. O certame prevê reserva de vagas para pessoas com deficiência, candidatos negros, indígenas e quilombolas.",
+    "As provas objetiva e discursiva estão programadas para **21 de março de 2027**, em todas as capitais do país, divididas em dois turnos. A avaliação objetiva contará com 140 questões de múltipla escolha sobre conhecimentos básicos e específicos, incluindo legislação tributária e aduaneira."
+   ],
+   "sources": [
+    {
+     "name": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-abre-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil.shtml"
+    },
+    {
+     "name": "g1",
+     "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/21/receita-federal-abre-inscricoes-para-concurso-com-salarios-de-ate-r-229-mil-veja-como-participar.ghtml"
+    }
+   ],
+   "article_ids": [
+    "1f160fa30676",
+    "5a4622361da0"
+   ],
+   "importance": 4,
+   "why_it_matters": "Representa oportunidade de ingresso na carreira fiscal federal, com impacto na recomposição de quadros da administração tributária.",
+   "image": "https://f.i.uol.com.br/fotografia/2026/12/18/17976135976b25681d7e394_1797613597_3x2_lg.jpg",
+   "published": "2026-12-21T07:00:00+00:00",
+   "lang": "pt",
+   "coverage": {
+    "topic": "Receita Federal abre concurso público com 146 vagas e salários de até R$ 22,9 mil",
+    "conclusion": "A cobertura foi estritamente factual e convergente, detalhando os prazos, valores e requisitos do edital publicado.",
+    "outlets": [
+     {
+      "name": "Folha de S.Paulo",
+      "stance": "neutro",
+      "framing": "Detalha os cargos, vencimentos, regras do edital e o conteúdo programático das provas do concurso.",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-abre-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil.shtml"
+     },
+     {
+      "name": "g1",
+      "stance": "neutro",
+      "framing": "Informa os prazos de inscrição, o número de vagas e os salários iniciais oferecidos pela Receita Federal.",
+      "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/21/receita-federal-abre-inscricoes-para-concurso-com-salarios-de-ate-r-229-mil-veja-como-participar.ghtml"
+     }
+    ],
+    "side_a": "",
+    "side_b": "",
+    "section": "tributario",
+    "published": null,
+    "url": null,
+    "article_ids": [
+     "1f160fa30676",
+     "5a4622361da0"
+    ]
+   },
+   "block": "Tributário"
+  },
+  {
+   "id": "justica-proibe-supermercados-de-computar-feriado",
+   "section": "trabalhista",
+   "headline": "Justiça proíbe supermercados de computar feriados como folga na escala 5x2",
+   "dek": "Decisões na Bahia e no Pará impedem que folgas ordinárias sejam substituídas por feriados de fim de ano e fixam multa para empresas que descumprirem a regra.",
+   "body": [
+    "A Justiça do Trabalho determinou que redes varejistas não podem utilizar os feriados de Natal e Ano-Novo para compensar ou substituir as folgas ordinárias de empregados submetidos à escala 5x2. Em Salvador, o juiz Rodolfo Mário Veiga Pamplona Filho, da 32ª Vara do Trabalho, atendeu a pedido sindical e proibiu um grupo supermercadista de abater os descansos regulares nas semanas festivas, estipulando multa diária de **R$ 1,5 mil por semana** para cada trabalhador prejudicado, conforme noticiou o Conjur.",
+    "Decisão similar foi proferida no Pará, onde a Justiça do Trabalho impediu o Mateus Supermercados de considerar as datas festivas como repouso semanal de funcionários na escala 5x2 em Canaã dos Carajás e regiões próximas, segundo a CNN Brasil. O Conjur registrou ainda liminar semelhante da 3ª Vara do Trabalho de Itabuna (BA). Nos autos baianos, a empresa defendeu o cumprimento das normas coletivas e o princípio da **intervenção mínima na autonomia coletiva** (artigo 8º, parágrafo 3º, da CLT), argumento rejeitado pelo juízo."
+   ],
+   "sources": [
+    {
+     "name": "Conjur",
+     "url": "https://conjur.com.br/2026-dez-20/feriados-de-natal-e-ano-novo-nao-contam-como-folga-remunerada-na-escala-5x2/"
+    },
+    {
+     "name": "CNN Brasil",
+     "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/rede-de-supermercados-e-proibida-pela-justica-de-usar-natal-e-ano-novo-como-folga-de-escala-no-pa/"
+    }
+   ],
+   "article_ids": [
+    "7fe8525e0542",
+    "1ea8c704646c"
+   ],
+   "importance": 4,
+   "why_it_matters": "A jurisprudência veda o uso de feriados para absorver o descanso da escala 5x2, expondo as empresas a multas e passivos trabalhistas no planejamento de escalas.",
+   "image": "https://conjur.com.br/wp-content/uploads/2025/04/blurry-supermarket-aisles-scaled-1.jpg",
+   "published": "2026-12-20T16:52:03+00:00",
+   "lang": "pt",
+   "coverage": {
+    "topic": "Justiça proíbe supermercados de computar feriados como folga na escala 5x2",
+    "conclusion": "A cobertura convergiu na divulgação de medidas liminares que proíbem o abatimento de folgas ordinárias por feriados na escala 5x2.",
+    "outlets": [
+     {
+      "name": "Conjur",
+      "stance": "neutro",
+      "framing": "Enfoca a fundamentação jurídica do juízo de Salvador, a tese patronal do artigo 8º da CLT e os valores das multas cominadas.",
+      "url": "https://conjur.com.br/2026-dez-20/feriados-de-natal-e-ano-novo-nao-contam-como-folga-remunerada-na-escala-5x2/"
+     },
+     {
+      "name": "CNN Brasil",
+      "stance": "neutro",
+      "framing": "Prioriza o caso prático contra a rede Mateus Supermercados no sudeste do Pará e o alcance territorial da ordem judicial.",
+      "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/rede-de-supermercados-e-proibida-pela-justica-de-usar-natal-e-ano-novo-como-folga-de-escala-no-pa/"
+     }
+    ],
+    "side_a": "",
+    "side_b": "",
+    "section": "trabalhista",
+    "published": null,
+    "url": null,
+    "article_ids": [
+     "7fe8525e0542",
+     "1ea8c704646c"
+    ]
+   },
+   "block": "Previdenciário & Trabalhista"
+  },
+  {
+   "id": "substitutivo-ao-pl-2-338-2023-traz-novo-arranjo",
+   "section": "civel",
+   "headline": "Substitutivo ao PL 2.338/2023 traz novo arranjo de governança para inteligência artificial",
+   "dek": "Plenário da Câmara pode votar proposta com mudanças na regulação de IA que geram debates sobre competências de órgãos federais.",
+   "body": [
+    "O Plenário da Câmara pode votar nos próximos dias o substitutivo ao PL 2.338/2023, que institui a regulação da inteligência artificial no Brasil. O texto traz um novo arranjo de governança para o setor que não teria sido debatido nas audiências públicas da Comissão Especial, correndo o risco de aprovação sem amplo escrutínio legislativo.",
+    "A proposta cria o Conselho Brasileiro para Inteligência Artificial (CBIA), presidido pela Casa Civil, levantando discussões no meio jurídico e institucional sobre a distinção entre a coordenação estratégica da transformação digital e a regulação propriamente dita das tecnologias envolvidas."
+   ],
+   "sources": [
+    {
+     "name": "JOTA",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/coordenar-nao-e-regular-o-erro-de-governanca-na-nova-lei-de-ia"
+    }
+   ],
+   "article_ids": [
+    "173dc975de38"
+   ],
+   "importance": 4,
+   "why_it_matters": "A definição do marco regulatório e da governança de IA impactará diretamente os modelos de conformidade e o uso de tecnologia pelas empresas no país.",
+   "image": "https://portal.jota.info/wp-content/uploads/2026/12/deputado-aguinaldo-ribeiro-pl-da-ia.jpg",
+   "published": "2026-12-21T04:52:16+00:00",
+   "lang": "pt",
+   "coverage": null,
+   "block": "Política & Geopolítica (parte 1 de 5)"
+  },
+  {
+   "id": "tse-abre-acao-contra-flavio-bolsonaro-e-prefeito",
+   "section": "politica",
+   "headline": "TSE abre ação contra Flávio Bolsonaro e prefeito de Salvador por frota de ônibus",
+   "dek": "Corregedor-geral eleitoral admite AIJE que apura suposto abuso de poder político e redução de frota no segundo turno.",
+   "body": [
+    "O corregedor-geral eleitoral, Ricardo Villas Bôas Cueva, admitiu o processamento de uma Ação de Investigação Judicial Eleitoral (AIJE) contra o senador e candidato derrotado Flávio Bolsonaro (PL-RJ), o candidato a vice Alfredo Gaspar (PL-AL), o prefeito de Salvador Bruno Reis (União-BA) e o secretário municipal de Mobilidade, Pablo Silva Souza. A ação foi protocolada pela coligação do presidente Luiz Inácio Lula da Silva e pede a inelegibilidade dos investigados.",
+    "A acusação aponta que teria ocorrido uma redução na frota de ônibus em Salvador no segundo turno das eleições, em 25 de outubro, apesar de decreto determinando gratuidade e operação integral. Segundo os advogados, autos do PROCON-BA e fiscalização do TRE-BA registraram ônibus parados nas garagens, com circulação normalizada apenas após ordem judicial durante a tarde."
+   ],
+   "sources": [
+    {
+     "name": "Valor Econômico",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/20/tse-admite-ao-contra-prefeito-de-salvador-e-flvio-bolsonaro-por-reduo-de-frota-de-nibus-no-2-turno.ghtml"
+    },
+    {
+     "name": "Estadão",
+     "url": "https://www.estadao.com.br/politica/tse-aceita-acao-contra-flavio-e-prefeito-por-reducao-da-frota-de-onibus-em-salvador-na-eleicao/"
+    },
+    {
+     "name": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2o-turno-flavio-bolsonaro-e-prefeito-sao-alvos.shtml"
+    }
+   ],
+   "article_ids": [
+    "7f8e4d02cf70",
+    "ed5f42ae6186",
+    "32ebc3bbf534"
+   ],
+   "importance": 3,
+   "why_it_matters": "O andamento da ação eleitoral pode resultar em penalidades de inelegibilidade para figuras políticas de destaque da oposição e da administração municipal.",
+   "image": "https://s2-valor.glbimg.com/x1WwEA_m2dOP8ADeVWJXxRVtI_s=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/r/C/1onNB6TFapd994rpGmTA/116715069-pessoas-em-ponto-de-onibus-em-salvador-mais-de-70-onibus-foram-impedidos-de-circular.-secr.jpg",
+   "published": "2026-12-20T22:22:50+00:00",
+   "lang": "pt",
+   "coverage": {
+    "topic": "TSE abre ação contra Flávio Bolsonaro e prefeito de Salvador por frota de ônibus",
+    "conclusion": "Os veículos relataram de maneira uniforme a abertura da ação judicial pelo TSE e os argumentos das partes envolvidas.",
+    "outlets": [
+     {
+      "name": "Valor Econômico",
+      "stance": "neutro",
+      "framing": "Detalha os fundamentos jurídicos da AIJE protocolada pela base governista e as alegações sobre a frota de ônibus.",
+      "url": "https://valor.globo.com/politica/noticia/2026/12/20/tse-admite-ao-contra-prefeito-de-salvador-e-flvio-bolsonaro-por-reduo-de-frota-de-nibus-no-2-turno.ghtml"
+     },
+     {
+      "name": "Estadão",
+      "stance": "neutro",
+      "framing": "Informa a aceitação da ação pelo TSE com foco nos pedidos de inelegibilidade dos réus.",
+      "url": "https://www.estadao.com.br/politica/tse-aceita-acao-contra-flavio-e-prefeito-por-reducao-da-frota-de-onibus-em-salvador-na-eleicao/"
+     },
+     {
+      "name": "Folha de S.Paulo",
+      "stance": "neutro",
+      "framing": "Destaca a abertura da investigação pelo TSE sobre o suposto abuso de poder político em Salvador.",
+      "url": "https://www1.folha.uol.com.br/poder/2026/12/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2o-turno-flavio-bolsonaro-e-prefeito-sao-alvos.shtml"
+     }
+    ],
+    "side_a": "",
+    "side_b": "",
+    "section": "politica",
+    "published": null,
+    "url": null,
+    "article_ids": [
+     "7f8e4d02cf70",
+     "ed5f42ae6186",
+     "32ebc3bbf534"
+    ]
+   },
+   "block": "Política & Geopolítica (parte 1 de 5)"
+  },
+  {
+   "id": "presidente-do-tst-afirma-que-escala-5x2-dispensa",
+   "section": "trabalhista",
+   "headline": "Presidente do TST afirma que escala 5x2 dispensa nova legislação",
+   "dek": "Ministro Luiz Philippe Vieira de Mello Filho sustenta que as normas já editadas garantem segurança jurídica para a transição nas empresas.",
+   "body": [
+    "O presidente do Tribunal Superior do Trabalho (TST), ministro Luiz Philippe Vieira de Mello Filho, afirmou que a implementação da escala 5x2 dispensa a edição de uma nova lei para ser regulamentada ou prevenir disputas judiciais, conforme reportagem da Folha de S.Paulo. Para o magistrado, o conjunto normativo já editado confere condições jurídicas suficientes para que as empresas adotem a nova jornada de trabalho.",
+    "A posição da presidência da corte trabalhista surge em meio às incertezas corporativas com o fim da jornada 6x1 e a adaptação dos turnos de trabalho. Ao sustentar que as **normas editadas até agora** atendem às exigências de segurança jurídica, o magistrado sinaliza que litígios resultantes da escala 5x2 deverão ser dirimidos com base no arcabouço da Consolidação das Leis do Trabalho e nos entendimentos já consolidados."
+   ],
+   "sources": [
+    {
+     "name": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-tst-diz-que-escala-5x2-dispensa-nova-lei.shtml"
+    }
+   ],
+   "article_ids": [
+    "d00b2367e405"
+   ],
+   "importance": 3,
+   "why_it_matters": "Indica aos departamentos jurídicos e de recursos humanos que a adequação à escala 5x2 deve ocorrer sob as regras vigentes, sem expectativa de carência legal.",
+   "image": "https://f.i.uol.com.br/fotografia/2026/12/15/17973811886b21dc44858b5_1797381188_3x2_rt.jpg",
+   "published": "2026-12-21T07:00:00+00:00",
+   "lang": "pt",
+   "coverage": null,
+   "block": "Previdenciário & Trabalhista"
+  },
+  {
+   "id": "trt-10-condena-caixa-economica-federal-a-indeniz",
+   "section": "civel",
+   "headline": "TRT-10 condena Caixa Econômica Federal a indenizar família após suicídio de empregado",
+   "dek": "Decisão do Tribunal Regional do Trabalho da 10ª Região estabelece reparação por danos morais para a viúva de funcionário.",
+   "body": [
+    "O Tribunal Regional do Trabalho da 10ª Região (TRT-10) condenou a Caixa Econômica Federal a pagar indenização por danos morais a Edneide Lisboa, viúva do empregado Sérgio Batista, que cometeu suicídio em julho de 2022, segundo informou a **Folha de S.Paulo**.",
+    "A decisão judicial impõe à instituição financeira responsabilidade sobre o caso, embora os detalhes específicos dos fundamentos jurídicos da condenação não tenham sido integralmente detalhados no relatório veiculado pelo jornal."
+   ],
+   "sources": [
+    {
+     "name": "Folha de S.Paulo",
+     "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/tribunal-condena-caixa-a-indenizar-familia-de-diretor-que-cometeu-suicidio.shtml"
+    }
+   ],
+   "article_ids": [
+    "0c5699b57fd9"
+   ],
+   "importance": 3,
+   "why_it_matters": "A decisão eleva o risco de responsabilização cível e trabalhista para empregadores em casos extremos de saúde mental e assédio no ambiente corporativo.",
+   "image": "https://f.i.uol.com.br/fotografia/2026/05/18/17791352176a0b72f1ad971_1779135217_3x2_rt.jpg",
+   "published": "2026-12-21T02:00:00+00:00",
+   "lang": "pt",
+   "coverage": null,
+   "block": "Recuperação, Cível & Imobiliário"
+  },
+  {
+   "id": "estado-de-santa-catarina-e-condenado-a-pagar-r-1",
+   "section": "civel",
+   "headline": "Estado de Santa Catarina é condenado a pagar R$ 10 mil por divulgação de foto de algemado",
+   "dek": "Juiz da Fazenda Pública de Criciúma entendeu que exposição de ex-vereador em delegacia gera dano moral.",
+   "body": [
+    "O juiz Evandro Volmar Rizzo, da 2ª Vara da Fazenda Pública de Criciúma (SC), condenou o estado de Santa Catarina ao pagamento de R$ 10 mil em indenização por danos morais a um ex-vereador, conforme noticiou o **Conjur**. A condenação decorre da divulgação de uma fotografia em que o político aparecia algemado dentro de uma delegacia de polícia.",
+    "A decisão reforça o entendimento sobre a ilicitude na exposição pública de detidos antes do devido processo legal e de condenação definitiva, impondo ônus financeiro aos cofres estaduais por atos de divulgação de sua polícia."
+   ],
+   "sources": [
+    {
+     "name": "Conjur",
+     "url": "https://conjur.com.br/2026-dez-20/vereador-fotografado-algemado-em-delegacia-sera-indenizado-pelo-estado/"
+    }
+   ],
+   "article_ids": [
+    "7747fa370ba6"
+   ],
+   "importance": 3,
+   "why_it_matters": "Obriga órgãos públicos de segurança a redobrarem o cuidado com a divulgação de imagens de investigados e presos para evitar passivos indenizatórios.",
+   "image": "https://conjur.com.br/wp-content/uploads/2026/12/selective-focus-shot-male-hands-handcuffs-wooden-table-scaled.jpg",
+   "published": "2026-12-20T15:35:40+00:00",
+   "lang": "pt",
+   "coverage": null,
+   "block": "Recuperação, Cível & Imobiliário"
+  }
+ ],
+ "quotes": [
+  {
+   "id": "usd",
+   "label": "Dólar",
+   "value": 5.6782,
+   "display": "R$ 5,68",
+   "change_pct": 0.0,
+   "kind": "fx",
+   "as_of": "2026-12-21T04:16:02+00:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "id": "eur",
+   "label": "Euro",
+   "value": 6.0662,
+   "display": "R$ 6,07",
+   "change_pct": 0.502,
+   "kind": "fx",
+   "as_of": "2026-12-21T04:43:10+00:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "id": "cny",
+   "label": "Yuan",
+   "value": 0.8465,
+   "display": "R$ 0,85",
+   "change_pct": -0.0449,
+   "kind": "fx",
+   "as_of": "2026-12-21T04:43:10+00:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "id": "ibov",
+   "label": "Ibovespa",
+   "value": 165061.4,
+   "display": "165.061 pts",
+   "change_pct": 0.021,
+   "kind": "index",
+   "as_of": "2026-12-18T21:19:00+00:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "id": "ifix",
+   "label": "IFIX",
+   "value": 3468.77,
+   "display": "3.469 pts",
+   "change_pct": 1.266,
+   "kind": "index",
+   "as_of": "2026-12-18T21:19:00+00:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "id": "spx",
+   "label": "S&P 500",
+   "value": 7301.33,
+   "display": "7.301 pts",
+   "change_pct": 1.455,
+   "kind": "index",
+   "as_of": "2026-12-18T21:40:32+00:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "id": "brent",
+   "label": "Brent",
+   "value": 87.53,
+   "display": "US$ 87,53",
+   "change_pct": -0.308,
+   "kind": "commodity",
+   "as_of": "2026-12-21T08:44:05+00:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "id": "gold",
+   "label": "Ouro",
+   "value": 3658.7,
+   "display": "US$ 3.659",
+   "change_pct": -0.522,
+   "kind": "commodity",
+   "as_of": "2026-12-21T08:44:29+00:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "id": "btc",
+   "label": "Bitcoin",
+   "value": 45494.82,
+   "display": "US$ 45.495",
+   "change_pct": -2.277,
+   "kind": "crypto",
+   "as_of": "2026-12-21T08:54:37+00:00",
+   "source": "Yahoo Finance"
+  },
+  {
+   "id": "selic",
+   "label": "Selic",
+   "value": 13.75,
+   "display": "13,75%",
+   "change_pct": null,
+   "kind": "rate",
+   "as_of": "2026-12-21",
+   "source": "Banco Central (SGS)"
+  },
+  {
+   "id": "ipca12m",
+   "label": "IPCA 12m",
+   "value": 4.82,
+   "display": "4,82%",
+   "change_pct": null,
+   "kind": "inflation",
+   "as_of": "2026-11",
+   "source": "Banco Central (SGS)"
+  },
+  {
+   "id": "incc12m",
+   "label": "INCC 12m",
+   "value": 6.6501721978150075,
+   "display": "6,65%",
+   "change_pct": null,
+   "kind": "inflation",
+   "as_of": "2026-11",
+   "source": "Banco Central (SGS)"
+  }
+ ],
+ "weather": [
+  {
+   "city": "São Paulo",
+   "current_c": 20.6,
+   "current_emoji": "🌤️",
+   "current_desc": "Predominantemente limpo",
+   "today_min": 20.3,
+   "today_max": 31.9,
+   "tomorrow_min": 20.5,
+   "tomorrow_max": 32.4,
+   "tomorrow_emoji": "⛈️",
+   "tomorrow_desc": "Trovoadas"
+  },
+  {
+   "city": "Montevidéu",
+   "current_c": 21.9,
+   "current_emoji": "⛅",
+   "current_desc": "Parcialmente nublado",
+   "today_min": 21.9,
+   "today_max": 29.9,
+   "tomorrow_min": 22.1,
+   "tomorrow_max": 26.1,
+   "tomorrow_emoji": "⛈️",
+   "tomorrow_desc": "Trovoadas com granizo fraco"
+  }
+ ],
+ "stats": {
+  "sources_total": 63,
+  "sources_ok": 57,
+  "sources_failed": [
+   {
+    "source_id": "receitafederal",
+    "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/RSS",
+    "error": "erro de rede: URLError: [Errno 101] Network is unreachable"
+   },
+   {
+    "source_id": "camara",
+    "url": "https://www.camara.leg.br/noticias/rss/dinamico/ECONOMIA",
+    "error": "timeout"
+   },
+   {
+    "source_id": "stj",
+    "url": "https://res.stj.jus.br/hrestp-c-portalp/RSS.xml",
+    "error": "timeout"
+   },
+   {
+    "source_id": "camara",
+    "url": "https://www.camara.leg.br/noticias/rss/dinamico/DIREITO-E-JUSTICA",
+    "error": "timeout"
+   },
+   {
+    "source_id": "senado",
+    "url": "https://www12.senado.leg.br/noticias/rss",
+    "error": "timeout"
+   },
+   {
+    "source_id": "secovi",
+    "url": "https://www.secovi.com.br/feed",
+    "error": "erro de certificado SSL"
+   }
+  ],
+  "articles_collected": 257,
+  "articles_considered": 257,
+  "llm_input_tokens": 26331,
+  "llm_output_tokens": 6861
+ },
+ "wire": [
+  {
+   "title": "Justiça Federal adia por 90 dias pagamento da CBS",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/12/21/justica-federal-adia-por-90-dias-pagamento-da-cbs.ghtml",
+   "source": "Valor Econômico",
+   "published": "2026-12-21T08:00:00+00:00",
+   "section": "tributario"
+  },
+  {
+   "title": "‘Produção nacional equivalente’ no Redata: o que falta esclarecer",
+   "url": "https://valor.globo.com/legislacao/coluna/producao-nacional-equivalente-no-redata-o-que-falta-esclarecer.ghtml",
+   "source": "Valor Econômico",
+   "published": "2026-12-21T08:00:00+00:00",
+   "section": "tributario"
+  },
+  {
+   "title": "Escola, IPTU e IPVA à vista ou parcelado? Veja a partir de que desconto compensa",
+   "url": "https://www.infomoney.com.br/minhas-financas/condominio-escola-iptu-e-ipva-veja-quando-vale-a-pena-pagar-a-vista-e-quando-nao/",
+   "source": "InfoMoney",
+   "published": "2026-12-21T08:00:00+00:00",
+   "section": "tributario"
+  },
+  {
+   "title": "Previ recebe selo de ‘excelente’ em avaliação da Fitch",
+   "url": "https://valor.globo.com/financas/noticia/2026/12/21/previ-recebe-selo-de-excelente-em-avaliacao-da-fitch.ghtml",
+   "source": "Valor Econômico",
+   "published": "2026-12-21T08:00:00+00:00",
+   "section": "previdenciario"
+  },
+  {
+   "title": "Como manter meu padrão de vida após a aposentadoria?",
+   "url": "https://valor.globo.com/financas/consultorio-financeiro/coluna/como-manter-meu-padrao-de-vida-apos-a-aposentadoria.ghtml",
+   "source": "Valor Econômico",
+   "published": "2026-12-21T08:00:00+00:00",
+   "section": "previdenciario"
+  },
+  {
+   "title": "Entenda como fica o pagamento de VR, VA e vale-transporte com o fim da escala 6x1",
+   "url": "https://www1.folha.uol.com.br/mercado/2026/12/entenda-como-fica-o-pagamento-de-vr-va-e-vale-transporte-com-o-fim-da-escala-6x1.shtml",
+   "source": "Folha de S.Paulo",
+   "published": "2026-12-21T07:00:00+00:00",
+   "section": "trabalhista"
+  },
+  {
+   "title": "13º salário: valor não caiu na conta ou veio errado? Veja o que fazer e quais são seus direitos",
+   "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/21/13o-salario-valor-nao-caiu-na-conta-ou-veio-errado-veja-o-que-fazer-e-quais-sao-seus-direitos.ghtml",
+   "source": "g1",
+   "published": "2026-12-21T06:00:01+00:00",
+   "section": "trabalhista"
+  },
+  {
+   "title": "MEI faz 18 anos e segmento tem expansão de 21% nos registros a partir de 2023",
+   "url": "https://fenacon.org.br/noticias/mei-faz-18-anos-e-segmento-tem-expansao-de-21-nos-registros-a-partir-de-2023/",
+   "source": "Fenacon",
+   "published": "2026-12-21T03:54:00+00:00",
+   "section": "tributario"
+  },
+  {
+   "title": "Uma tarefa combinada, uma entrega com hora marcada",
+   "url": "https://valor.globo.com/conteudo-de-marca/chatgpt/noticia/2026/12/21/uma-tarefa-combinada-uma-entrega-com-hora-marcada.ghtml",
+   "source": "Valor Econômico",
+   "published": "2026-12-21T03:53:05+00:00",
+   "section": "tributario"
+  },
+  {
+   "title": "Receita Federal esclarece tributação de abono do Fundeb pago a profissionais da educação no ano seguinte",
+   "url": "https://fenacon.org.br/noticias/receita-federal-esclarece-tributacao-de-abono-do-fundeb-pago-a-profissionais-da-educacao-no-ano-seguinte/",
+   "source": "Fenacon",
+   "published": "2026-12-21T03:38:00+00:00",
+   "section": "tributario"
+  },
+  {
+   "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
+   "url": "https://fenacon.org.br/noticias/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias/",
+   "source": "Fenacon",
+   "published": "2026-12-21T03:36:00+00:00",
+   "section": "tributario"
+  },
+  {
+   "title": "NFS-e Nacional publica Nota Técnica nº 011/2026 com o novo modelo para Plataformas e Serviços Digitais",
+   "url": "https://fenacon.org.br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais/",
+   "source": "Fenacon",
+   "published": "2026-12-21T03:31:00+00:00",
+   "section": "tributario"
+  },
+  {
+   "title": "Dividendos na LTDA: o que muda no acordo de sócios, pró-labore e ata",
+   "url": "https://fenacon.org.br/noticias/dividendos-na-ltda-o-que-muda-no-acordo-de-socios-pro-labore-e-ata/",
+   "source": "Fenacon",
+   "published": "2026-12-21T03:23:00+00:00",
+   "section": "tributario"
+  },
+  {
+   "title": "Receita Federal abre consulta ao lote residual de restituição do IR nesta terça",
+   "url": "https://fenacon.org.br/noticias/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-ir-nesta-terca/",
+   "source": "Fenacon",
+   "published": "2026-12-21T03:01:00+00:00",
+   "section": "tributario"
+  },
+  {
+   "title": "Frigorífico de SC anuncia encerramento das atividades e cita Reforma Tributária e escala 5×2",
+   "url": "https://www.cnnbrasil.com.br/agro/frigorifico-de-sc-anuncia-encerramento-das-atividades-e-cita-reforma-tributaria-e-escala-5x2/",
+   "source": "CNN Brasil",
+   "published": "2026-12-20T22:12:29+00:00",
+   "section": "tributario"
+  }
+ ],
+ "compared": [
+  {
+   "topic": "Anúncio de novos ministros e despedida de Mauro Vieira do Itamaraty",
+   "conclusion": "A cobertura convergiu integralmente ao relatar os anúncios ministeriais e as declarações de transição no Itamaraty.",
+   "outlets": [
+    {
+     "name": "Valor Econômico",
+     "stance": "neutro",
+     "framing": "Noticia as confirmações de ministros por Lula e a mensagem de despedida do chanceler Mauro Vieira.",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/20/lula-confirma-nomes-para-ministrios-da-gesto-e-inovao-relaes-exteriores-cultura-e-trabalho.ghtml"
+    },
+    {
+     "name": "InfoMoney",
+     "stance": "neutro",
+     "framing": "Aborda a despedida de Mauro Vieira da chancelaria após o anúncio da substituição.",
+     "url": "https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/"
+    },
+    {
+     "name": "Estadão",
+     "stance": "neutro",
+     "framing": "Foca na manutenção dos ministros da Gestão, Trabalho e Cultura na equipe ministerial.",
+     "url": "https://www.estadao.com.br/politica/lula-decide-manter-margareth-menezes-esther-dweck-e-luiz-marinho-na-equipe-ministerial/"
+    },
+    {
+     "name": "Folha de S.Paulo",
+     "stance": "neutro",
+     "framing": "Registra a troca no Itamaraty com a indicação de Audo Faleiro e a saída de Mauro Vieira.",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml"
+    },
+    {
+     "name": "g1",
+     "stance": "neutro",
+     "framing": "Lista os nomes confirmados pelo presidente e destaca a declaração de Vieira sobre o fim do isolamento internacional.",
+     "url": "https://g1.globo.com/politica/politico/noticia/2026/12/20/de-saida-do-itamaraty-mauro-vieira-deseja-sorte-a-sucessor-agradece-lula-e-diz-que-brasil-saiu-do-isolamento-internacional.ghtml"
+    },
+    {
+     "name": "Seu Dinheiro",
+     "stance": "neutro",
+     "framing": "Resume as escolhas ministeriais divulgadas pelo governo.",
+     "url": "https://www.seudinheiro.com/2026/politica/lula-mantem-marinho-no-trabalho-e-margareth-menezes-na-cultura-veja-as-outras-escolhas-para-o-novo-governo-sama/"
+    },
+    {
+     "name": "Agência Brasil",
+     "stance": "neutro",
+     "framing": "Aponta a indicação de Audo Faleiro e o balanço da gestão de Mauro Vieira.",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento"
+    },
+    {
+     "name": "Money Times",
+     "stance": "neutro",
+     "framing": "Destaca a confirmação da permanência de ministros e a escolha para as Relações Exteriores.",
+     "url": "https://www.moneytimes.com.br/lula-anuncia-permanencia-de-3-ministros-veja-quais-rnda/"
+    },
+    {
+     "name": "Exame",
+     "stance": "neutro",
+     "framing": "Enfatiza a manifestação de despedida de Mauro Vieira do comando da pasta.",
+     "url": "https://exame.com/brasil/mauro-vieira-se-despede-do-itamaraty-e-cita-esforco-para-tirar-brasil-do-isolamento-internacional/"
+    },
+    {
+     "name": "CNN Brasil",
+     "stance": "neutro",
+     "framing": "Repercute os agradecimentos e a saída do atual titular do Itamaraty.",
+     "url": "https://www.cnnbrasil.com.br/politica/vieira-agradece-lula-e-se-despede-do-itamaraty-apos-anuncio-de-faleiro-profunda-gratidao/"
+    }
+   ],
+   "side_a": "",
+   "side_b": "",
+   "section": "politica",
+   "published": "2026-12-21T08:00:00+00:00",
+   "url": "https://valor.globo.com/politica/noticia/2026/12/20/lula-confirma-nomes-para-ministrios-da-gesto-e-inovao-relaes-exteriores-cultura-e-trabalho.ghtml",
+   "article_ids": [
+    "c622d59a8909",
+    "2c8d639e2b4d",
+    "cc4c6023aeaa",
+    "275d21f9bcbb",
+    "688d98eabdd6",
+    "a6d1c9bbf66d",
+    "a944a40951ea",
+    "85e6a6dc9abd",
+    "efc102b686bc",
+    "af9ad7e4ba20",
+    "720ffc97bf33",
+    "b728cbe616bd",
+    "b08d3624974c",
+    "628bd5c3bc6d"
+   ]
+  },
+  {
+   "topic": "Divulgação da lista de artistas para os shows da posse presidencial",
+   "conclusion": "A cobertura seguiu unânime ao divulgar a programação artística e os preparativos para a posse presidencial.",
+   "outlets": [
+    {
+     "name": "Estadão",
+     "stance": "neutro",
+     "framing": "Informa os detalhes da programação e os nomes confirmados pela primeira-dama Janja.",
+     "url": "https://www.estadao.com.br/politica/posse-de-lula-tera-shows-de-70-artistas-ney-matogrosso-e-pabllo-vittar-estao-na-lista-veja-npr/"
+    },
+    {
+     "name": "Folha de S.Paulo",
+     "stance": "neutro",
+     "framing": "Lista os principais artistas musicais que se apresentarão no festival da posse.",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/festival-na-posse-de-lula-tera-ney-matogrosso-pabllo-vittar-alceu-valenca-e-baiana-system.shtml"
+    },
+    {
+     "name": "g1",
+     "stance": "neutro",
+     "framing": "Destaca a divulgação da programação cultural completa para a Esplanada dos Ministérios.",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/20/janja-anuncia-novas-atracoes-para-posse-de-lula-veja-o-que-se-sabe.ghtml"
+    },
+    {
+     "name": "Agência Brasil",
+     "stance": "neutro",
+     "framing": "Aponta os nomes adicionais que integrarão o Festival do Brasil.",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula"
+    },
+    {
+     "name": "CNN Brasil",
+     "stance": "neutro",
+     "framing": "Repercute os anúncios feitos pela coordenação da cerimônia de posse.",
+     "url": "https://www.cnnbrasil.com.br/politica/planalto-anuncia-lista-final-de-artistas-que-se-apresentarao-na-posse-de-lula-saiba-quais/"
+    }
+   ],
+   "side_a": "",
+   "side_b": "",
+   "section": "politica",
+   "published": "2026-12-20T21:02:00+00:00",
+   "url": "https://www.estadao.com.br/politica/posse-de-lula-tera-shows-de-70-artistas-ney-matogrosso-e-pabllo-vittar-estao-na-lista-veja-npr/",
+   "article_ids": [
+    "7e48b8f74ee5",
+    "ae7508f9dcad",
+    "f8d1c77c9e13",
+    "f81a164e62b5",
+    "a82f341c7211"
+   ]
+  },
+  {
+   "topic": "Desdobramentos setoriais e jurídicos do adiamento da reforma tributária",
+   "conclusion": "Os veículos abordaram impactos setoriais variados e reações jurídicas decorrentes da transição tributária e das discussões de cronograma.",
+   "outlets": [
+    {
+     "name": "Valor Econômico",
+     "stance": "neutro",
+     "framing": "Traz liminares isoladas na Justiça Federal, avaliações críticas de tributaristas sobre a fragilidade da via de adiamento e reflexos no setor aéreo.",
+     "url": "https://valor.globo.com/legislacao/noticia/2026/12/21/justica-federal-adia-por-90-dias-pagamento-da-cbs.ghtml"
+    },
+    {
+     "name": "Suno Notícias",
+     "stance": "neutro",
+     "framing": "",
+     "url": "https://www.suno.com.br/noticias/acoes-dividendos-todos-os-meses-2027-81226/"
+    },
+    {
+     "name": "CNN Brasil",
+     "stance": "neutro",
+     "framing": "Relata o encerramento de atividades de frigorífico em Santa Catarina atribuindo parte das dificuldades à reforma tributária e leis trabalhistas.",
+     "url": "https://www.cnnbrasil.com.br/agro/frigorifico-de-sc-anuncia-encerramento-das-atividades-e-cita-reforma-tributaria-e-escala-5x2/"
+    }
+   ],
+   "side_a": "",
+   "side_b": "",
+   "section": "tributario",
+   "published": "2026-12-21T08:00:00+00:00",
+   "url": "https://valor.globo.com/legislacao/noticia/2026/12/21/justica-federal-adia-por-90-dias-pagamento-da-cbs.ghtml",
+   "article_ids": [
+    "21cc6bdee741",
+    "b46ca917e9f4",
+    "f36d1381bccb",
+    "b8e2c7e63f8e",
+    "6c77dae3fdb0"
+   ]
+  }
+ ],
+ "rationale": {
+  "method": "blocos",
+  "provider": "gemini → gemini_lite",
+  "articles": 257,
+  "outlets": 22,
+  "groups": 199,
+  "topics": 187,
+  "calls": 27,
+  "blocks": [
+   {
+    "name": "Tributário",
+    "sections": [
+     "tributario"
+    ],
+    "articles": 40,
+    "groups": 32,
+    "stories": 2,
+    "compared": 1,
+    "ok": true
+   },
+   {
+    "name": "Previdenciário & Trabalhista",
+    "sections": [
+     "previdenciario",
+     "trabalhista"
+    ],
+    "articles": 12,
+    "groups": 11,
+    "stories": 2,
+    "compared": 0,
+    "ok": true
+   },
+   {
+    "name": "Recuperação, Cível & Imobiliário",
+    "sections": [
+     "recuperacao",
+     "civel",
+     "imobiliario"
+    ],
+    "articles": 10,
+    "groups": 10,
+    "stories": 2,
+    "compared": 0,
+    "ok": true
+   },
+   {
+    "name": "Política & Geopolítica (parte 1 de 5)",
+    "sections": [
+     "politica",
+     "mundo"
+    ],
+    "articles": 33,
+    "groups": 10,
+    "stories": 3,
+    "compared": 2,
+    "ok": true
+   },
+   {
+    "name": "Política & Geopolítica (parte 2 de 5)",
+    "sections": [
+     "politica",
+     "mundo"
+    ],
+    "articles": 21,
+    "groups": 20,
+    "stories": 0,
+    "compared": 0,
+    "ok": false
+   },
+   {
+    "name": "Política & Geopolítica (parte 3 de 5)",
+    "sections": [
+     "politica",
+     "mundo"
+    ],
+    "articles": 32,
+    "groups": 32,
+    "stories": 0,
+    "compared": 0,
+    "ok": false
+   },
+   {
+    "name": "Política & Geopolítica (parte 4 de 5)",
+    "sections": [
+     "politica",
+     "mundo"
+    ],
+    "articles": 42,
+    "groups": 19,
+    "stories": 0,
+    "compared": 0,
+    "ok": false
+   },
+   {
+    "name": "Política & Geopolítica (parte 5 de 5)",
+    "sections": [
+     "politica",
+     "mundo"
+    ],
+    "articles": 67,
+    "groups": 65,
+    "stories": 0,
+    "compared": 0,
+    "ok": false
+   }
+  ]
+ },
+ "index": [
+  {
+   "section": "tributario",
+   "title": "Governo propõe ao STF adiar início da reforma tributária para março de 2027",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "O que ainda falta ser definido na reforma tributária. Entenda",
+     "url": "https://valor.globo.com/legislacao/noticia/2026/12/20/o-que-ainda-falta-ser-definido-na-reforma-tributaria-entenda.ghtml",
+     "published": "2026-12-20T13:00:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Valor Econômico",
+     "title": "Adiamento da reforma tributária terá impacto em torno de R$ 10 bi para a União, indicam estimativas",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributaria-tera-impacto-de-ate-r-10-bi-para-a-uniao-indicam-estimativas.ghtml",
+     "published": "2026-12-20T19:40:02+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Valor Econômico",
+     "title": "O que muda com o possível adiamento da reforma tributária, segundo especialistas",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/20/o-que-muda-com-o-adiamento-da-reforma-tributaria-segundo-especialistas.ghtml",
+     "published": "2026-12-20T12:23:46+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Valor Econômico",
+     "title": "Adiamento de reforma tributária é necessário, mas pode ser insuficiente, dizem especialistas",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/21/adiamento-de-reforma-tributaria-e-necessario-mas-pode-ser-insuficiente-dizem-especialistas.ghtml",
+     "published": "2026-12-21T08:00:01+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Valor Econômico",
+     "title": "Adiamento da reforma tributária terá efeito fiscal de cerca de R$ 10 bi",
+     "url": "https://valor.globo.com/impresso/noticia/2026/12/21/adiamento-da-reforma-tributaria-tera-efeito-fiscal-de-cerca-de-r-10-bi.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Estadão",
+     "title": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
+     "url": "https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/",
+     "published": "2026-12-20T17:28:33+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "InfoMoney",
+     "title": "Adiamento da reforma tributária: veja o que muda para as empresas",
+     "url": "https://www.infomoney.com.br/business/adiamento-da-reforma-tributaria-veja-o-que-muda-para-as-empresas/",
+     "published": "2026-12-20T19:17:51+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
+     "published": "2026-12-20T03:00:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Jornal Contábil",
+     "title": "Adiamento da reforma tributária: governo propõe ao STF cobrança a partir de março de 2027",
+     "url": "https://jornalcontabil.com.br/noticia/adiamento-da-reforma-tributaria-marco-2027/",
+     "published": "2026-12-20T13:22:13+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Money Times",
+     "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+     "url": "https://www.moneytimes.com.br/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo-fets/",
+     "published": "2026-12-21T08:52:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Money Times",
+     "title": "Adiamento da reforma tributária está sujeito a questionamentos, dizem tributaristas",
+     "url": "https://www.moneytimes.com.br/adiamento-da-reforma-tributaria-esta-sujeito-a-questionamentos-dizem-tributaristas/",
+     "published": "2026-12-20T11:33:11+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Money Times",
+     "title": "Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março de 2027",
+     "url": "https://www.moneytimes.com.br/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
+     "published": "2026-12-20T11:28:24+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Fenacon",
+     "title": "Governo propõe adiar início da CBS e do IBS para março de 2027",
+     "url": "https://fenacon.org.br/noticias/governo-propoe-adiar-inicio-da-cbs-e-do-ibs-para-marco-de-2027/",
+     "published": "2026-12-21T04:04:41+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Fenacon",
+     "title": "Fenacon e CFC reforçam articulação institucional e apoiam extensão de prazo na implementação da Reforma Tributária",
+     "url": "https://fenacon.org.br/noticias/fenacon-e-cfc-reforcam-articulacao-institucional-e-apoiam-extensao-de-prazo-na-implementacao-da-reforma-tributaria/",
+     "published": "2026-12-21T04:05:02+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Seu Dinheiro",
+     "title": "Quando começa a reforma tributária? Fazenda propõe nova data ao STF, mas tributaristas veem riscos jurídicos",
+     "url": "https://www.seudinheiro.com/2026/economia/quando-comeca-a-reforma-tributaria-fazenda-propoe-nova-data-ao-stf-sama/",
+     "published": "2026-12-20T12:05:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": "governo-propoe-ao-stf-adiar-inicio-da-reforma-tr",
+   "compared": true
+  },
+  {
+   "section": "tributario",
+   "title": "Governo projeta impacto fiscal de até R$ 11,3 bilhões com adiamento da reforma tributária",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027",
+     "url": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bi-aos-cofres-do-governo-federal-em-2027/",
+     "published": "2026-12-21T02:30:50+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Governo projeta impacto fiscal de até R$ 11,3 bi com adiamento da reforma tributária",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/governo-projeta-impacto-fiscal-de-ate-r-113-bi-com-adiamento-da-reforma-tributaria.shtml",
+     "published": "2026-12-20T22:17:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": "governo-projeta-impacto-fiscal-de-ate-r-11-3-bil",
+   "compared": true
+  },
+  {
+   "section": "tributario",
+   "title": "Receita Federal abre concurso público com 146 vagas e salários de até R$ 22,9 mil",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Receita Federal abre concurso com 146 vagas e salários de até R$ 22,9 mil",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-abre-concurso-com-146-vagas-e-salarios-de-ate-r-229-mil.shtml",
+     "published": "2026-12-21T07:00:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "Receita Federal abre inscrições para concurso com salários de até R$ 22,9 mil; veja como participar",
+     "url": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/21/receita-federal-abre-inscricoes-para-concurso-com-salarios-de-ate-r-229-mil-veja-como-participar.ghtml",
+     "published": "2026-12-21T03:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": "receita-federal-abre-concurso-publico-com-146-va",
+   "compared": true
+  },
+  {
+   "section": "tributario",
+   "title": "Desdobramentos setoriais e jurídicos do adiamento da reforma tributária",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Justiça Federal adia por 90 dias pagamento da CBS",
+     "url": "https://valor.globo.com/legislacao/noticia/2026/12/21/justica-federal-adia-por-90-dias-pagamento-da-cbs.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Valor Econômico",
+     "title": "Adiamento da reforma tributária é necessário, mas veio tarde e por um caminho frágil, diz tributarista",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/20/adiamento-da-reforma-tributria-necessrio-mas-veio-tarde-e-por-um-caminho-frgil-diz-tributarista.ghtml",
+     "published": "2026-12-20T22:02:36+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Valor Econômico",
+     "title": "Análise: Possível adiamento da reforma tributária dá fôlego ao setor aéreo",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/20/analise-possivel-adiamento-da-reforma-tributaria-da-folego-ao-setor-aereo.ghtml",
+     "published": "2026-12-20T16:28:47+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Suno Notícias",
+     "title": "5 ações para receber dividendos todos os meses em 2027",
+     "url": "https://www.suno.com.br/noticias/acoes-dividendos-todos-os-meses-2027-81226/",
+     "published": "2026-12-20T13:00:11+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "CNN Brasil",
+     "title": "Frigorífico de SC anuncia encerramento das atividades e cita Reforma Tributária e escala 5×2",
+     "url": "https://www.cnnbrasil.com.br/agro/frigorifico-de-sc-anuncia-encerramento-das-atividades-e-cita-reforma-tributaria-e-escala-5x2/",
+     "published": "2026-12-20T22:12:29+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": true
+  },
+  {
+   "section": "tributario",
+   "title": "Uma tarefa combinada, uma entrega com hora marcada",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Uma tarefa combinada, uma entrega com hora marcada",
+     "url": "https://valor.globo.com/conteudo-de-marca/chatgpt/noticia/2026/12/21/uma-tarefa-combinada-uma-entrega-com-hora-marcada.ghtml",
+     "published": "2026-12-21T03:53:05+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "‘Produção nacional equivalente’ no Redata: o que falta esclarecer",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "‘Produção nacional equivalente’ no Redata: o que falta esclarecer",
+     "url": "https://valor.globo.com/legislacao/coluna/producao-nacional-equivalente-no-redata-o-que-falta-esclarecer.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "Adiar a reforma tributária no ‘apagar das luzes’ mostra baixa convicção nas medidas, avalia Gabriel Leal de Barros",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Adiar a reforma tributária no ‘apagar das luzes’ mostra baixa convicção nas medidas, avalia Gabriel Leal de Barros",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/20/adiar-a-reforma-tributaria-no-apagar-das-luzes-mostra-baixa-conviccao-nas-medidas-avalia-gabriel-leal-de-barros.ghtml",
+     "published": "2026-12-20T22:04:17+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "ABBD, de bebidas destiladas, acompanha proposta de adiar reforma tributária e diz que foco agora é regulamentar Imposto Seletivo",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "ABBD, de bebidas destiladas, acompanha proposta de adiar reforma tributária e diz que foco agora é regulamentar Imposto Seletivo",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/20/abbd-de-bebidas-destiladas-sada-proposta-de-adiar-reforma-tributria-e-diz-que-foco-agora-regulamentar-imposto-seletivo.ghtml",
+     "published": "2026-12-20T19:38:14+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "Escola, IPTU e IPVA à vista ou parcelado? Veja a partir de que desconto compensa",
+   "items": [
+    {
+     "source": "InfoMoney",
+     "title": "Escola, IPTU e IPVA à vista ou parcelado? Veja a partir de que desconto compensa",
+     "url": "https://www.infomoney.com.br/minhas-financas/condominio-escola-iptu-e-ipva-veja-quando-vale-a-pena-pagar-a-vista-e-quando-nao/",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "Bloqueio bancário na execução fiscal e a proteção dos 40 salários mínimos",
+   "items": [
+    {
+     "source": "Conjur",
+     "title": "Bloqueio bancário na execução fiscal e a proteção dos 40 salários mínimos",
+     "url": "https://conjur.com.br/2026-dez-20/bloqueio-bancario-na-execucao-fiscal-e-a-protecao-dos-40-salarios-minimos/",
+     "published": "2026-12-20T18:24:12+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "Receita Federal esclarece tributação de abono do Fundeb pago a profissionais da educação no ano seguinte",
+   "items": [
+    {
+     "source": "Fenacon",
+     "title": "Receita Federal esclarece tributação de abono do Fundeb pago a profissionais da educação no ano seguinte",
+     "url": "https://fenacon.org.br/noticias/receita-federal-esclarece-tributacao-de-abono-do-fundeb-pago-a-profissionais-da-educacao-no-ano-seguinte/",
+     "published": "2026-12-21T03:38:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "NFS-e Nacional publica Nota Técnica nº 011/2026 com o novo modelo para Plataformas e Serviços Digitais",
+   "items": [
+    {
+     "source": "Fenacon",
+     "title": "NFS-e Nacional publica Nota Técnica nº 011/2026 com o novo modelo para Plataformas e Serviços Digitais",
+     "url": "https://fenacon.org.br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais/",
+     "published": "2026-12-21T03:31:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "Dividendos na LTDA: o que muda no acordo de sócios, pró-labore e ata",
+   "items": [
+    {
+     "source": "Fenacon",
+     "title": "Dividendos na LTDA: o que muda no acordo de sócios, pró-labore e ata",
+     "url": "https://fenacon.org.br/noticias/dividendos-na-ltda-o-que-muda-no-acordo-de-socios-pro-labore-e-ata/",
+     "published": "2026-12-21T03:23:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "Receita Federal abre consulta ao lote residual de restituição do IR nesta terça",
+   "items": [
+    {
+     "source": "Fenacon",
+     "title": "Receita Federal abre consulta ao lote residual de restituição do IR nesta terça",
+     "url": "https://fenacon.org.br/noticias/receita-federal-abre-consulta-ao-lote-residual-de-restituicao-do-ir-nesta-terca/",
+     "published": "2026-12-21T03:01:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
+   "items": [
+    {
+     "source": "Fenacon",
+     "title": "Receita recupera R$ 30 bilhões em negociações tributárias",
+     "url": "https://fenacon.org.br/noticias/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias/",
+     "published": "2026-12-21T03:36:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "MEI faz 18 anos e segmento tem expansão de 21% nos registros a partir de 2023",
+   "items": [
+    {
+     "source": "Fenacon",
+     "title": "MEI faz 18 anos e segmento tem expansão de 21% nos registros a partir de 2023",
+     "url": "https://fenacon.org.br/noticias/mei-faz-18-anos-e-segmento-tem-expansao-de-21-nos-registros-a-partir-de-2023/",
+     "published": "2026-12-21T03:54:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "Carf derruba cobrança de Cide contra Apple",
+   "items": [
+    {
+     "source": "JOTA",
+     "title": "Carf derruba cobrança de Cide contra Apple",
+     "url": "https://www.jota.info/tributos/carf-derruba-cobranca-de-cide-contra-apple",
+     "published": "2026-12-20T10:12:48+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "Arbitragem tributária no CTN",
+   "items": [
+    {
+     "source": "JOTA",
+     "title": "Arbitragem tributária no CTN",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/pauta-fiscal/arbitragem-tributaria-no-ctn",
+     "published": "2026-12-20T08:30:43+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "Fortuna recorde de bilionários contrasta com crise global do custo de vida em 2026",
+   "items": [
+    {
+     "source": "Bloomberg Línea",
+     "title": "Fortuna recorde de bilionários contrasta com crise global do custo de vida em 2026",
+     "url": "https://www.bloomberglinea.com.br/2026/12/20/fortuna-recorde-de-bilionarios-contrasta-com-crise-global-do-custo-de-vida-em-2026/",
+     "published": "2026-12-20T11:15:08+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+   "items": [
+    {
+     "source": "g1",
+     "title": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
+     "published": "2026-12-20T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
+   "items": [
+    {
+     "source": "g1",
+     "title": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
+     "url": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
+     "published": "2026-12-20T03:00:01+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "tributario",
+   "title": "IPVA 2027: calendário já está disponível em 14 estados; veja datas e quais têm desconto",
+   "items": [
+    {
+     "source": "g1",
+     "title": "IPVA 2027: calendário já está disponível em 14 estados; veja datas e quais têm desconto",
+     "url": "https://g1.globo.com/carros/noticia/2026/12/21/ipva-2027-com-desconto.ghtml",
+     "published": "2026-12-21T06:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "previdenciario",
+   "title": "Previ recebe selo de ‘excelente’ em avaliação da Fitch",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Previ recebe selo de ‘excelente’ em avaliação da Fitch",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/21/previ-recebe-selo-de-excelente-em-avaliacao-da-fitch.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "previdenciario",
+   "title": "Como manter meu padrão de vida após a aposentadoria?",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Como manter meu padrão de vida após a aposentadoria?",
+     "url": "https://valor.globo.com/financas/consultorio-financeiro/coluna/como-manter-meu-padrao-de-vida-apos-a-aposentadoria.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "previdenciario",
+   "title": "Stock options, contribuições previdenciárias e limites do Tema 1.379/STJ",
+   "items": [
+    {
+     "source": "Conjur",
+     "title": "Stock options, contribuições previdenciárias e limites do Tema 1.379/STJ",
+     "url": "https://conjur.com.br/2026-dez-20/stock-options-contribuicoes-previdenciarias-e-os-limites-do-tema-1-379-do-stj/",
+     "published": "2026-12-20T20:25:06+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "previdenciario",
+   "title": "INSS prepara revisão de norma sobre consignado, diz diretor de Benefícios",
+   "items": [
+    {
+     "source": "JOTA",
+     "title": "INSS prepara revisão de norma sobre consignado, diz diretor de Benefícios",
+     "url": "https://www.jota.info/executivo/inss-prepara-revisao-de-norma-sobre-consignado-diz-diretor-de-beneficios",
+     "published": "2026-12-20T15:12:11+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "trabalhista",
+   "title": "Justiça proíbe supermercados de computar feriados como folga na escala 5x2",
+   "items": [
+    {
+     "source": "Conjur",
+     "title": "Feriados de Natal e ano novo não contam como folga remunerada na escala 5×2",
+     "url": "https://conjur.com.br/2026-dez-20/feriados-de-natal-e-ano-novo-nao-contam-como-folga-remunerada-na-escala-5x2/",
+     "published": "2026-12-20T16:52:03+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "CNN Brasil",
+     "title": "Rede de supermercados é proibida pela Justiça de usar Natal e Ano Novo como folga de escala no PA",
+     "url": "https://www.cnnbrasil.com.br/nacional/norte/pa/rede-de-supermercados-e-proibida-pela-justica-de-usar-natal-e-ano-novo-como-folga-de-escala-no-pa/",
+     "published": "2026-12-20T23:04:22+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": "justica-proibe-supermercados-de-computar-feriado",
+   "compared": true
+  },
+  {
+   "section": "trabalhista",
+   "title": "Presidente do TST afirma que escala 5x2 dispensa nova legislação",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Presidente do TST diz que escala 5x2 dispensa nova lei",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-tst-diz-que-escala-5x2-dispensa-nova-lei.shtml",
+     "published": "2026-12-21T07:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": "presidente-do-tst-afirma-que-escala-5x2-dispensa",
+   "compared": false
+  },
+  {
+   "section": "trabalhista",
+   "title": "13º salário: valor não caiu na conta ou veio errado? Veja o que fazer e quais são seus direitos",
+   "items": [
+    {
+     "source": "g1",
+     "title": "13º salário: valor não caiu na conta ou veio errado? Veja o que fazer e quais são seus direitos",
+     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/21/13o-salario-valor-nao-caiu-na-conta-ou-veio-errado-veja-o-que-fazer-e-quais-sao-seus-direitos.ghtml",
+     "published": "2026-12-21T06:00:01+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "trabalhista",
+   "title": "Entenda como fica o pagamento de VR, VA e vale-transporte com o fim da escala 6x1",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Entenda como fica o pagamento de VR, VA e vale-transporte com o fim da escala 6x1",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/entenda-como-fica-o-pagamento-de-vr-va-e-vale-transporte-com-o-fim-da-escala-6x1.shtml",
+     "published": "2026-12-21T07:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "trabalhista",
+   "title": "Coagir empregado a pedir demissão por carta gera rescisão indireta",
+   "items": [
+    {
+     "source": "Conjur",
+     "title": "Coagir empregado a pedir demissão por carta gera rescisão indireta",
+     "url": "https://conjur.com.br/2026-dez-20/tentar-induzir-empregado-a-fazer-carta-de-demissao-gera-rescisao-indireta/",
+     "published": "2026-12-20T14:48:23+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "trabalhista",
+   "title": "CLT já não basta mais: geração Z busca outras fontes de renda e autonomia",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "CLT já não basta mais: geração Z busca outras fontes de renda e autonomia",
+     "url": "https://www.estadao.com.br/economia/clt-geracao-z-fontes-renda-autonomia/",
+     "published": "2026-12-20T08:30:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "trabalhista",
+   "title": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
+   "items": [
+    {
+     "source": "g1",
+     "title": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
+     "url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/20/500-curriculos-enviados-e-nada-a-luta-de-uma-universitaria-para-encontrar-emprego-na-china.ghtml",
+     "published": "2026-12-20T06:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "recuperacao",
+   "title": "Raízen escolhe Moelis e Citi para assessorar venda de distribuidora, dizem fontes",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Raízen escolhe Moelis e Citi para assessorar venda de distribuidora, dizem fontes",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/20/razen-escolhe-moelis-e-citi-para-assessorar-venda-de-distribuidora-dizem-fontes.ghtml",
+     "published": "2026-12-20T14:00:49+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "recuperacao",
+   "title": "OpenAI enfrenta exigências mais duras de credores em meio a dúvidas sobre futuro da empresa",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "OpenAI enfrenta exigências mais duras de credores em meio a dúvidas sobre futuro da empresa",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/openai-enfrenta-exigencias-mais-duras-de-credores-em-meio-a-duvidas-sobre-futuro-da-empresa.shtml",
+     "published": "2026-12-20T15:04:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "civel",
+   "title": "Substitutivo ao PL 2.338/2023 traz novo arranjo de governança para inteligência artificial",
+   "items": [
+    {
+     "source": "JOTA",
+     "title": "Coordenar não é regular: o erro de governança na nova lei de IA",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/coordenar-nao-e-regular-o-erro-de-governanca-na-nova-lei-de-ia",
+     "published": "2026-12-21T04:52:16+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": "substitutivo-ao-pl-2-338-2023-traz-novo-arranjo",
+   "compared": false
+  },
+  {
+   "section": "civel",
+   "title": "TRT-10 condena Caixa Econômica Federal a indenizar família após suicídio de empregado",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Tribunal condena Caixa a indenizar família de diretor que cometeu suicídio",
+     "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/tribunal-condena-caixa-a-indenizar-familia-de-diretor-que-cometeu-suicidio.shtml",
+     "published": "2026-12-21T02:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": "trt-10-condena-caixa-economica-federal-a-indeniz",
+   "compared": false
+  },
+  {
+   "section": "civel",
+   "title": "Estado de Santa Catarina é condenado a pagar R$ 10 mil por divulgação de foto de algemado",
+   "items": [
+    {
+     "source": "Conjur",
+     "title": "Estado deve indenizar por divulgação de foto de algemado em delegacia",
+     "url": "https://conjur.com.br/2026-dez-20/vereador-fotografado-algemado-em-delegacia-sera-indenizado-pelo-estado/",
+     "published": "2026-12-20T15:35:40+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": "estado-de-santa-catarina-e-condenado-a-pagar-r-1",
+   "compared": false
+  },
+  {
+   "section": "civel",
+   "title": "Canetas nacionais já representam 31% do mercado de GLP-1 e aceleram popularização",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Canetas nacionais já representam 31% do mercado de GLP-1 e aceleram popularização",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/20/canetas-nacionais-j-representam-31-pontos-percentuais-do-mercado-de-glp-1-e-aceleram-popularizao.ghtml",
+     "published": "2026-12-20T13:35:14+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "civel",
+   "title": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+   "items": [
+    {
+     "source": "g1",
+     "title": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
+     "url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
+     "published": "2026-12-20T03:00:01+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "imobiliario",
+   "title": "Limpar banheiro em área comum de condomínio de grande porte gera insalubridade",
+   "items": [
+    {
+     "source": "Conjur",
+     "title": "Limpar banheiro em área comum de condomínio de grande porte gera insalubridade",
+     "url": "https://conjur.com.br/2026-dez-20/trt-5-admite-insalubridade-na-lavagem-de-banheiros-e-coleta-de-lixo-em-predio/",
+     "published": "2026-12-20T19:02:27+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "imobiliario",
+   "title": "Vídeo: chuva forte derruba árvores e atinge veículos e imóveis em BH",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Vídeo: chuva forte derruba árvores e atinge veículos e imóveis em BH",
+     "url": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/video-chuva-forte-derruba-arvores-e-atinge-veiculos-e-imoveis-em-bh/",
+     "published": "2026-12-20T18:33:28+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "imobiliario",
+   "title": "Obra do maior centro logístico da Shopee no Brasil fica pronta",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Obra do maior centro logístico da Shopee no Brasil fica pronta",
+     "url": "https://www.estadao.com.br/economia/coluna-da-broad/obra-do-maior-centro-logistico-da-shopee-no-brasil-fica-pronta/",
+     "published": "2026-12-20T07:59:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "imobiliario",
+   "title": "'Você aluga por R$ 5 mil por mês': g1 visita imóveis sociais em SP anunciados acima do teto legal",
+   "items": [
+    {
+     "source": "g1",
+     "title": "'Você aluga por R$ 5 mil por mês': g1 visita imóveis sociais em SP anunciados acima do teto legal",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/20/teto-legal-imoveis-sociais-em-sp.ghtml",
+     "published": "2026-12-20T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "TSE abre ação contra Flávio Bolsonaro e prefeito de Salvador por frota de ônibus",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de frota de ônibus no 2º turno",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/20/tse-admite-ao-contra-prefeito-de-salvador-e-flvio-bolsonaro-por-reduo-de-frota-de-nibus-no-2-turno.ghtml",
+     "published": "2026-12-20T22:22:50+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Estadão",
+     "title": "TSE aceita ação contra Flávio e prefeito por redução da frota de ônibus em Salvador na eleição",
+     "url": "https://www.estadao.com.br/politica/tse-aceita-acao-contra-flavio-e-prefeito-por-reducao-da-frota-de-onibus-em-salvador-na-eleicao/",
+     "published": "2026-12-20T21:33:05+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Folha de S.Paulo",
+     "title": "TSE abre ação para apurar frota de ônibus em Salvador no 2º turno; Flávio Bolsonaro e prefeito são alvos",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2o-turno-flavio-bolsonaro-e-prefeito-sao-alvos.shtml",
+     "published": "2026-12-20T17:02:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": "tse-abre-acao-contra-flavio-bolsonaro-e-prefeito",
+   "compared": true
+  },
+  {
+   "section": "politica",
+   "title": "Anúncio de novos ministros e despedida de Mauro Vieira do Itamaraty",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Lula confirma nomes para Ministérios da Gestão e Inovação, Relações Exteriores, Cultura e Trabalho",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/20/lula-confirma-nomes-para-ministrios-da-gesto-e-inovao-relaes-exteriores-cultura-e-trabalho.ghtml",
+     "published": "2026-12-20T15:27:01+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Valor Econômico",
+     "title": "Lula troca comando do Itamaraty e confirma mais ministros",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/21/lula-troca-comando-do-itamaraty-e-confirma-mais-ministros.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Valor Econômico",
+     "title": "Mauro Vieira publica nota com tom de despedida das Relações Exteriores e deseja sucesso ao sucessor",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/20/mauro-vieira-publica-nota-com-tom-de-despedida-das-relaes-exteriores-e-deseja-sucesso-ao-sucessor.ghtml",
+     "published": "2026-12-20T19:55:36+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "InfoMoney",
+     "title": "Mauro Vieira se despede do Itamaraty após Lula anunciar troca na chancelaria",
+     "url": "https://www.infomoney.com.br/politica/mauro-vieira-se-despede-do-itamaraty-apos-lula-anunciar-troca-na-chancelaria/",
+     "published": "2026-12-20T22:40:19+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Estadão",
+     "title": "Lula decide manter Margareth Menezes, Esther Dweck e Luiz Marinho na equipe ministerial",
+     "url": "https://www.estadao.com.br/politica/lula-decide-manter-margareth-menezes-esther-dweck-e-luiz-marinho-na-equipe-ministerial/",
+     "published": "2026-12-20T15:31:06+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Lula confirma troca no Itamaraty e permanência de mais 3 ministros",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml",
+     "published": "2026-12-20T15:30:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "De saída do Itamaraty, Mauro Vieira deseja sorte a sucessor, agradece Lula e diz que Brasil saiu do 'isolamento internacional'",
+     "url": "https://g1.globo.com/politica/politico/noticia/2026/12/20/de-saida-do-itamaraty-mauro-vieira-deseja-sorte-a-sucessor-agradece-lula-e-diz-que-brasil-saiu-do-isolamento-internacional.ghtml",
+     "published": "2026-12-20T18:42:27+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho, Margareth Menezes na Cultura e Audo Faleiro no Itamaraty",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml",
+     "published": "2026-12-20T15:19:24+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Seu Dinheiro",
+     "title": "Lula mantém Marinho no Trabalho e Margareth Menezes na Cultura; veja as outras escolhas para o novo governo",
+     "url": "https://www.seudinheiro.com/2026/politica/lula-mantem-marinho-no-trabalho-e-margareth-menezes-na-cultura-veja-as-outras-escolhas-para-o-novo-governo-sama/",
+     "published": "2026-12-20T16:03:34+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Agência Brasil",
+     "title": "Em despedida, ministro Mauro Vieira diz que Brasil saiu do isolamento",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-despedida-ministro-mauro-vieira-diz-que-brasil-saiu-do-isolamento",
+     "published": "2026-12-20T20:35:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Agência Brasil",
+     "title": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+     "published": "2026-12-20T16:36:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Money Times",
+     "title": "Lula anuncia permanência de 3 ministros e confirma Faleiro em Relações Exteriores",
+     "url": "https://www.moneytimes.com.br/lula-anuncia-permanencia-de-3-ministros-veja-quais-rnda/",
+     "published": "2026-12-20T15:48:19+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Exame",
+     "title": "Mauro Vieira se despede do Itamaraty e cita esforço para tirar Brasil do 'isolamento internacional'",
+     "url": "https://exame.com/brasil/mauro-vieira-se-despede-do-itamaraty-e-cita-esforco-para-tirar-brasil-do-isolamento-internacional/",
+     "published": "2026-12-20T15:45:22+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "CNN Brasil",
+     "title": "Vieira agradece Lula e se despede do Itamaraty após anúncio de Faleiro: “Profunda gratidão”",
+     "url": "https://www.cnnbrasil.com.br/politica/vieira-agradece-lula-e-se-despede-do-itamaraty-apos-anuncio-de-faleiro-profunda-gratidao/",
+     "published": "2026-12-20T17:53:03+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": true
+  },
+  {
+   "section": "politica",
+   "title": "Divulgação da lista de artistas para os shows da posse presidencial",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Posse de Lula terá shows de 70 artistas: Ney Matogrosso e Pabllo Vittar estão na lista; veja",
+     "url": "https://www.estadao.com.br/politica/posse-de-lula-tera-shows-de-70-artistas-ney-matogrosso-e-pabllo-vittar-estao-na-lista-veja-npr/",
+     "published": "2026-12-20T16:16:30+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Festival na posse de Lula terá Ney Matogrosso, Pabllo Vittar, Alceu Valença e Baiana System",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/festival-na-posse-de-lula-tera-ney-matogrosso-pabllo-vittar-alceu-valenca-e-baiana-system.shtml",
+     "published": "2026-12-20T15:56:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "Ney Matogrosso, Pabllo Vittar e Alceu Valença: governo divulga lista completa de artistas da posse de Lula",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/20/janja-anuncia-novas-atracoes-para-posse-de-lula-veja-o-que-se-sabe.ghtml",
+     "published": "2026-12-20T15:40:54+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Agência Brasil",
+     "title": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
+     "published": "2026-12-20T21:02:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "CNN Brasil",
+     "title": "Planalto anuncia lista de artistas que se apresentarão na posse de Lula; saiba quais",
+     "url": "https://www.cnnbrasil.com.br/politica/planalto-anuncia-lista-final-de-artistas-que-se-apresentarao-na-posse-de-lula-saiba-quais/",
+     "published": "2026-12-20T16:15:19+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": true
+  },
+  {
+   "section": "politica",
+   "title": "STF vira o ano em crise interna e risco de conflito com Senado",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "STF vira o ano em crise interna e risco de conflito com Senado",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/21/stf-vira-o-ano-em-crise-interna-e-risco-de-conflito-com-senado.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Valor Econômico",
+     "title": "Crises internas colocam o STF sob holofotes",
+     "url": "https://valor.globo.com/impresso/noticia/2026/12/21/crises-internas-colocam-o-stf-sob-holofotes.ghtml",
+     "published": "2026-12-21T08:00:01+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Estadão",
+     "title": "STF terá que enfrentar crise interna sob pressão do Congresso em 2027",
+     "url": "https://www.estadao.com.br/politica/stf-tera-que-enfrentar-crise-interna-sob-pressao-da-congresso-em-2027/",
+     "published": "2026-12-21T08:30:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal",
+   "items": [
+    {
+     "source": "InfoMoney",
+     "title": "Lula deve manter Bolsonaro e condenados pelo 8 de Janeiro fora do indulto de Natal",
+     "url": "https://www.infomoney.com.br/politica/lula-deve-manter-bolsonaro-e-condenados-pelo-8-de-janeiro-fora-do-indulto-de-natal/",
+     "published": "2026-12-20T22:23:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-deve-repetir-regras-de-indulto-de-natal-com-restricao-a-bolsonaro-81-e-integrantes-de-faccoes.shtml",
+     "published": "2026-12-20T07:06:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
+   "items": [
+    {
+     "source": "Money Times",
+     "title": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
+     "url": "https://www.moneytimes.com.br/lula-reprova-submissao-a-lideres-estrangeiros-e-propoe-bloco-regional-fets/",
+     "published": "2026-12-21T08:05:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Agência Brasil",
+     "title": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
+     "published": "2026-12-20T18:12:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Tereza Cristina diz que pode atrair senadores que não votariam em Marinho na disputa pelo comando do Senado; leia entrevista",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Tereza Cristina diz que pode atrair senadores que não votariam em Marinho na disputa pelo comando do Senado; leia entrevista",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-no-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml",
+     "published": "2026-12-20T12:41:56+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "Tereza Cristina diz que pode atrair senadores que não votariam em Marinho na disputa pelo comando do Senado; leia entrevista",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-nao-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml",
+     "published": "2026-12-20T03:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Fim da reeleição divide especialistas, e pleito unificado pode afetar debate local",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Fim da reeleição divide especialistas, e pleito unificado pode afetar debate local",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/21/fim-da-reeleicao-divide-especialistas-e-pleito-unificado-pode-afetar-debate-local.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Perspectivas e desafios do filtro da relevância no STJ: os recursos especiais criminais",
+   "items": [
+    {
+     "source": "JOTA",
+     "title": "Perspectivas e desafios do filtro da relevância no STJ: os recursos especiais criminais",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/perspectivas-e-desafios-do-filtro-da-relevancia-no-stj-os-recursos-especiais-criminais",
+     "published": "2026-12-21T08:30:32+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Quem são os ministros anunciados por Lula para o novo governo em 2027",
+   "items": [
+    {
+     "source": "Exame",
+     "title": "Quem são os ministros anunciados por Lula para o novo governo em 2027",
+     "url": "https://exame.com/brasil/quem-sao-os-ministros-anunciados-por-lula-para-o-novo-governo-em-2027/",
+     "published": "2026-12-20T18:15:30+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "CNN Brasil",
+     "title": "Veja os ministros confirmados para o governo Lula 4",
+     "url": "https://www.cnnbrasil.com.br/politica/veja-os-ministros-confirmados-para-o-governo-lula-4/",
+     "published": "2026-12-20T21:08:33+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Congresso prioriza marco da IA e adia outras votações para 2027",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Congresso prioriza marco da IA e adia outras votações para 2027",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/21/congresso-prioriza-marco-da-ia-e-adia-outras-votacoes-para-2027.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Lula escolhe Audo Faleiro para o Itamaraty",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Lula escolhe Audo Faleiro para o Itamaraty",
+     "url": "https://valor.globo.com/impresso/noticia/2026/12/21/lula-escolhe-audo-faleiro-para-o-itamaraty.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Governo prepara terreno para salvar o BRB",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Governo prepara terreno para salvar o BRB",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/21/governo-prepara-terreno-para-salvar-o-brb.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Lula entre Donald Trump e Xi Jinping",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Lula entre Donald Trump e Xi Jinping",
+     "url": "https://valor.globo.com/politica/coluna/lula-entre-donald-trump-e-xi-jinping.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Projeto de gastos com defesa dos EUA trava no Senado e fica para Congresso democrata",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Projeto de gastos com defesa dos EUA trava no Senado e fica para Congresso democrata",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/20/projeto-de-gastos-com-defesa-dos-eua-trava-no-senado-e-fica-para-congresso-democrata.ghtml",
+     "published": "2026-12-20T21:49:44+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Senado aprova arcabouço jurídico das infraestruturas do mercado financeiro",
+   "items": [
+    {
+     "source": "JOTA",
+     "title": "Senado aprova arcabouço jurídico das infraestruturas do mercado financeiro",
+     "url": "https://www.jota.info/legislativo/senado-aprova-arcabouco-juridico-das-infraestruturas-do-mercado-financeiro",
+     "published": "2026-12-20T13:00:53+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "JOTA",
+     "title": "Segurança jurídica também é infraestrutura",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/seguranca-juridica-tambem-e-infraestrutura",
+     "published": "2026-12-20T08:30:05+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Monitoramento aponta redução de manchas de óleo em praias do Nordeste; governo amplia buscas",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Monitoramento aponta redução de manchas de óleo em praias do Nordeste; governo amplia buscas",
+     "url": "https://valor.globo.com/brasil/noticia/2026/12/20/monitoramento-aponta-reduo-de-manchas-de-leo-em-praias-do-nordeste-governo-amplia-buscas.ghtml",
+     "published": "2026-12-20T18:55:08+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "STJ diverge sobre legalidade de taxa de separação de contêineres",
+   "items": [
+    {
+     "source": "Conjur",
+     "title": "STJ diverge sobre legalidade de taxa de separação de contêineres",
+     "url": "https://conjur.com.br/2026-dez-20/stj-diverge-sobre-legalidade-de-taxa-de-separacao-de-conteineres/",
+     "published": "2026-12-20T20:56:47+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Posse de ministros de Lula no Planalto será coletiva e ‘a toque de caixa’",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Posse de ministros de Lula no Planalto será coletiva e ‘a toque de caixa’",
+     "url": "https://www.estadao.com.br/politica/coluna-do-estadao/posse-de-ministros-de-lula-no-planalto-sera-coletiva-e-a-toque-de-caixa/",
+     "published": "2026-12-21T08:30:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Exoneração de cargos reduz risco à instrução e autoriza revogação de prisões",
+   "items": [
+    {
+     "source": "Conjur",
+     "title": "Exoneração de cargos reduz risco à instrução e autoriza revogação de prisões",
+     "url": "https://conjur.com.br/2026-dez-20/stj-solta-secretarios-e-empresario-reus-por-fraude-em-licitacao-bilionaria/",
+     "published": "2026-12-20T19:48:59+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Governadora do DF explica operação de socorro ao BRB aos funcionários do banco na quarta-feira",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Governadora do DF explica operação de socorro ao BRB aos funcionários do banco na quarta-feira",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/20/governadora-do-df-explica-operao-de-socorro-ao-brb-aos-funcionrios-do-banco-na-quarta-feira.ghtml",
+     "published": "2026-12-20T16:47:28+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Com férias adiadas, ministros do STF podem julgar adiamento da reforma tributária nesta semana",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Com férias adiadas, ministros do STF podem julgar adiamento da reforma tributária nesta semana",
+     "url": "https://www1.folha.uol.com.br/mercado/2026/12/com-ferias-adiadas-ministros-do-stf-podem-julgar-adiamento-da-reforma-tributaria-nesta-semana.shtml",
+     "published": "2026-12-21T02:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Sindusfarma aguarda decisão do STF sobre adiamento da reforma tributária e aponta dúvidas sobre regras",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Sindusfarma aguarda decisão do STF sobre adiamento da reforma tributária e aponta dúvidas sobre regras",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/20/sindusfarma-aguarda-deciso-do-stf-sobre-adiamento-da-reforma-tributria-e-aponta-dvidas-sobre-regras.ghtml",
+     "published": "2026-12-20T19:39:51+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Nikolas ironiza protestos em supermercados: “Vou na Cacau Show”",
+   "items": [
+    {
+     "source": "Poder360",
+     "title": "Nikolas ironiza protestos em supermercados: “Vou na Cacau Show”",
+     "url": "https://www.poder360.com.br/poder-congresso/nikolas-ironiza-protestos-em-supermercados-vou-na-cacau-show/",
+     "published": "2026-12-21T02:48:34+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Como as redes reagiram aos novos ministros de Lula",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Como as redes reagiram aos novos ministros de Lula",
+     "url": "https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/como-as-redes-reagiram-aos-novos-ministros-de-lula.shtml",
+     "published": "2026-12-21T07:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Douglas Ruas importa secretários da 3ª via, promove 2º escalão e rejeita filtro ideológico",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Douglas Ruas importa secretários da 3ª via, promove 2º escalão e rejeita filtro ideológico",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-importa-secretarios-da-3a-via-promove-2o-escalao-e-rejeita-filtro-ideologico.shtml",
+     "published": "2026-12-21T07:02:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Inquéritos de Lulinha e Flávio no STF chegam a 2027 com pendências e conclusão indefinida",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Inquéritos de Lulinha e Flávio no STF chegam a 2027 com pendências e conclusão indefinida",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/inqueritos-de-lulinha-e-flavio-no-stf-chegam-a-2027-com-pendencias-e-conclusao-indefinida.shtml",
+     "published": "2026-12-21T02:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
+     "url": "https://www.estadao.com.br/politica/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento/",
+     "published": "2026-12-20T21:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Vem aí 2027, um bom ano para sanear o STF",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Vem aí 2027, um bom ano para sanear o STF",
+     "url": "https://www.estadao.com.br/politica/diogo-schelp/vem-ai-2027-um-bom-ano-para-sanear-o-stf/",
+     "published": "2026-12-20T21:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Análise: Lula desenha Ministério com mais densidade política, mas com divisão de poder semelhante ao governo atual",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Análise: Lula desenha Ministério com mais densidade política, mas com divisão de poder semelhante ao governo atual",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/20/analise-lula-desenha-ministerio-com-mais-densidade-politica-mas-com-divisao-de-poder-semelhante-ao-governo-atual.ghtml",
+     "published": "2026-12-20T12:55:56+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Lira tenta se reposicionar no Senado após protagonismo na Câmara e é cortejado por candidatos",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Lira tenta se reposicionar no Senado após protagonismo na Câmara e é cortejado por candidatos",
+     "url": "https://www1.folha.uol.com.br/poder/2026/12/lira-tenta-se-reposicionar-no-senado-apos-protagonismo-na-camara-e-e-cortejado-por-candidatos.shtml",
+     "published": "2026-12-21T02:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Projeto protege herdeiros excluídos de partilhas com patrimônio oculto",
+   "items": [
+    {
+     "source": "Poder360",
+     "title": "Projeto protege herdeiros excluídos de partilhas com patrimônio oculto",
+     "url": "https://www.poder360.com.br/poder-congresso/projeto-protege-herdeiros-excluidos-de-partilhas-com-patrimonio-oculto/",
+     "published": "2026-12-21T08:20:39+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "SP realiza 4,9 milhões de cirurgias eletivas em 4 anos",
+   "items": [
+    {
+     "source": "Poder360",
+     "title": "SP realiza 4,9 milhões de cirurgias eletivas em 4 anos",
+     "url": "https://www.poder360.com.br/poder-saude/sp-realiza-49-milhoes-de-cirurgias-eletivas-em-4-anos/",
+     "published": "2026-12-21T08:40:28+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "PRF recebe 1.442 carabinas 5,56 para reforçar combate ao crime",
+   "items": [
+    {
+     "source": "Poder360",
+     "title": "PRF recebe 1.442 carabinas 5,56 para reforçar combate ao crime",
+     "url": "https://www.poder360.com.br/poder-seguranca-publica/prf-recebe-1-442-carabinas-556-para-reforcar-combate-ao-crime/",
+     "published": "2026-12-21T02:40:02+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Entidades elogiam escolha de novo chanceler e cobram medidas de valorização dos diplomatas profissionais",
+   "items": [
+    {
+     "source": "g1",
+     "title": "Entidades elogiam escolha de novo chanceler e cobram medidas de valorização dos diplomatas profissionais",
+     "url": "https://g1.globo.com/politica/politico/noticia/2026/12/20/entidades-elogiam-escolha-de-novo-chanceler-e-cobram-medidas-de-valorizacao-dos-diplomatas-profissionais.ghtml",
+     "published": "2026-12-20T21:34:34+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Sarney conversa com Lula e deve deixar UTI em breve, diz assessoria",
+   "items": [
+    {
+     "source": "Poder360",
+     "title": "Sarney conversa com Lula e deve deixar UTI em breve, diz assessoria",
+     "url": "https://www.poder360.com.br/poder-gente/sarney-conversa-com-lula-e-deve-deixar-uti-em-breve-diz-assessoria/",
+     "published": "2026-12-21T02:02:44+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Governo Lula diz ter ampliado em 60% recursos para rede de cuidados às pessoas com deficiência",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Governo Lula diz ter ampliado em 60% recursos para rede de cuidados às pessoas com deficiência",
+     "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-lula-diz-ter-ampliado-em-60-recursos-para-rede-de-cuidados-as-pessoas-com-deficiencia.shtml",
+     "published": "2026-12-21T00:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "‘Se o povo brasileiro confia num banqueiro, por que não posso confiar?’, diz Lula sobre Trabuco",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "‘Se o povo brasileiro confia num banqueiro, por que não posso confiar?’, diz Lula sobre Trabuco",
+     "url": "https://www.estadao.com.br/economia/se-o-povo-brasileiro-confia-num-banqueiro-por-que-nao-posso-confiar-diz-lula-sobre-trabuco/",
+     "published": "2026-12-20T15:14:06+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Governo divulga logo da 4ª posse de Lula: “O povo faz acontecer”",
+   "items": [
+    {
+     "source": "Poder360",
+     "title": "Governo divulga logo da 4ª posse de Lula: “O povo faz acontecer”",
+     "url": "https://www.poder360.com.br/poder-governo/governo-divulga-logo-da-4a-posse-de-lula-o-povo-faz-acontecer/",
+     "published": "2026-12-21T00:56:18+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Com 5 X 2 e reforma tributária, 2027 será um desastre, diz Sachsida",
+   "items": [
+    {
+     "source": "Poder360",
+     "title": "Com 5 X 2 e reforma tributária, 2027 será um desastre, diz Sachsida",
+     "url": "https://www.poder360.com.br/poder-economia/com-5-x-2-e-reforma-tributaria-2027-sera-um-desastre-diz-sachsida/",
+     "published": "2026-12-20T19:36:04+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Agenda de política: Câmara e Senado devem votar regulamentação da inteligência artificial",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Agenda de política: Câmara e Senado devem votar regulamentação da inteligência artificial",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/20/agenda-de-politica-camara-e-senado-devem-votar-regulamentacao-da-inteligencia-artificial.ghtml",
+     "published": "2026-12-20T10:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Governo quer aprovar regulamentação da IA, mas votação antes do recesso pode depender de ajustes no texto",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Governo quer aprovar regulamentação da IA, mas votação antes do recesso pode depender de ajustes no texto",
+     "url": "https://www.cnnbrasil.com.br/politica/governo-quer-aprovar-regulamentacao-da-ia-mas-votacao-antes-do-recesso-pode-depender-de-ajustes-no-texto/",
+     "published": "2026-12-21T07:07:57+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Lula deve retomar reuniões com o Centrão e tenta fechar desenho da Esplanada antes do Natal",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Lula deve retomar reuniões com o Centrão e tenta fechar desenho da Esplanada antes do Natal",
+     "url": "https://www.cnnbrasil.com.br/politica/lula-retoma-reunioes-com-o-centrao-e-tenta-fechar-desenho-da-esplanada-antes-do-natal/",
+     "published": "2026-12-21T07:20:12+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "O preço da politização judicial",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "O preço da politização judicial",
+     "url": "https://www.estadao.com.br/politica/carlos-pereira/o-preco-da-politizacao-judicial/",
+     "published": "2026-12-20T15:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "A relação estremecida entre Lula e Marília Campos",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "A relação estremecida entre Lula e Marília Campos",
+     "url": "https://www.estadao.com.br/politica/coluna-do-estadao/a-relacao-estremecida-entre-lula-e-marilia-campos/",
+     "published": "2026-12-20T15:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Quem investiga um ministro do STF? A lacuna de rito à luz do caso Master",
+   "items": [
+    {
+     "source": "JOTA",
+     "title": "Quem investiga um ministro do STF? A lacuna de rito à luz do caso Master",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/quem-investiga-um-ministro-do-stf-a-lacuna-de-rito-a-luz-do-caso-master",
+     "published": "2026-12-20T08:20:36+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Além de Deltan, outros cinco políticos foram diplomados e ainda podem perder os mandatos na Justiça",
+   "items": [
+    {
+     "source": "g1",
+     "title": "Além de Deltan, outros cinco políticos foram diplomados e ainda podem perder os mandatos na Justiça",
+     "url": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/20/deltan-dallagnol-eleitos-diplomados-candidaturas-recurso-justica-eleitoral.ghtml",
+     "published": "2026-12-20T16:17:35+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Quem faz acontecer a cultura em São Paulo?",
+   "items": [
+    {
+     "source": "JOTA",
+     "title": "Quem faz acontecer a cultura em São Paulo?",
+     "url": "https://www.jota.info/opiniao-e-analise/colunas/gestao-politica-sociedade/quem-faz-acontecer-a-cultura-em-sao-paulo",
+     "published": "2026-12-20T08:00:21+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "O cubo mágico da política brasileira",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "O cubo mágico da política brasileira",
+     "url": "https://www.cnnbrasil.com.br/politica/o-cubo-magico-da-politica-brasileira/",
+     "published": "2026-12-20T22:20:40+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Prefeita de Aracaju diz que seu carro foi alvo de tiros; não houve feridos",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Prefeita de Aracaju diz que seu carro foi alvo de tiros; não houve feridos",
+     "url": "https://www.cnnbrasil.com.br/politica/prefeita-de-aracaju-diz-que-seu-carro-foi-alvo-de-tiros-nao-houve-feridos/",
+     "published": "2026-12-21T02:14:25+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Lula critica empresários que tentaram adiar escala 5x2 no STF: 'Tentaram atrapalhar'",
+   "items": [
+    {
+     "source": "g1",
+     "title": "Lula critica empresários que tentaram adiar escala 5x2 no STF: 'Tentaram atrapalhar'",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/20/lula-critica-empresarios-que-recorreram-ao-stf-contra-inicio-da-escala-5x2-tentaram-atrapalhar.ghtml",
+     "published": "2026-12-20T14:09:26+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+   "items": [
+    {
+     "source": "Agência Brasil",
+     "title": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+     "published": "2026-12-20T20:19:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Amil e J&F desembolsam R$ 15 milhões para patrocinar festival de posse de Lula; entenda o que as empresas ganham",
+   "items": [
+    {
+     "source": "Seu Dinheiro",
+     "title": "Amil e J&F desembolsam R$ 15 milhões para patrocinar festival de posse de Lula; entenda o que as empresas ganham",
+     "url": "https://www.seudinheiro.com/2026/empresas/amil-e-jf-desembolsam-r-15-milhoes-para-patrocinar-festival-de-posse-de-lula-entenda-o-que-as-empresas-ganham-sama/",
+     "published": "2026-12-20T15:14:49+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Trabuco anima o mercado, mas terá conta de R$ 450 bilhões para colocar o Brasil de volta na lista de bons pagadores",
+   "items": [
+    {
+     "source": "Seu Dinheiro",
+     "title": "Trabuco anima o mercado, mas terá conta de R$ 450 bilhões para colocar o Brasil de volta na lista de bons pagadores",
+     "url": "https://www.seudinheiro.com/2026/economia/trabuco-anima-o-mercado-mas-tera-conta-de-r-450-bilhoes-para-colocar-o-brasil-de-volta-na-lista-de-bons-pagadores-sama/",
+     "published": "2026-12-20T14:03:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Voto secreto pode beneficiar Alcolumbre em eleição no Senado; entenda",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Voto secreto pode beneficiar Alcolumbre em eleição no Senado; entenda",
+     "url": "https://www.cnnbrasil.com.br/politica/voto-secreto-pode-beneficiar-alcolumbre-em-eleicao-no-senado-entenda/",
+     "published": "2026-12-20T16:37:18+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Os meios e os fins: democracia e República no Brasil da polarização",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Os meios e os fins: democracia e República no Brasil da polarização",
+     "url": "https://www.estadao.com.br/politica/os-meios-e-os-fins-democracia-e-republica-no-brasil-da-polarizacao/",
+     "published": "2026-12-20T08:30:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Lula inicia quarto mandato com mais problemas na economia e menos filtro político",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Lula inicia quarto mandato com mais problemas na economia e menos filtro político",
+     "url": "https://www.estadao.com.br/politica/lula-inicia-quarto-mandato-com-mais-problemas-na-economia-e-menos-filtro-politico/",
+     "published": "2026-12-20T08:30:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "PT vai ter lojas na Esplanada com produtos ‘inflacionados’ para pagar parte da estrutura da posse",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "PT vai ter lojas na Esplanada com produtos ‘inflacionados’ para pagar parte da estrutura da posse",
+     "url": "https://www.estadao.com.br/politica/coluna-do-estadao/pt-vai-ter-lojas-na-esplanada-com-produtos-inflacionados-para-pagar-parte-da-estrutura-da-posse/",
+     "published": "2026-12-20T08:30:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Lula quer investimento de até 21% do PIB e aposta em Trabuco na Fazenda: ‘surpresa extraordinária’",
+   "items": [
+    {
+     "source": "Money Times",
+     "title": "Lula quer investimento de até 21% do PIB e aposta em Trabuco na Fazenda: ‘surpresa extraordinária’",
+     "url": "https://www.moneytimes.com.br/lula-quer-investimento-de-ate-21-do-pib-e-aposta-em-trabuco-na-fazenda-surpresa-extraordinaria/",
+     "published": "2026-12-20T15:39:22+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+   "items": [
+    {
+     "source": "Agência Brasil",
+     "title": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+     "published": "2026-12-20T14:48:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Em live de Lula com Janones, Janja anuncia novas atrações da posse presidencial",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Em live de Lula com Janones, Janja anuncia novas atrações da posse presidencial",
+     "url": "https://valor.globo.com/politica/noticia/2026/12/20/em-live-de-lula-com-janones-janja-anuncia-novas-atraes-da-posse-presidencial.ghtml",
+     "published": "2026-12-20T16:01:40+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná?",
+   "items": [
+    {
+     "source": "g1",
+     "title": "Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná?",
+     "url": "https://g1.globo.com/pr/parana/noticia/2026/12/20/diplomado-mas-com-maioria-no-tse-para-ser-cassado-como-fica-o-mandato-de-deltan-dallagnol-no-parana.ghtml",
+     "published": "2026-12-20T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "Lula 4 começa sob crivo das agências, e fiscal definirá retomada de selo de bom pagador",
+   "items": [
+    {
+     "source": "Money Times",
+     "title": "Lula 4 começa sob crivo das agências, e fiscal definirá retomada de selo de bom pagador",
+     "url": "https://www.moneytimes.com.br/lula-4-comeca-sob-crivo-das-agencias-e-fiscal-definira-retomada-de-selo-de-bom-pagador/",
+     "published": "2026-12-20T12:43:57+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "PT defende escritórios da Presidência nos estados para negociar comando de autarquias",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "PT defende escritórios da Presidência nos estados para negociar comando de autarquias",
+     "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-defende-escritorios-da-presidencia-nos-estados-para-negociar-comando-de-autarquias.shtml",
+     "published": "2026-12-20T09:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "politica",
+   "title": "BRB, da expansão ao colapso: entenda como o banco do DF cresceu, entrou em crise e agora tenta se salvar",
+   "items": [
+    {
+     "source": "g1",
+     "title": "BRB, da expansão ao colapso: entenda como o banco do DF cresceu, entrou em crise e agora tenta se salvar",
+     "url": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/20/brb-da-expansao-ao-colapso-entenda-como-o-banco-do-df-cresceu-entrou-em-crise-e-agora-tenta-se-salvar.ghtml",
+     "published": "2026-12-20T05:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Netanyahu incita protestos em Israel",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Netanyahu incita protestos em Israel",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/21/netanyahu-incita-protestos-em-israel.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Estadão",
+     "title": "Eisenkot promete não se render enquanto protestos israelenses se intensificam",
+     "url": "https://www.estadao.com.br/internacional/eisenkot-promete-nao-se-render-enquanto-protestos-israelenses-se-intensificam/",
+     "published": "2026-12-21T02:46:03+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "Confrontos durante protesto contra novo governo de Israel deixam 29 policiais feridos",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/confrontos-durante-protesto-contra-novo-governo-de-israel-deixam-policiais-feridos.ghtml",
+     "published": "2026-12-20T10:39:31+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+     "published": "2026-12-20T16:34:35+00:00",
+     "lang": "en"
+    },
+    {
+     "source": "The New York Times",
+     "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+     "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+     "published": "2026-12-20T08:53:31+00:00",
+     "lang": "en"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
+     "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+     "published": "2026-12-20T15:52:00+00:00",
+     "lang": "en"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+     "published": "2026-12-20T14:31:02+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
+     "url": "https://c-level.folha.uol.com.br/ia/2026/12/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia.shtml",
+     "published": "2026-12-20T19:37:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Estadão",
+     "title": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
+     "url": "https://www.estadao.com.br/internacional/senado-dos-eua-aprova-mais-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/",
+     "published": "2026-12-20T20:29:39+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "Senado dos EUA aprova mais restrições à exportação de chips após escândalo da Nvidia",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/eua-restricoes-exportacao-chips.ghtml",
+     "published": "2026-12-20T19:09:31+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Exame",
+     "title": "Senado dos EUA aprova novas restrições à exportação de chips após escândalo da Nvidia",
+     "url": "https://exame.com/mundo/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips-apos-escandalo-da-nvidia/",
+     "published": "2026-12-20T15:04:33+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Agenda de mercados: IPCA-15 e PIB dos EUA são destaque",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Agenda de mercados: IPCA-15 e PIB dos EUA são destaque",
+     "url": "https://valor.globo.com/financas/noticia/2026/12/20/agenda-de-mercados-ipca-15-e-pib-dos-eua-sao-destaque.ghtml",
+     "published": "2026-12-20T10:57:02+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "InfoMoney",
+     "title": "Futuros de Nova York sobem à espera de inflação PCE na semana do Natal",
+     "url": "https://www.infomoney.com.br/mercados/futuros-de-nova-york-sobem-a-espera-de-inflacao-pce-na-semana-do-natal/",
+     "published": "2026-12-21T08:41:44+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Money Times",
+     "title": "Ainda não acabou: IPCA-15 e inflação nos EUA; o que esperar da semana de Natal nos mercados",
+     "url": "https://www.moneytimes.com.br/ainda-nao-acabou-ipca-15-e-inflacao-nos-eua-o-que-esperar-da-semana-de-natal-nos-mercados-jcav/",
+     "published": "2026-12-20T14:40:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+   "items": [
+    {
+     "source": "The New York Times",
+     "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
+     "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+     "published": "2026-12-21T02:50:08+00:00",
+     "lang": "en"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Ukraine launches fresh attack on Kerch bridge as Russia-Europe tensions rise",
+     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+     "published": "2026-12-20T15:28:15+00:00",
+     "lang": "en"
+    },
+    {
+     "source": "BBC News",
+     "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+     "published": "2026-12-21T06:32:34+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Ucrânia volta a atacar ponte da Crimeia às vésperas de cessar-fogo com a Rússia",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Ucrânia volta a atacar ponte da Crimeia às vésperas de cessar-fogo com a Rússia",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/ucrania-volta-a-atacar-ponte-da-crimeia-as-vesperas-de-cessar-fogo-com-a-russia.shtml",
+     "published": "2026-12-20T14:50:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "Estadão",
+     "title": "Ucrânia ataca ponte da Crimeia pela segunda vez, diz autoridade russa",
+     "url": "https://www.estadao.com.br/internacional/ucrania-ataca-ponte-da-crimeia-pela-segunda-vez-diz-autoridade-russa-npr/",
+     "published": "2026-12-20T16:59:40+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml",
+     "published": "2026-12-20T13:50:40+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "OMS confirma três casos de coronavírus MERS na China; um paciente morreu",
+   "items": [
+    {
+     "source": "Exame",
+     "title": "OMS confirma três casos de coronavírus MERS na China; um paciente morreu",
+     "url": "https://exame.com/mundo/oms-confirma-tres-casos-de-coronavirus-mers-na-china-um-paciente-morreu/",
+     "published": "2026-12-20T17:09:36+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "The Guardian",
+     "title": "China confirms first Mers virus cases since 2015, including one death",
+     "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+     "published": "2026-12-21T05:58:56+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/a-estrategia-de-pressao-maxima-de-trump-contra-cuba-e-por-que-e-diferente-do-que-fez-com-a-venezuela.shtml",
+     "published": "2026-12-20T19:48:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "A estratégia de pressão máxima de Trump contra Cuba (e por que é diferente do que fez com a Venezuela)",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/a-estrategia-de-pressao-maxima-de-trump-contra-cuba-e-por-que-e-diferente-do-que-fez-com-a-venezuela.ghtml",
+     "published": "2026-12-20T10:28:16+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Somos um bando de iguais, não gosto de lambeção, diz Lula sobre não ter levantado para cumprimentar Trump",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Somos um bando de iguais, não gosto de lambeção, diz Lula sobre não ter levantado para cumprimentar Trump",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/somos-um-bando-de-iguais-nao-gosto-de-lambecao-diz-lula-sobre-nao-ter-levantado-para-cumprimentar-trump.shtml",
+     "published": "2026-12-20T15:13:00+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
+     "url": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
+     "published": "2026-12-20T14:48:38+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Os direitos de crianças e adolescentes com deficiência à luz da CDPD e do CG9",
+   "items": [
+    {
+     "source": "JOTA",
+     "title": "Os direitos de crianças e adolescentes com deficiência à luz da CDPD e do CG9",
+     "url": "https://www.jota.info/opiniao-e-analise/artigos/os-direitos-de-criancas-e-adolescentes-com-deficiencia-a-luz-da-cdpd-e-do-cg9",
+     "published": "2026-12-21T08:00:09+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Trump diz que relatório sobre fraude e interferência eleitoral foi entregue e está sob sigilo",
+   "items": [
+    {
+     "source": "g1",
+     "title": "Trump diz que relatório sobre fraude e interferência eleitoral foi entregue e está sob sigilo",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/trump-diz-que-relatorio-sobre-fraude-e-interferencia-eleitoral-foi-entregue-e-esta-sob-sigilo.ghtml",
+     "published": "2026-12-20T12:33:30+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Trump claims US report on election fraud and foreign interference submitted",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+     "published": "2026-12-20T16:10:12+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Grupos cristãos dos EUA, aliados de Trump, promovem guerras culturais na Europa",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Grupos cristãos dos EUA, aliados de Trump, promovem guerras culturais na Europa",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/21/grupos-cristaos-dos-eua-aliados-de-trump-promovem-guerras-culturais-na-europa.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+   "items": [
+    {
+     "source": "Financial Times",
+     "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+     "url": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc",
+     "published": "2026-12-21T05:00:04+00:00",
+     "lang": "en"
+    },
+    {
+     "source": "Financial Times",
+     "title": "FirstFT: Abramovich helped Kremlin build A7 network, say insiders",
+     "url": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432",
+     "published": "2026-12-21T05:31:43+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Custo do ajuste fiscal põe em risco reeleição de Milei",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Custo do ajuste fiscal põe em risco reeleição de Milei",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/21/custo-do-ajuste-fiscal-poe-em-risco-reeleicao-de-milei.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "A IA entre Oppenheimer e Huang",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "A IA entre Oppenheimer e Huang",
+     "url": "https://valor.globo.com/opiniao/coluna/a-ia-entre-oppenheimer-e-huang.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "GTA 6 é proibido no Irã por violência e nudez",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "GTA 6 é proibido no Irã por violência e nudez",
+     "url": "https://www.estadao.com.br/internacional/gta-6-e-proibido-no-ira-por-violencia-e-nudez-npr/",
+     "published": "2026-12-20T07:02:10+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez",
+     "url": "https://g1.globo.com/pop-arte/games/noticia/2026/12/20/ira-proibe-vendas-de-gta-vi-por-conteudo-de-violencia-e-nudez.ghtml",
+     "published": "2026-12-20T11:16:21+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "ONU deve ter primeiro secretário-geral interino desde 1961",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "ONU deve ter primeiro secretário-geral interino desde 1961",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/20/onu-deve-nomear-diplomata-da-guiana-como-secretaria-geral-interina-nesta-segunda-feira.ghtml",
+     "published": "2026-12-20T19:40:21+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Presidente de Cuba promete ‘inferno na terra’ em caso de invasão dos EUA",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Presidente de Cuba promete ‘inferno na terra’ em caso de invasão dos EUA",
+     "url": "https://www.estadao.com.br/internacional/presidente-de-cuba-promete-inferno-na-terra-em-caso-de-invasao-dos-eua-npr/",
+     "published": "2026-12-20T09:41:54+00:00",
+     "lang": "pt"
+    },
+    {
+     "source": "g1",
+     "title": "Cuba promete 'inferno na Terra' em caso de invasão dos EUA após ameaças de Trump",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/cuba-promete-inferno-na-terra-em-caso-de-invasao-dos-eua-apos-ameacas-de-trump.ghtml",
+     "published": "2026-12-20T04:06:21+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "O tamanho do Brasil na geopolítica do agro - O Assunto 1870",
+   "items": [
+    {
+     "source": "g1",
+     "title": "O tamanho do Brasil na geopolítica do agro - O Assunto 1870",
+     "url": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/21/o-tamanho-do-brasil-na-geopolitica-do-agro-o-assunto-1870.ghtml",
+     "published": "2026-12-21T03:30:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+   "items": [
+    {
+     "source": "The New York Times",
+     "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+     "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+     "published": "2026-12-21T05:01:06+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+   "items": [
+    {
+     "source": "The New York Times",
+     "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+     "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
+     "published": "2026-12-21T08:45:38+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Novo ataque houthi atinge instalação de gás na Arábia Saudita",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Novo ataque houthi atinge instalação de gás na Arábia Saudita",
+     "url": "https://www.estadao.com.br/internacional/novo-ataque-houthi-atinge-instalacao-de-gas-na-arabia-saudita/",
+     "published": "2026-12-21T01:08:56+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+   "items": [
+    {
+     "source": "The Guardian",
+     "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+     "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+     "published": "2026-12-21T06:00:26+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "O ano de 2027 será desafiador: o principal objetivo deve ser arrumar as contas públicas",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "O ano de 2027 será desafiador: o principal objetivo deve ser arrumar as contas públicas",
+     "url": "https://www.estadao.com.br/economia/henrique-meirelles/o-ano-de-2027-sera-desafiador-o-principal-objetivo-deve-ser-arrumar-as-contas-publicas/",
+     "published": "2026-12-20T20:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Financial Times elege irmãos fundadores da Anthropic como personalidades do ano",
+   "items": [
+    {
+     "source": "InfoMoney",
+     "title": "Financial Times elege irmãos fundadores da Anthropic como personalidades do ano",
+     "url": "https://www.infomoney.com.br/business/financial-times-elege-irmaos-fundadores-da-anthropic-como-personalidades-do-ano/",
+     "published": "2026-12-20T22:11:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Venezuela terá novo Supremo e eleições ainda em 2027, diz líder de oposição",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Venezuela terá novo Supremo e eleições ainda em 2027, diz líder de oposição",
+     "url": "https://www.estadao.com.br/internacional/venezuela-tera-novo-supremo-e-eleicoes-ainda-em-2027-diz-lider-de-oposicao/",
+     "published": "2026-12-20T22:08:05+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "China detains 60 people in diseased pork scandal",
+   "items": [
+    {
+     "source": "BBC News",
+     "title": "China detains 60 people in diseased pork scandal",
+     "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
+     "published": "2026-12-21T05:06:46+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Conheça a sigilosa unidade de inteligência russa que tem a Europa como alvo",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Conheça a sigilosa unidade de inteligência russa que tem a Europa como alvo",
+     "url": "https://www.estadao.com.br/internacional/conheca-a-sigilosa-unidade-de-inteligencia-russa-que-tem-a-europa-como-alvo/",
+     "published": "2026-12-20T21:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+   "items": [
+    {
+     "source": "The Guardian",
+     "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+     "published": "2026-12-20T23:07:02+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "The Economist: Apesar do sucesso na alta tecnologia, a economia da China terá dificuldades em 2027",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "The Economist: Apesar do sucesso na alta tecnologia, a economia da China terá dificuldades em 2027",
+     "url": "https://www.estadao.com.br/economia/the-economist-sucesso-alta-tecnologia-economia-china-dificuldades/",
+     "published": "2026-12-20T17:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+   "items": [
+    {
+     "source": "BBC News",
+     "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+     "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo",
+     "published": "2026-12-21T00:12:22+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Lula diz que faltou a jantar com Trump porque não queria se ‘misturar’ com donos de bigtechs",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Lula diz que faltou a jantar com Trump porque não queria se ‘misturar’ com donos de bigtechs",
+     "url": "https://www.estadao.com.br/internacional/lula-diz-que-faltou-a-jantar-com-trump-porque-nao-queria-se-misturar-com-donos-de-bigtechs/",
+     "published": "2026-12-20T18:43:37+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Influenciadores viram alvo preferido de cartéis de drogas no México",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Influenciadores viram alvo preferido de cartéis de drogas no México",
+     "url": "https://valor.globo.com/mundo/noticia/2026/12/20/influenciadores-viram-alvo-preferido-de-carteis-de-drogas-no-mexico.ghtml",
+     "published": "2026-12-20T12:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "SpaceX cancela lançamento da Starship após vazamento de combustível",
+   "items": [
+    {
+     "source": "g1",
+     "title": "SpaceX cancela lançamento da Starship após vazamento de combustível",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/spacex-cancela-lancamento-da-starship-apos-vazamento-de-combustivel.ghtml",
+     "published": "2026-12-20T21:24:12+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "O G20 e o ego colossal de Trump",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "O G20 e o ego colossal de Trump",
+     "url": "https://www1.folha.uol.com.br/colunas/mafalda-anjos/2026/12/o-g20-e-o-ego-colossal-de-trump.shtml",
+     "published": "2026-12-20T22:23:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "'Vingadores: Doutor Destino' ignora críticas ruins e bate recorde histórico de bilheteria global",
+   "items": [
+    {
+     "source": "g1",
+     "title": "'Vingadores: Doutor Destino' ignora críticas ruins e bate recorde histórico de bilheteria global",
+     "url": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/20/vingadores-doutor-destino-ignora-criticas-ruins-e-bate-recorde-historico-de-bilheteria-global.ghtml",
+     "published": "2026-12-20T18:05:14+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "EUA atribuem a espiões russos explosões fatais em fábrica na Sérvia",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "EUA atribuem a espiões russos explosões fatais em fábrica na Sérvia",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/eua-atribuem-a-espioes-russos-explosoes-fatais-em-fabrica-na-servia.shtml",
+     "published": "2026-12-20T19:09:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+   "items": [
+    {
+     "source": "The New York Times",
+     "title": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+     "url": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+     "published": "2026-12-20T23:39:24+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+   "items": [
+    {
+     "source": "The Guardian",
+     "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+     "published": "2026-12-20T20:29:16+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+   "items": [
+    {
+     "source": "The Guardian",
+     "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+     "published": "2026-12-20T19:52:11+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "items": [
+    {
+     "source": "The New York Times",
+     "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+     "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+     "published": "2026-12-20T20:59:44+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Tempestade ameaça viagens de Natal nos EUA com neve, tornados e enchentes",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Tempestade ameaça viagens de Natal nos EUA com neve, tornados e enchentes",
+     "url": "https://www.cnnbrasil.com.br/internacional/tempestade-ameaca-viagens-de-natal-nos-eua-com-neve-tornados-e-enchentes/",
+     "published": "2026-12-21T08:18:40+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Singapura amplia investigação sobre empresa suspeita de desviar chips da Nvidia",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Singapura amplia investigação sobre empresa suspeita de desviar chips da Nvidia",
+     "url": "https://www.cnnbrasil.com.br/economia/money/tecnologia/singapura-amplia-investigacao-sobre-empresa-suspeita-de-desviar-chips-da-nvidia/",
+     "published": "2026-12-21T07:02:50+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Brasil regrediu e Poderes perderam contenções, diz Marcos Lisboa",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Brasil regrediu e Poderes perderam contenções, diz Marcos Lisboa",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-regrediu-e-poderes-perderam-contencoes-diz-marcos-lisboa/",
+     "published": "2026-12-21T07:00:25+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Senador dos EUA diz que Trump precisa de aval do Congresso para ação em Cuba",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Senador dos EUA diz que Trump precisa de aval do Congresso para ação em Cuba",
+     "url": "https://www.cnnbrasil.com.br/internacional/senador-dos-eua-diz-que-trump-precisa-de-aval-do-congresso-para-acao-em-cuba/",
+     "published": "2026-12-21T03:40:01+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Como os operadores russos usam IA para atrair estrangeiros para a guerra",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Como os operadores russos usam IA para atrair estrangeiros para a guerra",
+     "url": "https://www.estadao.com.br/internacional/como-os-operadores-russos-usam-ia-para-atrair-estrangeiros-para-a-guerra/",
+     "published": "2026-12-20T19:41:02+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Petróleo se mantém estável mesmo com preocupações com o cenário no Oriente Médio",
+   "items": [
+    {
+     "source": "Money Times",
+     "title": "Petróleo se mantém estável mesmo com preocupações com o cenário no Oriente Médio",
+     "url": "https://www.moneytimes.com.br/petroleo-se-mantem-estavel-mesmo-com-preocupacoes-com-o-cenario-no-oriente-medio-fets/",
+     "published": "2026-12-21T08:37:17+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Papa Leão XIV faz apelo pela paz e pela reconciliação às vésperas do Natal",
+   "items": [
+    {
+     "source": "g1",
+     "title": "Papa Leão XIV faz apelo pela paz e pela reconciliação às vésperas do Natal",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/papa-leao-xiv-faz-apelo-pela-paz-e-pela-reconciliacao-as-vesperas-do-natal.ghtml",
+     "published": "2026-12-20T18:01:31+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Destaques",
+   "items": [
+    {
+     "source": "Valor Econômico",
+     "title": "Destaques",
+     "url": "https://valor.globo.com/empresas/noticia/2026/12/21/8129ad25-destaques.ghtml",
+     "published": "2026-12-21T08:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Cancer Research Has Been Disrupted Under Trump",
+   "items": [
+    {
+     "source": "The New York Times",
+     "title": "Cancer Research Has Been Disrupted Under Trump",
+     "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+     "published": "2026-12-20T18:38:26+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Quem ganha mais com a 'diplomacia dos pandas', a China ou os animais?",
+   "items": [
+    {
+     "source": "g1",
+     "title": "Quem ganha mais com a 'diplomacia dos pandas', a China ou os animais?",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/quem-ganha-mais-com-a-diplomacia-dos-pandas-a-china-ou-os-animais.ghtml",
+     "published": "2026-12-20T16:46:31+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "BBC é alvo de investigações sobre antissemitismo e ambiente de trabalho hostil para judeus",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "BBC é alvo de investigações sobre antissemitismo e ambiente de trabalho hostil para judeus",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/bbc-e-alvo-de-investigacoes-sobre-antissemitismo-e-ambiente-de-trabalho-hostil-para-judeus.shtml",
+     "published": "2026-12-20T15:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Importações chinesas de soja do Brasil caíram em novembro em meio à fraca demanda",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Importações chinesas de soja do Brasil caíram em novembro em meio à fraca demanda",
+     "url": "https://www.cnnbrasil.com.br/agro/importacoes-chinesas-de-soja-3/",
+     "published": "2026-12-20T23:33:33+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Cuba consegue resistir a um ataque dos EUA? O que se sabe sobre as Forças Armadas da ilha",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Cuba consegue resistir a um ataque dos EUA? O que se sabe sobre as Forças Armadas da ilha",
+     "url": "https://www.cnnbrasil.com.br/internacional/cuba-consegue-resistir-a-um-ataque-dos-eua-o-que-se-sabe-sobre-as-forcas-armadas-da-ilha/",
+     "published": "2026-12-20T23:33:07+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "China e Rússia vão defender Cuba? O que os aliados da ilha podem ou não fazer em meio à pressão dos EUA",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "China e Rússia vão defender Cuba? O que os aliados da ilha podem ou não fazer em meio à pressão dos EUA",
+     "url": "https://www.cnnbrasil.com.br/internacional/china-e-russia-vao-defender-cuba-o-que-os-aliados-da-ilha-podem-ou-nao-fazer-em-meio-a-pressao-dos-eua/",
+     "published": "2026-12-20T23:18:24+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "China’s AI industry is in a dark mood",
+   "items": [
+    {
+     "source": "Financial Times",
+     "title": "China’s AI industry is in a dark mood",
+     "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
+     "published": "2026-12-20T18:00:01+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Vance, vice de Trump, é vaiado em evento conservador enquanto campanha informal pela Presidência ganha força",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Vance, vice de Trump, é vaiado em evento conservador enquanto campanha informal pela Presidência ganha força",
+     "url": "https://www1.folha.uol.com.br/mundo/2026/12/vance-vice-de-trump-e-vaiado-em-evento-conservador-enquanto-campanha-informal-pela-presidencia-ganha-forca.shtml",
+     "published": "2026-12-20T13:04:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Venezuela faz cooperação com Brasil para modernizar serviços digitais",
+   "items": [
+    {
+     "source": "Folha de S.Paulo",
+     "title": "Venezuela faz cooperação com Brasil para modernizar serviços digitais",
+     "url": "https://www1.folha.uol.com.br/colunas/painel/2026/12/venezuela-faz-cooperacao-com-brasil-para-modernizar-servicos-digitais.shtml",
+     "published": "2026-12-20T15:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Vocalista do The Chainsmokers é atingido por drone durante show na Índia",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Vocalista do The Chainsmokers é atingido por drone durante show na Índia",
+     "url": "https://www.cnnbrasil.com.br/pop/celebridades/vocalista-do-the-chainsmokers-e-atingido-por-drone-durante-show-na-india/",
+     "published": "2026-12-20T20:37:34+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
+   "items": [
+    {
+     "source": "g1",
+     "title": "As adolescentes vulneráveis recrutadas pela Rússia para envenenar soldados na Ucrânia",
+     "url": "https://g1.globo.com/mundo/noticia/2026/12/20/as-adolescentes-vulneraveis-recrutadas-pela-russia-para-envenenar-soldados-na-ucrania.ghtml",
+     "published": "2026-12-20T12:36:07+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "EUA emitem alertas de perigo para voos em zona que inclui espaço aéreo de Cuba",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "EUA emitem alertas de perigo para voos em zona que inclui espaço aéreo de Cuba",
+     "url": "https://www.cnnbrasil.com.br/internacional/eua-emitem-alertas-de-perigo-para-voos-em-zona-que-inclui-espaco-aereo-de-cuba/",
+     "published": "2026-12-20T18:39:32+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Juros alto nos EUA ameaça empresas de inteligência artificial",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Juros alto nos EUA ameaça empresas de inteligência artificial",
+     "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/juros-alto-nos-eua-ameaca-empresas-de-inteligencia-artificial/",
+     "published": "2026-12-20T18:20:07+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Trump amplia pressão sobre Cuba, e temor de uma nova ‘Operação Maduro’ ronda a ilha",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Trump amplia pressão sobre Cuba, e temor de uma nova ‘Operação Maduro’ ronda a ilha",
+     "url": "https://www.estadao.com.br/internacional/trump-amplia-pressao-sobre-cuba-e-temor-de-uma-nova-operacao-maduro-ronda-a-ilha/",
+     "published": "2026-12-20T12:38:43+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Por dentro das milícias palestinas que trabalham para Israel em Gaza",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Por dentro das milícias palestinas que trabalham para Israel em Gaza",
+     "url": "https://www.cnnbrasil.com.br/internacional/por-dentro-das-milicias-palestinas-que-trabalham-para-israel-em-gaza/",
+     "published": "2026-12-20T18:00:27+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Um pedaço dos EUA em Cuba: Por que os americanos controlam a base de Guantánamo há mais de 120 anos",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Um pedaço dos EUA em Cuba: Por que os americanos controlam a base de Guantánamo há mais de 120 anos",
+     "url": "https://www.cnnbrasil.com.br/internacional/um-pedaco-dos-eua-em-cuba-por-que-os-americanos-controlam-a-base-de-guantanamo-ha-mais-de-120-anos/",
+     "published": "2026-12-20T17:46:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Trump quer oferecer vitória ao seu eleitorado com invasão em Cuba, diz especialista",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Trump quer oferecer vitória ao seu eleitorado com invasão em Cuba, diz especialista",
+     "url": "https://www.cnnbrasil.com.br/internacional/trump-quer-oferecer-vitoria-ao-seu-eleitorado-com-invasao-em-cuba-diz-especialista/",
+     "published": "2026-12-20T17:16:27+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Cientista americano é preso em segredo pela espionagem chinesa",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Cientista americano é preso em segredo pela espionagem chinesa",
+     "url": "https://www.cnnbrasil.com.br/internacional/cientista-americano-e-preso-em-segredo-pela-espionagem-chinesa/",
+     "published": "2026-12-20T17:00:10+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Trump quer “ressuscitar” a Doutrina Monroe na América Latina, diz especialista",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Trump quer “ressuscitar” a Doutrina Monroe na América Latina, diz especialista",
+     "url": "https://www.cnnbrasil.com.br/internacional/trump-quer-ressuscitar-a-doutrina-monroe-na-america-latina-diz-especialista/",
+     "published": "2026-12-20T17:00:02+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Exportações americanas de madeira, papel e celulose para a UE terão impacto de US$ 3,4 bi com nova regra de antidesmatamento",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Exportações americanas de madeira, papel e celulose para a UE terão impacto de US$ 3,4 bi com nova regra de antidesmatamento",
+     "url": "https://www.cnnbrasil.com.br/agro/exportacoes-americanas-de-madeira-papel-e-celulose-para-a-ue-terao-impacto-de-us-34-bi-com-nova-regra-de-antidesmatamento/",
+     "published": "2026-12-20T16:54:18+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Juros americanos podem favorecer renda em dólar; veja como buscar ganhos na moeda sem sair do Brasil",
+   "items": [
+    {
+     "source": "Seu Dinheiro",
+     "title": "Juros americanos podem favorecer renda em dólar; veja como buscar ganhos na moeda sem sair do Brasil",
+     "url": "https://www.seudinheiro.com/2026/financas-pessoais/juros-americanos-podem-favorecer-renda-em-dolar-veja-como-buscar-ganhos-na-moeda-sem-sair-do-brasil-lbrdbb122/",
+     "published": "2026-12-20T13:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Posse de novo líder em Israel renova contatos diplomáticos globais",
+   "items": [
+    {
+     "source": "CNN Brasil",
+     "title": "Posse de novo líder em Israel renova contatos diplomáticos globais",
+     "url": "https://www.cnnbrasil.com.br/internacional/posse-de-novo-lider-em-israel-renova-contatos-diplomaticos-globais/",
+     "published": "2026-12-20T16:00:11+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Fim da 'taxa das blusinhas' favorece Shein e Shopee no Brasil em meio a restrições nos EUA e na Europa",
+   "items": [
+    {
+     "source": "g1",
+     "title": "Fim da 'taxa das blusinhas' favorece Shein e Shopee no Brasil em meio a restrições nos EUA e na Europa",
+     "url": "https://g1.globo.com/economia/noticia/2026/12/20/fim-da-taxa-das-blusinhas-favorece-shein-e-shopee-no-brasil-em-meio-a-restricoes-nos-eua-e-na-europa.ghtml",
+     "published": "2026-12-20T07:00:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Markets shrug off US export control legislation on chip sales to China – business live",
+   "items": [
+    {
+     "source": "The Guardian",
+     "title": "Markets shrug off US export control legislation on chip sales to China – business live",
+     "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+     "published": "2026-12-21T07:54:55+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Iran bans sale of GTA 6 over violence and nudity",
+   "items": [
+    {
+     "source": "BBC News",
+     "title": "Iran bans sale of GTA 6 over violence and nudity",
+     "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+     "published": "2026-12-20T09:37:08+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Como Howard Buffett está doando bilhões para reconstruir a Ucrânia",
+   "items": [
+    {
+     "source": "Brazil Journal",
+     "title": "Como Howard Buffett está doando bilhões para reconstruir a Ucrânia",
+     "url": "https://braziljournal.com/como-howard-buffett-esta-doando-bilhoes-para-reconstruir-a-ucrania",
+     "published": "2026-12-20T03:10:00+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Faixa de Gaza tem 11 mortos, e Hamas acusa novo primeiro-ministro de Israel de ignorar trégua",
+   "items": [
+    {
+     "source": "Estadão",
+     "title": "Faixa de Gaza tem 11 mortos, e Hamas acusa novo primeiro-ministro de Israel de ignorar trégua",
+     "url": "https://www.estadao.com.br/internacional/faixa-de-gaza-tem-11-mortos-e-hamas-acusa-novo-primeiro-ministro-de-israel-de-ignorar-tregua-npr/",
+     "published": "2026-12-20T04:02:47+00:00",
+     "lang": "pt"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+   "items": [
+    {
+     "source": "Financial Times",
+     "title": "Shipowners look to Indian ports for safety as Iran steps up attacks",
+     "url": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff",
+     "published": "2026-12-20T05:00:11+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
+   "items": [
+    {
+     "source": "Financial Times",
+     "title": "MoD to work with AI start-up to seek battlefield lessons from Ukraine",
+     "url": "https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc",
+     "published": "2026-12-20T05:00:11+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
+   "items": [
+    {
+     "source": "Financial Times",
+     "title": "Made in China: homegrown luxury brands challenge Europe’s old guard",
+     "url": "https://www.ft.com/content/4a77ed08-2961-45e9-9da5-51ab0013adcb",
+     "published": "2026-12-20T05:00:02+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  },
+  {
+   "section": "mundo",
+   "title": "India’s data centre backlash",
+   "items": [
+    {
+     "source": "Financial Times",
+     "title": "India’s data centre backlash",
+     "url": "https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf",
+     "published": "2026-12-20T05:00:02+00:00",
+     "lang": "en"
+    }
+   ],
+   "story_id": null,
+   "compared": false
+  }
+ ]
+}

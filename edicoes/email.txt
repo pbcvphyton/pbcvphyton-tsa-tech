@@ -1,53 +1,51 @@
 TSA TECH
-Domingo, 20 de dezembro de 2026 · 05:54 BRT
+Segunda-feira, 21 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Fazenda e setor produtivo propõem ao STF adiar início da reforma
-tributária para março
-Acordo prevê manter testes de CBS e IBS e cobrar PIS e Cofins até o fim
-de fevereiro de 2027, mas depende de homologação judicial.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20.html#s-fazenda-e-setor-produtivo-propoem-ao-stf-adiar-i
+Governo propõe ao STF adiar início da reforma tributária para março de
+2027
+Acordo entre Ministério da Fazenda, AGU e setor produtivo prorroga em
+dois meses a entrada em vigor da CBS e do IBS.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21.html#s-governo-propoe-ao-stf-adiar-inicio-da-reforma-tr
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• CNJ cria Câmara de Precatórios para apurar fraudes e autoriza
-  suspensão de pagamentos
-  Resolução assinada pelo ministro Edson Fachin regulamenta a Emenda
-  Constitucional 143/2026 e institui colegiado para apurar
-  irregularidades em requisições judiciais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20.html#s-cnj-cria-camara-de-precatorios-para-apurar-fraud
+• Governo projeta impacto fiscal de até R$ 11,3 bilhões com adiamento da
+  reforma tributária
+  Acordo enviado ao STF para postergar o início da cobrança dos novos
+  tributos por dois meses prevê redução de repasses a fundos de
+  compensação.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21.html#s-governo-projeta-impacto-fiscal-de-ate-r-11-3-bil
 
-• Sete estados e o DF defendem inclusão de IBS e CBS na base de cálculo
-  do ICMS
-  Manifestações formais revelam que administrações estaduais pretendem
-  cobrar imposto estadual sobre os novos tributos em 2027, gerando risco
-  de bitributação.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20.html#s-sete-estados-e-o-df-defendem-inclusao-de-ibs-e-c
+• Justiça proíbe supermercados de computar feriados como folga na escala
+  5x2
+  Decisões na Bahia e no Pará impedem que folgas ordinárias sejam
+  substituídas por feriados de fim de ano e fixam multa para empresas
+  que descumprirem a regra.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21.html#s-justica-proibe-supermercados-de-computar-feriado
 
-• STJ livra empregador de recompor integralmente reserva matemática em
-  previdência privada
-  Segunda Seção definiu que patrocinador de plano não deve arcar sozinho
-  com recomposição após verbas salariais serem reconhecidas na Justiça
-  do Trabalho.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20.html#s-stj-livra-empregador-de-recompor-integralmente-r
+• Receita Federal abre concurso público com 146 vagas e salários de até
+  R$ 22,9 mil
+  Oportunidades são para auditor-fiscal e analista-tributário, com
+  inscrições a partir desta segunda-feira (21).
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21.html#s-receita-federal-abre-concurso-publico-com-146-va
 
-• Fim da escala 6x1 entra em vigor e empresas enfrentam riscos de
-  passivo na transição para jornada 5x2
-  Com a recusa do STF em adiar o início da nova regra, companhias que
-  adiaram ajustes de quadro e escala lidam com incertezas e passivos
-  imediatos.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20.html#s-fim-da-escala-6x1-entra-em-vigor-e-empresas-enfr
+• TSE abre ação contra Flávio Bolsonaro e prefeito de Salvador por frota
+  de ônibus
+  Corregedor-geral eleitoral admite AIJE que apura suposto abuso de
+  poder político e redução de frota no segundo turno.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21.html#s-tse-abre-acao-contra-flavio-bolsonaro-e-prefeito
 
-• STJ autoriza execução direta de crédito de adiantamento de câmbio
-  contra empresa em recuperação
-  Quarta Turma dispensa pedido de restituição perante juízo
-  recuperacional para credor exigir adiantamento a contrato de câmbio.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20.html#s-stj-autoriza-execucao-direta-de-credito-de-adian
+• Substitutivo ao PL 2.338/2023 traz novo arranjo de governança para
+  inteligência artificial
+  Plenário da Câmara pode votar proposta com mudanças na regulação de IA
+  que geram debates sobre competências de órgãos federais.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21.html#s-substitutivo-ao-pl-2-338-2023-traz-novo-arranjo
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 295 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-20-todas.html
+Todas as 257 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
 (gemini-flash-latest + gemini-flash-lite-latest)
