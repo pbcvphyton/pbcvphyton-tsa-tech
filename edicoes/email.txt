@@ -1,51 +1,51 @@
 TSA TECH
-Segunda-feira, 21 de dezembro de 2026 · 05:54 BRT
+Terça-feira, 22 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Governo propõe ao STF adiar início da reforma tributária para março de
-2027
-Acordo entre Ministério da Fazenda, AGU e setor produtivo prorroga em
-dois meses a entrada em vigor da CBS e do IBS.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21.html#s-governo-propoe-ao-stf-adiar-inicio-da-reforma-tr
+Toffoli homologa adiamento da reforma tributária para março, mas Dino
+suspende votação no STF
+Decisão monocrática transfere início da cobrança de CBS e IBS para 1º de
+março de 2027 e segue válida enquanto pedido de destaque envia o caso ao
+plenário físico.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22.html#s-toffoli-homologa-adiamento-da-reforma-tributaria
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Governo projeta impacto fiscal de até R$ 11,3 bilhões com adiamento da
-  reforma tributária
-  Acordo enviado ao STF para postergar o início da cobrança dos novos
-  tributos por dois meses prevê redução de repasses a fundos de
-  compensação.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21.html#s-governo-projeta-impacto-fiscal-de-ate-r-11-3-bil
+• Casas Bahia tem prejuízo de R$ 4,5 bilhões no 3º tri e prepara plano
+  de recuperação com alto deságio
+  Varejista fecha 309 lojas físicas, vê receita líquida recuar 37,7% e
+  prevê apresentar proposta a credores na próxima semana.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22.html#s-casas-bahia-tem-prejuizo-de-r-4-5-bilhoes-no-3o
 
-• Justiça proíbe supermercados de computar feriados como folga na escala
-  5x2
-  Decisões na Bahia e no Pará impedem que folgas ordinárias sejam
-  substituídas por feriados de fim de ano e fixam multa para empresas
-  que descumprirem a regra.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21.html#s-justica-proibe-supermercados-de-computar-feriado
+• CJF libera R$ 2,8 bilhões para pagamento de atrasados do INSS
+  Conselho da Justiça Federal destina R$ 2,8 bilhões para quitar valores
+  devidos a segurados em ações de concessão e revisão.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22.html#s-cjf-libera-r-2-8-bilhoes-para-pagamento-de-atras
 
-• Receita Federal abre concurso público com 146 vagas e salários de até
-  R$ 22,9 mil
-  Oportunidades são para auditor-fiscal e analista-tributário, com
-  inscrições a partir desta segunda-feira (21).
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21.html#s-receita-federal-abre-concurso-publico-com-146-va
+• Aeronautas aprovam acordo coletivo para reduzir jornada de copilotos
+  da Gol
+  Em acordo mediado pelo SNA, 87% dos copilotos da Gol aprovam redução
+  de 50% na jornada para evitar demissões na companhia.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22.html#s-aeronautas-aprovam-acordo-coletivo-para-reduzir
 
-• TSE abre ação contra Flávio Bolsonaro e prefeito de Salvador por frota
-  de ônibus
-  Corregedor-geral eleitoral admite AIJE que apura suposto abuso de
-  poder político e redução de frota no segundo turno.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21.html#s-tse-abre-acao-contra-flavio-bolsonaro-e-prefeito
+• Empresas obtêm liminares contra restrição de compensação e alta do
+  lucro presumido
+  Decisões judiciais suspendem aumento de 20% sobre base presuntiva e
+  trava linear a incentivos instituídos em novo ajuste fiscal do governo
+  federal.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22.html#s-empresas-obtem-liminares-contra-restricao-de-com
 
-• Substitutivo ao PL 2.338/2023 traz novo arranjo de governança para
-  inteligência artificial
-  Plenário da Câmara pode votar proposta com mudanças na regulação de IA
-  que geram debates sobre competências de órgãos federais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21.html#s-substitutivo-ao-pl-2-338-2023-traz-novo-arranjo
+• STJ fixa tese de que notificação eletrônica é válida para comprovar
+  mora de devedor fiduciante
+  Segunda Seção reconhece relevância no Tema 1.488 e reafirma
+  jurisprudência sobre validade de comunicação digital para atestar
+  inadimplemento.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22.html#s-stj-fixa-tese-de-que-notificacao-eletronica-e-va
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 257 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-21-todas.html
+Todas as 511 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
 (gemini-flash-latest + gemini-flash-lite-latest)
