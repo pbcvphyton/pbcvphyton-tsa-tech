@@ -1,51 +1,49 @@
 TSA TECH
-Terça-feira, 22 de dezembro de 2026 · 05:54 BRT
+Quarta-feira, 23 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Toffoli homologa adiamento da reforma tributária para março, mas Dino
-suspende votação no STF
-Decisão monocrática transfere início da cobrança de CBS e IBS para 1º de
-março de 2027 e segue válida enquanto pedido de destaque envia o caso ao
-plenário físico.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22.html#s-toffoli-homologa-adiamento-da-reforma-tributaria
+STF leva ao plenário físico acordo que adia início da reforma tributária
+Após pedido de destaque do ministro Flávio Dino em julgamento virtual,
+análise da homologação que prorroga cobrança para março vai ao Plenário
+físico.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-23.html#s-stf-leva-ao-plenario-fisico-acordo-que-adia-inic
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Casas Bahia tem prejuízo de R$ 4,5 bilhões no 3º tri e prepara plano
-  de recuperação com alto deságio
-  Varejista fecha 309 lojas físicas, vê receita líquida recuar 37,7% e
-  prevê apresentar proposta a credores na próxima semana.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22.html#s-casas-bahia-tem-prejuizo-de-r-4-5-bilhoes-no-3o
+• Casas Bahia apresenta plano de recuperação judicial para reestruturar
+  R$ 17,3 bilhões
+  Proposta prevê descontos de até 80% e prazo de quase 11 anos para
+  início de pagamentos, gerando críticas e questionamentos de
+  debenturistas.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-23.html#s-casas-bahia-apresenta-plano-de-recuperacao-judic
 
-• CJF libera R$ 2,8 bilhões para pagamento de atrasados do INSS
-  Conselho da Justiça Federal destina R$ 2,8 bilhões para quitar valores
-  devidos a segurados em ações de concessão e revisão.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22.html#s-cjf-libera-r-2-8-bilhoes-para-pagamento-de-atras
+• Licença-paternidade sobe para 10 dias a partir de janeiro de 2027
+  Mudança decorre da Lei nº 15.371/2026 e exige adaptações na rotina do
+  departamento pessoal das empresas.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-23.html#s-licenca-paternidade-sobe-para-10-dias-a-partir-d
 
-• Aeronautas aprovam acordo coletivo para reduzir jornada de copilotos
-  da Gol
-  Em acordo mediado pelo SNA, 87% dos copilotos da Gol aprovam redução
-  de 50% na jornada para evitar demissões na companhia.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22.html#s-aeronautas-aprovam-acordo-coletivo-para-reduzir
+• Congresso derruba veto à Lei do Primeiro Emprego e altera cota
+  Novas regras para jovens de 18 a 29 anos preveem FGTS menor e geram
+  impacto estimado de mais de 200 mil vagas em São Paulo.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-23.html#s-congresso-derruba-veto-a-lei-do-primeiro-emprego
 
-• Empresas obtêm liminares contra restrição de compensação e alta do
-  lucro presumido
-  Decisões judiciais suspendem aumento de 20% sobre base presuntiva e
-  trava linear a incentivos instituídos em novo ajuste fiscal do governo
-  federal.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22.html#s-empresas-obtem-liminares-contra-restricao-de-com
+• Empresas obtêm liminares para derrubar regras de ajuste fiscal do
+  governo
+  Pelo menos 18 companhias conseguiram suspender judicialmente
+  exigências como a alta de 20% no lucro presumido e limites de
+  compensação.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-23.html#s-empresas-obtem-liminares-para-derrubar-regras-de
 
-• STJ fixa tese de que notificação eletrônica é válida para comprovar
-  mora de devedor fiduciante
-  Segunda Seção reconhece relevância no Tema 1.488 e reafirma
-  jurisprudência sobre validade de comunicação digital para atestar
-  inadimplemento.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22.html#s-stj-fixa-tese-de-que-notificacao-eletronica-e-va
+• Palmeiras vence no TJSP disputa contra ISS com a Prefeitura de São
+  Paulo
+  Decisão afasta cobrança de cerca de R$ 350 milhões em imposto sobre
+  direitos de imagem, exploração de estádio e patrocínios.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-23.html#s-palmeiras-vence-no-tjsp-disputa-contra-iss-com-a
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 511 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-22-todas.html
+Todas as 470 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-23-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest)
+(gemini-flash-lite-latest)
