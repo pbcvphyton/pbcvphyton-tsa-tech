@@ -1,49 +1,51 @@
 TSA TECH
-Quinta-feira, 24 de dezembro de 2026 · 05:54 BRT
+Sexta-feira, 25 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Receita Federal e CGIBS adiam início da cobrança da reforma tributária
-para março de 2027
-Prazo foi prorrogado após acordo homologado pelo STF; programa de
-conformidade sem responsabilização vai até 28 de fevereiro.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-24.html#s-receita-federal-e-cgibs-adiam-inicio-da-cobranca
+Governo prorroga imposto de 12% sobre exportação de petróleo por 60 dias
+Publicada pelo Gecex, medida estende a cobrança a partir de 1º de
+janeiro de 2027; tributo já arrecadou R$ 19,4 bilhões.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25.html#s-governo-prorroga-imposto-de-12-sobre-exportacao
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Lula regulamenta licença-paternidade estendida e salário-paternidade
-  Novas regras estabelecem o afastamento de dez dias a partir de 1º de
-  janeiro de 2027 e definem procedimentos no INSS.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-24.html#s-lula-regulamenta-licenca-paternidade-estendida-e
+• Decreto fixa salário mínimo nacional em R$ 1.743 a partir de janeiro
+  de 2027
+  Norma assinada pelo presidente Luiz Inácio Lula da Silva estabelece
+  reajuste de R$ 122 frente ao piso atual e altera valores de diária e
+  hora de trabalho.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25.html#s-decreto-fixa-salario-minimo-nacional-em-r-1-743
 
-• Acionistas da Azzas 2154 aprovam cisão parcial da Soma com efeitos a
-  partir de 2027
-  Assembleia extraordinária ratifica divisão dos negócios em duas
-  companhias abertas independentes; eficácia depende de condição
-  suspensiva.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-24.html#s-acionistas-da-azzas-2154-aprovam-cisao-parcial-d
+• Celina Leão sanciona estatal para assumir passivos do BRB com o Master
+  em reestruturação
+  Nova empresa pública distrital segregará ativos e passivos
+  problemáticos em plano de ajuste de R$ 20 bilhões.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25.html#s-celina-leao-sanciona-estatal-para-assumir-passiv
 
-• Congresso derruba veto da Lei do Primeiro Emprego e reduz FGTS para
-  jovens
-  Parlamentares rejeitam decisão presidencial e instituem novas normas
-  de contratação para trabalhadores de 18 a 29 anos.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-24.html#s-congresso-derruba-veto-da-lei-do-primeiro-empreg
+• Segunda Seção do STJ valida notificação eletrônica para comprovar mora
+  de devedor
+  Tribunal reconhece a relevância do Tema 1.488 e reafirma a
+  jurisprudência sobre o uso de notificação extrajudicial por via
+  eletrônica.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25.html#s-segunda-secao-do-stj-valida-notificacao-eletroni
 
-• STJ afasta obrigação de patrocinador recompor reserva matemática de
-  plano de previdência
-  Segunda Seção decide que empregador não responde integralmente por
-  déficit atuarial após verbas reconhecidas na Justiça do Trabalho.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-24.html#s-stj-afasta-obrigacao-de-patrocinador-recompor-re
+• Bancos têm até 31 de dezembro para aderir a novo regime de créditos
+  fiscais
+  Lei 15.588 autoriza uso de perdas com inadimplência para abater
+  tributos federais e amplia prazo de compensação até 2040.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25.html#s-bancos-tem-ate-31-de-dezembro-para-aderir-a-novo
 
-• Governo atualiza regras do MEI para 2027 com reajuste de teto e perdão
-  automático de dívidas
-  Novas medidas preveem teto de R$ 110 mil e cancelamento automático de
-  contribuições previdenciárias vencidas até outubro de 2026.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-24.html#s-governo-atualiza-regras-do-mei-para-2027-com-rea
+• Credor de ACC pode cobrar crédito por execução contra empresa em
+  recuperação
+  Decisão da Quarta Turma do STJ estabelece que o adiantamento a
+  contrato de câmbio dispensa pedido de restituição no juízo
+  recuperacional.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25.html#s-credor-de-acc-pode-cobrar-credito-por-execucao-c
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 487 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-24-todas.html
+Todas as 301 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
 (gemini-flash-latest + gemini-flash-lite-latest)
