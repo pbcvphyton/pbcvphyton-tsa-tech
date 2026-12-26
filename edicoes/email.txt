@@ -1,51 +1,49 @@
 TSA TECH
-Sexta-feira, 25 de dezembro de 2026 · 05:54 BRT
+Sábado, 26 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Governo prorroga imposto de 12% sobre exportação de petróleo por 60 dias
-Publicada pelo Gecex, medida estende a cobrança a partir de 1º de
-janeiro de 2027; tributo já arrecadou R$ 19,4 bilhões.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25.html#s-governo-prorroga-imposto-de-12-sobre-exportacao
+Dino pede destaque no STF em acordo que adia início da reforma
+tributária para março
+Decisão leva ao plenário presencial o referendo sobre a prorrogação por
+60 dias das novas regras da CBS e do IBS, classificada pela Fazenda como
+gesto ao mercado.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26.html#s-dino-pede-destaque-no-stf-em-acordo-que-adia-ini
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Decreto fixa salário mínimo nacional em R$ 1.743 a partir de janeiro
-  de 2027
-  Norma assinada pelo presidente Luiz Inácio Lula da Silva estabelece
-  reajuste de R$ 122 frente ao piso atual e altera valores de diária e
-  hora de trabalho.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25.html#s-decreto-fixa-salario-minimo-nacional-em-r-1-743
+• Distrito Federal sanciona lei que cria estatal para reestruturar o BRB
+  Empresa pública temporária gerenciará ativos e passivos do Banco de
+  Brasília em meio à crise decorrente do caso Master.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26.html#s-distrito-federal-sanciona-lei-que-cria-estatal-p
 
-• Celina Leão sanciona estatal para assumir passivos do BRB com o Master
-  em reestruturação
-  Nova empresa pública distrital segregará ativos e passivos
-  problemáticos em plano de ajuste de R$ 20 bilhões.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25.html#s-celina-leao-sanciona-estatal-para-assumir-passiv
+• Fim da escala 6x1 e debate sobre pejotização elevam alerta de custos e
+  litígios para 2027
+  Enquanto governo celebra a nova jornada 5x2, empresas se preparam para
+  aumento de despesas com pessoal e crescimento da judicialização.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26.html#s-fim-da-escala-6x1-e-debate-sobre-pejotizacao-ele
 
-• Segunda Seção do STJ valida notificação eletrônica para comprovar mora
-  de devedor
-  Tribunal reconhece a relevância do Tema 1.488 e reafirma a
-  jurisprudência sobre o uso de notificação extrajudicial por via
-  eletrônica.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25.html#s-segunda-secao-do-stj-valida-notificacao-eletroni
+• Mendes de Moraes já analisou 337 execuções penais sob a Lei da
+  Dosimetria
+  Ministro do STF reduziu penas de 336 condenados pelos atos de 8 de
+  janeiro, mantendo a sentença original em apenas um caso.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26.html#s-mendes-de-moraes-ja-analisou-337-execucoes-penai
 
-• Bancos têm até 31 de dezembro para aderir a novo regime de créditos
-  fiscais
-  Lei 15.588 autoriza uso de perdas com inadimplência para abater
-  tributos federais e amplia prazo de compensação até 2040.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25.html#s-bancos-tem-ate-31-de-dezembro-para-aderir-a-novo
+• Governo inicia em janeiro o cancelamento automático de dívidas
+  previdenciárias de MEIs
+  Medida abrangerá débitos vencidos até outubro de 2026 e beneficiará
+  cerca de 4 milhões de contribuintes, exigindo regularidade fiscal no
+  primeiro semestre de 2027.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26.html#s-governo-inicia-em-janeiro-o-cancelamento-automat
 
-• Credor de ACC pode cobrar crédito por execução contra empresa em
-  recuperação
-  Decisão da Quarta Turma do STJ estabelece que o adiantamento a
-  contrato de câmbio dispensa pedido de restituição no juízo
-  recuperacional.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25.html#s-credor-de-acc-pode-cobrar-credito-por-execucao-c
+• STF tem cinco votos contra defesa obrigatória de agentes públicos
+  Ministros avaliam que a atuação da advocacia pública em licitações e
+  contratos deve ser faculdade da administração.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26.html#s-stf-tem-cinco-votos-contra-defesa-obrigatoria-de
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 301 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-25-todas.html
+Todas as 229 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
 (gemini-flash-latest + gemini-flash-lite-latest)
