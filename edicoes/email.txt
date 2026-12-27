@@ -1,49 +1,51 @@
 TSA TECH
-Sábado, 26 de dezembro de 2026 · 05:54 BRT
+Domingo, 27 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Dino pede destaque no STF em acordo que adia início da reforma
-tributária para março
-Decisão leva ao plenário presencial o referendo sobre a prorrogação por
-60 dias das novas regras da CBS e do IBS, classificada pela Fazenda como
-gesto ao mercado.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26.html#s-dino-pede-destaque-no-stf-em-acordo-que-adia-ini
+Nova lei eleva preparo de recursos ao STJ para até R$ 107 mil a partir
+de janeiro de 2027
+Lei 15.498/2026 vincula taxa de recurso especial ao valor da causa e
+transfere definição de teto a resolução do tribunal.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27.html#s-nova-lei-eleva-preparo-de-recursos-ao-stj-para-a
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Distrito Federal sanciona lei que cria estatal para reestruturar o BRB
-  Empresa pública temporária gerenciará ativos e passivos do Banco de
-  Brasília em meio à crise decorrente do caso Master.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26.html#s-distrito-federal-sanciona-lei-que-cria-estatal-p
+• STJ autoriza execução direta de crédito de adiantamento de câmbio
+  contra empresa em recuperação
+  Quarta Turma dispensa pedido de restituição perante o juízo da
+  recuperação para cobrança de contrato de câmbio.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27.html#s-stj-autoriza-execucao-direta-de-credito-de-adian
 
-• Fim da escala 6x1 e debate sobre pejotização elevam alerta de custos e
-  litígios para 2027
-  Enquanto governo celebra a nova jornada 5x2, empresas se preparam para
-  aumento de despesas com pessoal e crescimento da judicialização.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26.html#s-fim-da-escala-6x1-e-debate-sobre-pejotizacao-ele
+• Relator no STJ vota por exigir tentativa prévia de acordo antes de
+  consumidor acionar a Justiça
+  Proposta na Corte Especial impõe que consumidor comprove busca de
+  solução extrajudicial com fornecedores para caracterizar interesse de
+  agir.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27.html#s-relator-no-stj-vota-por-exigir-tentativa-previa
 
-• Mendes de Moraes já analisou 337 execuções penais sob a Lei da
-  Dosimetria
-  Ministro do STF reduziu penas de 336 condenados pelos atos de 8 de
-  janeiro, mantendo a sentença original em apenas um caso.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26.html#s-mendes-de-moraes-ja-analisou-337-execucoes-penai
+• Regras de transição da Previdência elevam idade mínima e pontuação
+  para aposentadoria em 2027
+  Exigências decorrem do calendário da EC 103/2019; modelos de pedágio
+  de 50% e 100% e aposentadoria por idade não sofrem alterações.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27.html#s-regras-de-transicao-da-previdencia-elevam-idade
 
-• Governo inicia em janeiro o cancelamento automático de dívidas
-  previdenciárias de MEIs
-  Medida abrangerá débitos vencidos até outubro de 2026 e beneficiará
-  cerca de 4 milhões de contribuintes, exigindo regularidade fiscal no
-  primeiro semestre de 2027.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26.html#s-governo-inicia-em-janeiro-o-cancelamento-automat
+• Carf decide que pessoa jurídica pode ser autora de software e derruba
+  cobrança de IRPJ
+  Por 6 a 4, 1ª Turma da Câmara Superior afasta autuação contra a
+  Microsoft ao reconhecer a titularidade de direitos autorais por
+  empresas.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27.html#s-carf-decide-que-pessoa-juridica-pode-ser-autora
 
-• STF tem cinco votos contra defesa obrigatória de agentes públicos
-  Ministros avaliam que a atuação da advocacia pública em licitações e
-  contratos deve ser faculdade da administração.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26.html#s-stf-tem-cinco-votos-contra-defesa-obrigatoria-de
+• Projetos no Congresso criam Cide-Digital de 5% e superintendência no
+  Cade para big techs
+  Iniciativas legislativas propõem nova tributação sobre receita bruta e
+  estrutura regulatória focada em mercados digitais.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27.html#s-projetos-no-congresso-criam-cide-digital-de-5-e
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 229 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-26-todas.html
+Todas as 279 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest)
+(gemini-flash-latest)
