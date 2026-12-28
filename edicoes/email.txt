@@ -1,51 +1,50 @@
 TSA TECH
-Domingo, 27 de dezembro de 2026 · 05:54 BRT
+Segunda-feira, 28 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Nova lei eleva preparo de recursos ao STJ para até R$ 107 mil a partir
-de janeiro de 2027
-Lei 15.498/2026 vincula taxa de recurso especial ao valor da causa e
-transfere definição de teto a resolução do tribunal.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27.html#s-nova-lei-eleva-preparo-de-recursos-ao-stj-para-a
+Empresas devem destacar IBS e CBS em notas fiscais a partir de janeiro
+mesmo com reforma adiada
+Período de testes do novo sistema tributário é mantido nos dois
+primeiros meses de 2027; cobrança dos tributos começará em 1º de março.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28.html#s-empresas-devem-destacar-ibs-e-cbs-em-notas-fisca
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• STJ autoriza execução direta de crédito de adiantamento de câmbio
-  contra empresa em recuperação
-  Quarta Turma dispensa pedido de restituição perante o juízo da
-  recuperação para cobrança de contrato de câmbio.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27.html#s-stj-autoriza-execucao-direta-de-credito-de-adian
+• Trabalhadores que planejam se aposentar em 2027 enfrentam novas regras
+  de pedágio do INSS
+  A partir de janeiro de 2027, aumentam a idade mínima e as exigências
+  das regras de transição estabelecidas pela Reforma da Previdência de
+  2019.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28.html#s-trabalhadores-que-planejam-se-aposentar-em-2027
 
-• Relator no STJ vota por exigir tentativa prévia de acordo antes de
-  consumidor acionar a Justiça
-  Proposta na Corte Especial impõe que consumidor comprove busca de
-  solução extrajudicial com fornecedores para caracterizar interesse de
-  agir.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27.html#s-relator-no-stj-vota-por-exigir-tentativa-previa
+• STJ autoriza execução direta de crédito de ACC contra empresa em
+  recuperação judicial
+  Quarta Turma decide que credor cambial não precisa requerer
+  restituição perante o juízo recuperacional.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28.html#s-stj-autoriza-execucao-direta-de-credito-de-acc-c
 
-• Regras de transição da Previdência elevam idade mínima e pontuação
-  para aposentadoria em 2027
-  Exigências decorrem do calendário da EC 103/2019; modelos de pedágio
-  de 50% e 100% e aposentadoria por idade não sofrem alterações.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27.html#s-regras-de-transicao-da-previdencia-elevam-idade
+• STJ valida notificação eletrônica para comprovar mora de devedor
+  fiduciante no Tema 1.488
+  Segunda Seção reconhece relevância federal e reafirma eficácia
+  jurídica do envio extrajudicial digital.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28.html#s-stj-valida-notificacao-eletronica-para-comprovar
 
-• Carf decide que pessoa jurídica pode ser autora de software e derruba
-  cobrança de IRPJ
-  Por 6 a 4, 1ª Turma da Câmara Superior afasta autuação contra a
-  Microsoft ao reconhecer a titularidade de direitos autorais por
-  empresas.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27.html#s-carf-decide-que-pessoa-juridica-pode-ser-autora
+• Tributação de dividendos faz pagamento de proventos cair 40% em 2026,
+  para R$ 208 bilhões
+  Fim da isenção sobre dividendos e juros altos reduziram repasses a
+  acionistas em R$ 140 bilhões, aponta levantamento.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28.html#s-tributacao-de-dividendos-faz-pagamento-de-proven
 
-• Projetos no Congresso criam Cide-Digital de 5% e superintendência no
-  Cade para big techs
-  Iniciativas legislativas propõem nova tributação sobre receita bruta e
-  estrutura regulatória focada em mercados digitais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27.html#s-projetos-no-congresso-criam-cide-digital-de-5-e
+• Nova legislação autoriza Executivo a reter compensações de créditos
+  tributários das empresas
+  Aprovadas em dezembro, LC 239/2026 e EC 143/2026 ampliam instrumentos
+  fiscais do governo para cumprimento de metas orçamentárias.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28.html#s-nova-legislacao-autoriza-executivo-a-reter-compe
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 279 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-27-todas.html
+Todas as 338 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
-(gemini-flash-latest)
+(gemini-flash-latest + gemini-flash-lite-latest)
