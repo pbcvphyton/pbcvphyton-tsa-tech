@@ -1,50 +1,53 @@
 TSA TECH
-Segunda-feira, 28 de dezembro de 2026 · 05:54 BRT
+Terça-feira, 29 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Empresas devem destacar IBS e CBS em notas fiscais a partir de janeiro
-mesmo com reforma adiada
-Período de testes do novo sistema tributário é mantido nos dois
-primeiros meses de 2027; cobrança dos tributos começará em 1º de março.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28.html#s-empresas-devem-destacar-ibs-e-cbs-em-notas-fisca
+Adiamento da reforma tributária para março de 2027 gera efeitos em CBS e
+CNPJ técnico
+Acordo homologado por Toffoli adia vigência para 1º de março de 2027;
+Receita mantém destaque de CBS em 80,3% das notas e autônomos ganham
+prazo para CNPJ técnico.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29.html#s-adiamento-da-reforma-tributaria-para-marco-de-20
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Trabalhadores que planejam se aposentar em 2027 enfrentam novas regras
-  de pedágio do INSS
-  A partir de janeiro de 2027, aumentam a idade mínima e as exigências
-  das regras de transição estabelecidas pela Reforma da Previdência de
-  2019.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28.html#s-trabalhadores-que-planejam-se-aposentar-em-2027
+• EUA atacam alvos militares em Cuba e deflagram crise diplomática
+  internacional
+  Ofensiva aérea com 32 bombas ordenada por Trump atinge Havana, gera
+  protestos globais e motiva convocação de reunião urgente da ONU.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29.html#s-eua-atacam-alvos-militares-em-cuba-e-deflagram-c
 
-• STJ autoriza execução direta de crédito de ACC contra empresa em
-  recuperação judicial
-  Quarta Turma decide que credor cambial não precisa requerer
-  restituição perante o juízo recuperacional.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28.html#s-stj-autoriza-execucao-direta-de-credito-de-acc-c
+• Casas Bahia acumula prejuízo de R$ 16,2 bilhões no ano e receita recua
+  60% em outubro
+  Relatório da administradora judicial aponta passivo concursal de R$
+  15,5 bilhões e abstenção de parecer da auditoria EY por incertezas
+  operacionais e fiscais.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29.html#s-casas-bahia-acumula-prejuizo-de-r-16-2-bilhoes-n
 
-• STJ valida notificação eletrônica para comprovar mora de devedor
-  fiduciante no Tema 1.488
-  Segunda Seção reconhece relevância federal e reafirma eficácia
-  jurídica do envio extrajudicial digital.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28.html#s-stj-valida-notificacao-eletronica-para-comprovar
+• Decreto fixa novo salário mínimo nacional em R$ 1.743 a partir de
+  janeiro de 2027
+  Reajuste de 7,53% sobre o piso anterior eleva benefícios da
+  Previdência Social e altera linha de corte do abono salarial do PIS.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29.html#s-decreto-fixa-novo-salario-minimo-nacional-em-r-1
 
-• Tributação de dividendos faz pagamento de proventos cair 40% em 2026,
-  para R$ 208 bilhões
-  Fim da isenção sobre dividendos e juros altos reduziram repasses a
-  acionistas em R$ 140 bilhões, aponta levantamento.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28.html#s-tributacao-de-dividendos-faz-pagamento-de-proven
+• Mudança para escala 5x2 reduz jornada para 42 horas e afeta cálculo de
+  horas extras
+  Decreto federal altera divisor de apuração da remuneração
+  extraordinária; pesquisa Datafolha registra 71% de apoio popular e
+  cautela patronal.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29.html#s-mudanca-para-escala-5x2-reduz-jornada-para-42-ho
 
-• Nova legislação autoriza Executivo a reter compensações de créditos
-  tributários das empresas
-  Aprovadas em dezembro, LC 239/2026 e EC 143/2026 ampliam instrumentos
-  fiscais do governo para cumprimento de metas orçamentárias.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28.html#s-nova-legislacao-autoriza-executivo-a-reter-compe
+• Governo restabelece tarifas antidumping sobre importação de
+  polietileno dos EUA e Canadá
+  Decisão restabelece alíquotas plenas de defesa comercial para conter
+  concorrência desleal na indústria petroquímica.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29.html#s-governo-restabelece-tarifas-antidumping-sobre-im
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 338 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-28-todas.html
+Todas as 498 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest)
+(gemini-flash-latest + gemini-flash-lite-latest +
+sensenova-6.8-flash-lite)
