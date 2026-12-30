@@ -1,53 +1,52 @@
 TSA TECH
-Terça-feira, 29 de dezembro de 2026 · 05:54 BRT
+Quarta-feira, 30 de dezembro de 2026 · 05:54 BRT
 
 MANCHETE
 --------
-Adiamento da reforma tributária para março de 2027 gera efeitos em CBS e
-CNPJ técnico
-Acordo homologado por Toffoli adia vigência para 1º de março de 2027;
-Receita mantém destaque de CBS em 80,3% das notas e autônomos ganham
-prazo para CNPJ técnico.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29.html#s-adiamento-da-reforma-tributaria-para-marco-de-20
+Destaque no STF suspende referendo sobre adiamento do IBS e da CBS para
+março de 2027
+Acordo entre Fazenda, Comitê Gestor e confederações empresariais previa
+adiar início da cobrança para 1º de março, mas pedido de Flávio Dino
+remete julgamento ao plenário presencial.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-30.html#s-destaque-no-stf-suspende-referendo-sobre-adiamen
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• EUA atacam alvos militares em Cuba e deflagram crise diplomática
-  internacional
-  Ofensiva aérea com 32 bombas ordenada por Trump atinge Havana, gera
-  protestos globais e motiva convocação de reunião urgente da ONU.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29.html#s-eua-atacam-alvos-militares-em-cuba-e-deflagram-c
+• STJ definirá incidência de contribuições e IR sobre hora de repouso e
+  alimentação
+  1ª Seção julgará sob rito qualificado se valores pagos pela supressão
+  do intervalo de HRA possuem natureza remuneratória ou indenizatória.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-30.html#s-stj-definira-incidencia-de-contribuicoes-e-ir-so
 
-• Casas Bahia acumula prejuízo de R$ 16,2 bilhões no ano e receita recua
-  60% em outubro
-  Relatório da administradora judicial aponta passivo concursal de R$
-  15,5 bilhões e abstenção de parecer da auditoria EY por incertezas
-  operacionais e fiscais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29.html#s-casas-bahia-acumula-prejuizo-de-r-16-2-bilhoes-n
+• Entidades de tecnologia apontam 37 pendências em aberto na
+  regulamentação da reforma tributária
+  Relatório inédito revela que apenas uma das 38 demandas levadas à
+  Receita e ao Comitê Gestor foi resolvida, gerando apreensão mesmo após
+  dilação de prazo para 2027.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-30.html#s-entidades-de-tecnologia-apontam-37-pendencias-em
 
-• Decreto fixa novo salário mínimo nacional em R$ 1.743 a partir de
-  janeiro de 2027
-  Reajuste de 7,53% sobre o piso anterior eleva benefícios da
-  Previdência Social e altera linha de corte do abono salarial do PIS.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29.html#s-decreto-fixa-novo-salario-minimo-nacional-em-r-1
+• Novas regras do MEI entram em vigor em 2027 com teto de R$ 110 mil e
+  perdão de dívidas
+  Mudanças do programa Prospera MEI elevam limite de faturamento anual,
+  autorizam contratação de até dois empregados e cancelam débitos
+  federais anteriores a outubro de 2026.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-30.html#s-novas-regras-do-mei-entram-em-vigor-em-2027-com
 
-• Mudança para escala 5x2 reduz jornada para 42 horas e afeta cálculo de
-  horas extras
-  Decreto federal altera divisor de apuração da remuneração
-  extraordinária; pesquisa Datafolha registra 71% de apoio popular e
-  cautela patronal.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29.html#s-mudanca-para-escala-5x2-reduz-jornada-para-42-ho
+• STJ autoriza execução de adiantamento de contrato de câmbio em
+  recuperação judicial
+  Quarta Turma fixa que credor de ACC pode executar dívida sem
+  necessidade de pedido de restituição perante juízo recuperacional.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-30.html#s-stj-autoriza-execucao-de-adiantamento-de-contrat
 
-• Governo restabelece tarifas antidumping sobre importação de
-  polietileno dos EUA e Canadá
-  Decisão restabelece alíquotas plenas de defesa comercial para conter
-  concorrência desleal na indústria petroquímica.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29.html#s-governo-restabelece-tarifas-antidumping-sobre-im
+• Justiça do Trabalho barra uso de Natal e Ano Novo como folga na escala
+  5x2
+  Decisões liminares impedem que empresas utilizem feriados de fim de
+  ano para compor o descanso semanal obrigatório.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-30.html#s-justica-do-trabalho-barra-uso-de-natal-e-ano-nov
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 498 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-29-todas.html
+Todas as 478 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-30-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest +
-sensenova-6.8-flash-lite)
+(gemini-flash-latest + gemini-flash-lite-latest)
