@@ -1,52 +1,51 @@
 TSA TECH
-Quinta-feira, 31 de dezembro de 2026 · 05:54 BRT
+Sexta-feira, 1 de janeiro de 2027 · 05:54 BRT
 
 MANCHETE
 --------
-GPA fecha acordo tributário de R$ 10,3 bilhões com a União com deságio
-de quase 76%
-Transação com a PGFN e a Receita Federal prevê pagamento de R$ 2,47
-bilhões parcelados, uso de prejuízos fiscais e aval do Assaí em débitos
-anteriores a 2020.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-31.html#s-gpa-fecha-acordo-tributario-de-r-10-3-bilhoes-co
+Investimentos em LCI, LCA, CRI e CRA passam a pagar 5% de Imposto de
+Renda
+Tributação sobre títulos de crédito imobiliário e do agronegócio entra
+em vigor nesta sexta-feira, 1º de janeiro de 2027.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01.html#s-investimentos-em-lci-lca-cri-e-cra-passam-a-paga
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Raízen Energia obtém ratings da S&P e Moody's após reestruturação de
-  R$ 65 bilhões
-  Agências atribuem notas 'B' e 'BB.br' com perspectiva estável após o
-  fim da recuperação extrajudicial, mas apontam consumo de caixa.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-31.html#s-raizen-energia-obtem-ratings-da-s-p-e-moody-s-ap
+• Novas regras de transição e salário mínimo de R$ 1.743 entram em vigor
+  no INSS
+  A partir desta sexta-feira (1º), passam a valer as novas pontuações
+  exigidas pelo INSS e o reajuste do piso nacional determinado por
+  decreto.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01.html#s-novas-regras-de-transicao-e-salario-minimo-de-r
 
-• CMN reduz juros do Fundo Social para famílias da Faixa 3 do Minha
-  Casa, Minha Vida
-  Medida beneficia mutuários com renda entre R$ 5.000,01 e R$ 7.600,00,
-  além de remanejar limites de crédito a entes públicos em 2026 e 2027.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-31.html#s-cmn-reduz-juros-do-fundo-social-para-familias-da
+• MEI tem novo teto de faturamento de R$ 110 mil e perdão de dívidas em
+  2027
+  Microempreendedores individuais contam com novas regras de
+  faturamento, reajuste na contribuição mensal e cartilhas da Receita
+  Federal.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01.html#s-mei-tem-novo-teto-de-faturamento-de-r-110-mil-e
 
-• Receita e Comitê Gestor do IBS confirmam implantação gradual do split
-  payment a partir de 2027
-  Primeira etapa do mecanismo de recolhimento na liquidação financeira
-  da reforma tributária terá início em 2027 e conclusão prevista para
-  2028.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-31.html#s-receita-e-comite-gestor-do-ibs-confirmam-implant
+• Lei que institui contrato de primeiro emprego entra em vigor e altera
+  a CLT
+  Norma cria modalidade para jovens de 18 a 29 anos sem experiência
+  profissional formal para incentivar a inserção no mercado de trabalho.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01.html#s-lei-que-institui-contrato-de-primeiro-emprego-en
 
-• Lula sanciona marco do streaming com cota de conteúdo nacional e
-  Condecine de até 3%
-  A Lei 15.616/2026 impõe nova contribuição sobre a receita bruta no
-  país e exige catálogo com ao menos 10% de produções brasileiras a
-  plataformas e serviços digitais.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-31.html#s-lula-sanciona-marco-do-streaming-com-cota-de-con
+• STJ decide que adiantamento a contrato de câmbio pode ser executado
+  fora da recuperação judicial
+  Quarta Turma dispensa pedido de restituição perante juízo
+  recuperacional para cobrança de crédito de ACC.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01.html#s-stj-decide-que-adiantamento-a-contrato-de-cambio
 
-• STJ e CNJ firmam acordo para transferir ações previdenciárias à
-  Justiça Federal
-  Termo de cooperação visa absorver progressivamente novos processos de
-  competência delegada que hoje tramitam na Justiça estadual.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-31.html#s-stj-e-cnj-firmam-acordo-para-transferir-acoes-pr
+• STJ valida uso de notificação eletrônica para comprovar mora de
+  devedor fiduciante no Tema 1.488
+  Segunda Seção reconhece relevância federal e reafirma eficácia do
+  aviso extrajudicial digital em alienação fiduciária.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01.html#s-stj-valida-uso-de-notificacao-eletronica-para-co
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 491 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2026-12-31-todas.html
+Todas as 342 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
 (gemini-flash-latest + gemini-flash-lite-latest)
