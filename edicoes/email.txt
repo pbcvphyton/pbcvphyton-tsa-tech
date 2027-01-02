@@ -1,51 +1,50 @@
 TSA TECH
-Sexta-feira, 1 de janeiro de 2027 · 05:54 BRT
+Sábado, 2 de janeiro de 2027 · 05:54 BRT
 
 MANCHETE
 --------
-Investimentos em LCI, LCA, CRI e CRA passam a pagar 5% de Imposto de
-Renda
-Tributação sobre títulos de crédito imobiliário e do agronegócio entra
-em vigor nesta sexta-feira, 1º de janeiro de 2027.
-Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01.html#s-investimentos-em-lci-lca-cri-e-cra-passam-a-paga
+Novas LCIs, LCAs, CRIs e CRAs passam a pagar alíquota de 5% de Imposto
+de Renda
+Fim da isenção vale para papéis emitidos a partir de 1º de janeiro de
+2027; títulos integralizados até o fim de 2026 mantêm o benefício
+fiscal, inclusive no mercado secundário.
+Ler na edição: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-02.html#s-novas-lcis-lcas-cris-e-cras-passam-a-pagar-aliqu
 
 PRINCIPAIS NOTÍCIAS
 -------------------
-• Novas regras de transição e salário mínimo de R$ 1.743 entram em vigor
-  no INSS
-  A partir desta sexta-feira (1º), passam a valer as novas pontuações
-  exigidas pelo INSS e o reajuste do piso nacional determinado por
-  decreto.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01.html#s-novas-regras-de-transicao-e-salario-minimo-de-r
+• Licença e salário-paternidade passam de cinco para dez dias e ganham
+  novas regras
+  Benefício passa a ser custeado pelo INSS e prevê estabilidade
+  provisória no emprego e ampliação gradual até 2029.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-02.html#s-licenca-e-salario-paternidade-passam-de-cinco-pa
 
-• MEI tem novo teto de faturamento de R$ 110 mil e perdão de dívidas em
-  2027
-  Microempreendedores individuais contam com novas regras de
-  faturamento, reajuste na contribuição mensal e cartilhas da Receita
-  Federal.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01.html#s-mei-tem-novo-teto-de-faturamento-de-r-110-mil-e
+• Salário mínimo nacional sobe para R$ 1.743 e impacta piso e benefícios
+  Reajuste nominal de 7,53% entrou em vigor em 1º de janeiro e altera
+  encargos trabalhistas, valor diário e despesas previdenciárias.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-02.html#s-salario-minimo-nacional-sobe-para-r-1-743-e-impa
 
-• Lei que institui contrato de primeiro emprego entra em vigor e altera
-  a CLT
-  Norma cria modalidade para jovens de 18 a 29 anos sem experiência
-  profissional formal para incentivar a inserção no mercado de trabalho.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01.html#s-lei-que-institui-contrato-de-primeiro-emprego-en
+• Relator no STJ vota por exigir tentativa prévia extrajudicial antes de
+  ação judicial de consumidor
+  Proposta apresentada pelo ministro Ricardo Villas Bôas Cueva na Corte
+  Especial no Tema 1.396 condiciona o acesso à Justiça à busca de
+  solução com fornecedores.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-02.html#s-relator-no-stj-vota-por-exigir-tentativa-previa
 
-• STJ decide que adiantamento a contrato de câmbio pode ser executado
-  fora da recuperação judicial
-  Quarta Turma dispensa pedido de restituição perante juízo
-  recuperacional para cobrança de crédito de ACC.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01.html#s-stj-decide-que-adiantamento-a-contrato-de-cambio
+• STJ autoriza cobrança de adiantamento de contrato de câmbio por
+  execução contra empresa em recuperação
+  Quarta Turma dispensa pedido de restituição perante o juízo da
+  recuperação para cobrança de valores de ACC.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-02.html#s-stj-autoriza-cobranca-de-adiantamento-de-contrat
 
-• STJ valida uso de notificação eletrônica para comprovar mora de
-  devedor fiduciante no Tema 1.488
-  Segunda Seção reconhece relevância federal e reafirma eficácia do
-  aviso extrajudicial digital em alienação fiduciária.
-  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01.html#s-stj-valida-uso-de-notificacao-eletronica-para-co
+• STJ valida notificação eletrônica para comprovação de mora em
+  alienação fiduciária
+  Segunda Seção reconhece relevância do Tema 1.488 e reafirma
+  jurisprudência sobre notificação extrajudicial digital.
+  https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-02.html#s-stj-valida-notificacao-eletronica-para-comprovac
 
 ========================================================================
 Abrir edição completa: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/
-Todas as 342 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-01-todas.html
+Todas as 392 notícias do dia: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/2027-01-02-todas.html
 Edições anteriores: https://pbcvphyton.github.io/pbcvphyton-tsa-tech/edicoes/
 Gerado automaticamente em 05:54 (BRT) · Edição gerada por IA
-(gemini-flash-latest + gemini-flash-lite-latest)
+(gemini-flash-latest)
